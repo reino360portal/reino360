@@ -1,0 +1,130 @@
+export type ChurchPlan = 'pro' | 'master';
+
+export interface Church {
+  id: string;
+  owner_id: string;
+  name: string;
+  slug: string;
+  city: string | null;
+  state: string | null;
+  address: string | null;
+  description: string | null;
+  plan: ChurchPlan;
+  plan_status: 'ativa' | 'pendente' | 'cancelada';
+  created_at: string;
+}
+
+export interface Member {
+  id: string;
+  church_id: string;
+  name: string;
+  email: string | null;
+  phone: string | null;
+  role: string | null;
+  active: boolean;
+  created_at: string;
+}
+
+export interface Visitor {
+  id: string;
+  church_id: string;
+  name: string;
+  phone: string | null;
+  first_visit: string | null;
+  stage: string;
+  notes: string | null;
+  created_at: string;
+}
+
+export interface PrayerRequest {
+  id: string;
+  church_id: string;
+  author_name: string | null;
+  title: string;
+  content: string;
+  is_public: boolean;
+  answered: boolean;
+  created_at: string;
+}
+
+export interface ChurchEvent {
+  id: string;
+  church_id: string;
+  title: string;
+  description: string | null;
+  starts_at: string;
+  location: string | null;
+  is_public: boolean;
+}
+
+export interface Sermon {
+  id: string;
+  church_id: string;
+  title: string;
+  preacher: string | null;
+  bible_reference: string | null;
+  content: string | null;
+  video_url: string | null;
+  preached_at: string | null;
+}
+
+export interface FinanceEntry {
+  id: string;
+  church_id: string;
+  kind: 'dizimo' | 'oferta' | 'despesa';
+  amount: number;
+  description: string | null;
+  entry_date: string;
+}
+
+export interface Message {
+  id: string;
+  church_id: string | null;
+  scope: 'comunidade' | 'interno';
+  author_name: string;
+  content: string;
+  created_at: string;
+}
+
+export const PLANS: Record<
+  ChurchPlan,
+  { name: string; price: string; blurb: string; features: string[] }
+> = {
+  pro: {
+    name: 'Pro',
+    price: 'R$ 29,99/mês',
+    blurb: 'Para a igreja criar sua página e usar o painel completo.',
+    features: [
+      'Página pública da igreja no portal',
+      'Membros, visitantes e discipulado',
+      'Pedidos de oração e mural de avisos',
+      'Agenda e eventos',
+      'Finanças de dízimos e ofertas',
+    ],
+  },
+  master: {
+    name: 'Master',
+    price: 'R$ 59,99/mês',
+    blurb: 'Tudo do Pro, mais biblioteca de sermões e assistente pastoral com IA.',
+    features: [
+      'Tudo do plano Pro',
+      'Biblioteca de sermões',
+      'Assistente pastoral com IA',
+      'Chat interno da igreja',
+      'Relatórios e gráficos mensais',
+    ],
+  },
+};
+
+export function formatBRL(value: number): string {
+  return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+}
+
+export function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
