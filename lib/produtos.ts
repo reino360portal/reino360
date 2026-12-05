@@ -338,4 +338,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AoBjHPrc8-ZCqs8/',
     imagem: IMG('48db6b08e0ce4efcb4770c266625beac'),
   },
+  {
+    id: 'quarto-de-guerra-para-mulheres',
+    nome: 'Quarto de Guerra para Mulheres',
+    categoria: 'Livros',
+    link: 'https://vt.tiktok.com/ZS95AoUea9Vch-p8fiy/',
+    imagem: IMG('c96b1898ae234387a70fc0ddfe48132b'),
+  },
+  {
+    id: 'devocional-2027-mulheres-365-dias',
+    nome: 'Devocional 2027 Mulheres — 365 Dias ao Lado de Deus',
+    categoria: 'Livros',
+    link: 'https://vt.tiktok.com/ZS95AoPsVV7Ye-NMwg6/',
+    imagem: IMG('9d963d82a80c4763bdd3465402a09fc7'),
+  },
 ];
