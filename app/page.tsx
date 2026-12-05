@@ -58,6 +58,12 @@ export default function Home() {
           <p>Louvores, devocionais e programas ao vivo e gravados, com playlist de louvor do Spotify.</p>
           <span className="btn">Ouvir agora</span>
         </Link>
+        <Link className="media-card" href="/produtos">
+          <span className="media-icon" aria-hidden="true">✦</span>
+          <h2>Produtos</h2>
+          <p>Camisetas evangélicas, moda feminina e masculina, livros, Bíblias e artigos indicados pelo portal.</p>
+          <span className="btn">Ver os produtos</span>
+        </Link>
       </section>
       <p className="muted">
         Também temos o <Link href="/podcast">Podcast Reino360</Link> — episódios

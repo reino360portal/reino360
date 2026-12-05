@@ -1,0 +1,236 @@
+// Produtos do TikTok Shopping indicados no portal Reino360.
+// Os preços não puderam ser lidos (o TikTok exige login para mostrar),
+// então os produtos entram sem preço: o visitante vê o preço ao abrir
+// o link no TikTok. Para adicionar o preço depois, basta incluir o campo
+// `preco` em cada produto e exibi-lo no cartão.
+export type CategoriaProduto =
+  | 'Camisetas Evangélicas'
+  | 'Moda Feminina Evangélica'
+  | 'Moda Masculina Evangélica'
+  | 'Livros'
+  | 'Bíblias'
+  | 'Artigos';
+
+export interface Produto {
+  id: string;
+  nome: string;
+  categoria: CategoriaProduto;
+  link: string;
+  imagem: string;
+}
+
+export const CATEGORIAS: CategoriaProduto[] = [
+  'Camisetas Evangélicas',
+  'Moda Feminina Evangélica',
+  'Moda Masculina Evangélica',
+  'Livros',
+  'Bíblias',
+  'Artigos',
+];
+
+const IMG = (id: string) =>
+  `https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/${id}~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543`;
+
+export const PRODUTOS: Produto[] = [
+  // Camisetas Evangélicas
+  {
+    id: 'camiseta-joao-316',
+    nome: 'Camiseta Masculina Cristã João 3:16',
+    categoria: 'Camisetas Evangélicas',
+    link: 'https://vt.tiktok.com/ZS95AvvArN5o5-KWOA6/',
+    imagem: IMG('2d5592dc73a049d284cb613f48acf363'),
+  },
+  {
+    id: 'camiseta-jesus-dry-fit',
+    nome: 'Camiseta Jesus Cristo Dry Fit Premium',
+    categoria: 'Camisetas Evangélicas',
+    link: 'https://vt.tiktok.com/ZS95AcYdp41LA-RqQHS/',
+    imagem: IMG('32f07798428442bfa2ec8acb95dfe7ea'),
+  },
+  {
+    id: 'camiseta-feliz-nacao-salmo-33',
+    nome: 'Camiseta Gospel Feliz é a Nação — Salmo 33:12',
+    categoria: 'Camisetas Evangélicas',
+    link: 'https://vt.tiktok.com/ZS95AcY2EKPht-BdZWt/',
+    imagem: IMG('13f563752596470cb85298fd9c79ddaa'),
+  },
+  {
+    id: 'camiseta-palavra-fe',
+    nome: 'Camiseta Cristã Palavra Fé',
+    categoria: 'Camisetas Evangélicas',
+    link: 'https://vt.tiktok.com/ZS95AcrLC5UeW-NE3qH/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c5cfcd9c9c3e4901b31387eadc3cc6b6~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'camiseta-tua-graca-me-basta',
+    nome: 'Camiseta Tua Graça Me Basta',
+    categoria: 'Camisetas Evangélicas',
+    link: 'https://vt.tiktok.com/ZS95AcydNHarg-ke0jX/',
+    imagem: IMG('8440fe69edda4c5ab27490354f6e413f'),
+  },
+  {
+    id: 'camiseta-um-dia-de-cada-vez',
+    nome: 'Camiseta Um Dia de Cada Vez',
+    categoria: 'Camisetas Evangélicas',
+    link: 'https://vt.tiktok.com/ZS95AcPBRRL42-SrwwL/',
+    imagem: IMG('84a4ff562d804cef9c71c68f0cc243af'),
+  },
+  {
+    id: 'camiseta-jesus-gold-diamond',
+    nome: 'Camiseta Jesus Gold Diamond com Coroa de Ouro',
+    categoria: 'Camisetas Evangélicas',
+    link: 'https://vt.tiktok.com/ZS95AcVQBdw8k-JcN3f/',
+    imagem: IMG('811f529b8e754b1697359fef5efe73b2'),
+  },
+  // Moda Feminina Evangélica
+  {
+    id: 'camiseta-feminina-circulo-oracao',
+    nome: 'Camiseta Feminina Círculo de Oração',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95AvKFfjqfJ-aVAQa/',
+    imagem: IMG('eb8d2de522c3452a837e8b8b348c0491'),
+  },
+  {
+    id: 'conjunto-blusa-poa-saia-midi',
+    nome: 'Conjunto Moda Evangélica Blusa Poá e Saia Midi',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95AcQ8KdFQk-xgdoq/',
+    imagem: IMG('f61f6b04a72c4f5d880d5706bfc56d14'),
+  },
+  {
+    id: 'vestido-midi-duna-linho-cinto',
+    nome: 'Vestido Midi Duna Linho com Cinto',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95Acq4QBBp7-asvOR/',
+    imagem: IMG('5efcea61f085408796452c4dfaa3994a'),
+  },
+  {
+    id: 'saia-plissada-alfaiataria',
+    nome: 'Saia Plissada Alfaiataria',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95Acv3gf2x4-zXbYT/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/df635aedabe74e5c8a1f823893d8802a~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'vestido-elegante-camisa-embutida',
+    nome: 'Vestido Elegante com Camisa Embutida',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3JhbcE3q-Iif0x/',
+    imagem: IMG('1f148a7d9ff2455b873ea171895b7d48'),
+  },
+  {
+    id: 'vestido-sobretudo-angela',
+    nome: 'Vestido Sobretudo Angela Manga Longa',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3eCA7cbY-5yNEa/',
+    imagem: IMG('ee66e34dc4ba4f3a912066c741e3267e'),
+  },
+  {
+    id: 'vestido-midi-plus-size-duna-linho',
+    nome: 'Vestido Midi Plus Size Duna Linho',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3Y4ecYNA-G6Px3/',
+    imagem: IMG('f7ba5178cca54679b34787134759238a'),
+  },
+  {
+    id: 'saia-longa-couro-sintetico',
+    nome: 'Saia Longa de Couro Sintético com Cinto',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3F77RDnY-VX0Fw/',
+    imagem: IMG('b5d4c8f8815845029a67a8b9b37e7369'),
+  },
+  {
+    id: 'vestido-midi-botoes-dourados',
+    nome: 'Vestido Midi com Botões Dourados',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3rSuHh3R-0IuKG/',
+    imagem: IMG('ebc2f8bf65094d5d96b040b28ac723e1'),
+  },
+  {
+    id: 'conjunto-feminino-linho-premium',
+    nome: 'Conjunto Feminino em Linho Premium com Cinto',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3Us139ht-BJAmK/',
+    imagem: IMG('98c6a3972cfa493791db7031a30e2ed5'),
+  },
+  {
+    id: 'blusa-feminina-social-poa',
+    nome: 'Blusa Feminina Social Poá Gola Alta',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3xrWAoTX-KOFCD/',
+    imagem: IMG('10712f7f52c0478ba96c8ad9d333ad69'),
+  },
+  {
+    id: 'vestido-feminino-longo-bolso',
+    nome: 'Vestido Feminino Evangélico Longo com Bolso',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95A3QnbSe6m-FEe8Y/',
+    imagem: IMG('34e2e07b0fa34366977fb9e95cb2e0dd'),
+  },
+  // Bíblias
+  {
+    id: 'biblia-glitter-rosa-feminina',
+    nome: 'Bíblia Sagrada Evangélica Glitter Rosa Feminina',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95ATwbH3DAP-lnYuY/',
+    imagem: IMG('25799440fb9c45f0a53a1ba405e3df3f'),
+  },
+  {
+    id: 'biblia-masculina-preta-leao-nvi',
+    nome: 'Bíblia Sagrada Masculina Preta Leão NVI',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AwdB9K1M6-wI9zI/',
+    imagem: IMG('19b0230350fe42469b8eefdcd69bded9'),
+  },
+  {
+    id: 'biblia-abas-adesivas-flores-aquarela',
+    nome: 'Bíblia Sagrada com Abas Adesivas Flores Aquarela',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AwRFLoosX-Xscwy/',
+    imagem: IMG('e0962f6b61aa4df69e85b3be7456eded'),
+  },
+  {
+    id: 'biblia-estudo-cotidiano-homem',
+    nome: 'Bíblia de Estudo para o Cotidiano do Homem',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95Aw6UfrNL2-BvoNL/',
+    imagem: IMG('fdcdcec1f6d44c0db3dbb724aa947463'),
+  },
+  {
+    id: 'biblia-iluminada-letras-hiper-gigante',
+    nome: 'Bíblia Sagrada Iluminada Letras Hiper Gigante',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AwPDUScoT-8ZaBF/',
+    imagem: IMG('e30687e10068474b9c5864cc711f807c'),
+  },
+  {
+    id: 'biblia-abas-adesivas-yeshua',
+    nome: 'Bíblia Sagrada com Abas Adesivas Yeshua',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AwC73sCLw-XuoTn/',
+    imagem: IMG('12ebff5d4def4bcb8dd13e77103ec4bc'),
+  },
+  {
+    id: 'biblia-preta-harpa-corinhos',
+    nome: 'Bíblia Sagrada Evangélica Preta Harpa e Corinhos',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AwbKu2nge-VLEW1/',
+    imagem: IMG('22769b20e9204d16979a72eafa486bee'),
+  },
+  {
+    id: 'biblia-abas-adesivas-raio-azul',
+    nome: 'Bíblia Sagrada com Abas Adesivas Raio Azul',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AwbVQASGR-LO0Xw/',
+    imagem: IMG('8acac222fde648adb27a11804450d698'),
+  },
+  {
+    id: 'biblia-rosa-harpa-corinhos-full-color',
+    nome: 'Bíblia Sagrada Rosa Harpa e Corinhos Full Color',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AwvRPPtQ8-oNZbB/',
+    imagem: IMG('3b0cd292be73477693e64fdaa577bb9c'),
+  },
+];
