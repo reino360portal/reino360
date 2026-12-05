@@ -13,6 +13,7 @@ import { getDevocionalAtual, type DevocionalVideo } from '../lib/devocional';
 // o som). Se ainda não houver devocional publicado, não renderiza nada.
 export default function DevocionalCapa() {
   const [devocional, setDevocional] = useState<DevocionalVideo | null>(null);
+  const [ouvindo, setOuvindo] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -34,6 +35,7 @@ export default function DevocionalCapa() {
         v.muted = false;
         v.volume = 1;
         v.play().catch(() => {});
+        setOuvindo(true);
       }
       document.removeEventListener('pointerdown', ligarSom);
     }
@@ -49,6 +51,7 @@ export default function DevocionalCapa() {
       v.volume = 1;
       v.play().catch(() => {});
     }
+    setOuvindo(!v.muted);
   }
 
   if (!devocional) return null;
@@ -67,6 +70,7 @@ export default function DevocionalCapa() {
         onClick={alternarSom}
       />
       <p className="devocional-capa-titulo">Devocional do Dia</p>
+      {!ouvindo && <p className="devocional-capa-ouvir">Toque para ouvir</p>}
     </div>
   );
 }
