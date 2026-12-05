@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getChurchBySlug, listPublicEvents } from '../../../lib/churches';
 import { loadChannel } from '../../../lib/media';
+import VersiculoDoDia from '../../../components/VersiculoDoDia';
 
 export default async function ChurchPublicPage({ params }: { params: { slug: string } }) {
   const church = await getChurchBySlug(params.slug);
@@ -24,6 +25,7 @@ export default async function ChurchPublicPage({ params }: { params: { slug: str
           </Link>
         </p>
       )}
+      <VersiculoDoDia />
       <h2>Eventos</h2>
       {events.length === 0 ? (
         <p className="muted">Nenhum evento público no momento.</p>

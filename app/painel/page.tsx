@@ -2,9 +2,11 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
+import { getVersiculoDoDia } from '../../lib/versiculo-do-dia';
+import { linkWhatsApp, mensagemAviso, mensagemVersiculoDoDia, normalizarTelefoneWaMe } from '../../lib/enviar';
 import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
 
-type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'chat' | 'ia' | 'midia';
+type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'enviar' | 'chat' | 'ia' | 'midia';
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'resumo', label: 'Visão geral' },
@@ -16,6 +18,7 @@ const TABS: { id: Tab; label: string }[] = [
   { id: 'sermoes', label: 'Sermões' },
   { id: 'financas', label: 'Finanças' },
   { id: 'mural', label: 'Mural' },
+  { id: 'enviar', label: 'Enviar aos membros' },
   { id: 'chat', label: 'Chat interno' },
   { id: 'ia', label: 'IA pastoral' },
   { id: 'midia', label: 'TV, Rádio e Podcast' },
@@ -42,6 +45,8 @@ export default function PainelPage() {
 
   // formulários simples
   const [memberName, setMemberName] = useState('');
+  const [memberPhone, setMemberPhone] = useState('');
+  const [copiado, setCopiado] = useState('');
   const [visitorName, setVisitorName] = useState('');
   const [prayerTitle, setPrayerTitle] = useState('');
   const [prayerContent, setPrayerContent] = useState('');
@@ -77,6 +82,25 @@ export default function PainelPage() {
   const [epKind, setEpKind] = useState<'audio' | 'video'>('audio');
 
   const church = churches.find((c) => c.id === churchId);
+
+  // Versículo do dia e mensagem pronta para enviar aos membros.
+  const versiculoHoje = useMemo(() => getVersiculoDoDia(new Date()), []);
+  const mensagemVersiculo = useMemo(
+    () => (church ? mensagemVersiculoDoDia(church.name) : ''),
+    [church],
+  );
+
+  // Copia a mensagem pronta para a área de transferência e mostra
+  // a confirmação por alguns segundos.
+  async function copiarMensagem(texto: string, chave: string) {
+    try {
+      await navigator.clipboard.writeText(texto);
+      setCopiado(chave);
+      setTimeout(() => setCopiado(''), 3000);
+    } catch {
+      setError('Não foi possível copiar. Copie a mensagem manualmente.');
+    }
+  }
 
   async function loadAll(id: string) {
     const sb = getSupabase();
@@ -287,12 +311,13 @@ export default function PainelPage() {
 
       {tab === 'membros' && (
         <>
-          <form onSubmit={(e) => { e.preventDefault(); insert('members', { name: memberName }); setMemberName(''); }}>
+          <form onSubmit={(e) => { e.preventDefault(); insert('members', { name: memberName, phone: memberPhone.trim() || null }); setMemberName(''); setMemberPhone(''); }}>
             <label>Nome do membro<input value={memberName} onChange={(e) => setMemberName(e.target.value)} required /></label>
+            <label>Telefone (WhatsApp)<input value={memberPhone} onChange={(e) => setMemberPhone(e.target.value)} placeholder="Ex.: (55) 99999-9999" /></label>
             <button className="btn" type="submit">Adicionar membro</button>
           </form>
-          <table><thead><tr><th>Nome</th><th>E-mail</th><th>Ativo</th></tr></thead><tbody>
-            {members.map((m) => (<tr key={m.id}><td>{m.name}</td><td>{m.email || '—'}</td><td>{m.active ? 'Sim' : 'Não'}</td></tr>))}
+          <table><thead><tr><th>Nome</th><th>E-mail</th><th>Telefone</th><th>Ativo</th></tr></thead><tbody>
+            {members.map((m) => (<tr key={m.id}><td>{m.name}</td><td>{m.email || '—'}</td><td>{m.phone || '—'}</td><td>{m.active ? 'Sim' : 'Não'}</td></tr>))}
           </tbody></table>
         </>
       )}
@@ -410,6 +435,84 @@ export default function PainelPage() {
             <button className="btn" type="submit">Publicar aviso</button>
           </form>
           {announcements.map((a) => (<div className="card" key={a.id}><h3>{a.title}</h3><p>{a.content}</p></div>))}
+        </>
+      )}
+
+      {tab === 'enviar' && church && (
+        <>
+          <p className="muted">
+            O WhatsApp abre com a mensagem pronta — é só escolher o grupo ou
+            o contato e enviar. Não é um disparo automático: cada envio é
+            feito com um toque pela igreja.
+          </p>
+
+          <h3>Versículo do dia</h3>
+          <div className="card">
+            <h3>{versiculoHoje.palavra} — {versiculoHoje.referencia}</h3>
+            <p>&ldquo;{versiculoHoje.texto}&rdquo;</p>
+            <p>
+              <a className="btn" href={linkWhatsApp(mensagemVersiculo)} target="_blank" rel="noreferrer">
+                Enviar no WhatsApp
+              </a>{' '}
+              <button className="btn secondary" type="button" onClick={() => copiarMensagem(mensagemVersiculo, 'versiculo')}>
+                Copiar mensagem
+              </button>
+            </p>
+            {copiado === 'versiculo' && <p className="notice">Mensagem copiada.</p>}
+          </div>
+
+          <h3>Avisos do mural</h3>
+          {announcements.length === 0 ? (
+            <p className="muted">Nenhum aviso publicado ainda. Publique um aviso na aba Mural.</p>
+          ) : (
+            announcements.map((a) => {
+              const msg = mensagemAviso(church.name, a.title, a.content);
+              return (
+                <div className="card" key={a.id}>
+                  <h3>{a.title}</h3>
+                  <p>{a.content}</p>
+                  <p>
+                    <a className="btn" href={linkWhatsApp(msg)} target="_blank" rel="noreferrer">
+                      Enviar no WhatsApp
+                    </a>{' '}
+                    <button className="btn secondary" type="button" onClick={() => copiarMensagem(msg, `aviso-${a.id}`)}>
+                      Copiar
+                    </button>
+                  </p>
+                  {copiado === `aviso-${a.id}` && <p className="notice">Mensagem copiada.</p>}
+                </div>
+              );
+            })
+          )}
+
+          <h3>Membros</h3>
+          {members.filter((m) => m.active).length === 0 ? (
+            <p className="muted">Nenhum membro ativo ainda. Cadastre os membros na aba Membros, com o telefone.</p>
+          ) : (
+            <table>
+              <thead><tr><th>Nome</th><th>Telefone</th><th>Versículo do dia</th></tr></thead>
+              <tbody>
+                {members.filter((m) => m.active).map((m) => {
+                  const wa = normalizarTelefoneWaMe(m.phone);
+                  return (
+                    <tr key={m.id}>
+                      <td>{m.name}</td>
+                      <td>{m.phone || '—'}</td>
+                      <td>
+                        {wa ? (
+                          <a href={linkWhatsApp(mensagemVersiculo, wa)} target="_blank" rel="noreferrer">
+                            Enviar versículo no WhatsApp
+                          </a>
+                        ) : (
+                          <span className="muted">Sem telefone válido</span>
+                        )}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          )}
         </>
       )}
 
