@@ -275,4 +275,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AEfYtXuFS-EuJgC/',
     imagem: IMG('7d29f2a59cb24fdc967512dad503beae'),
   },
+  {
+    id: 'biblia-couro-soft-acf-capa-marrom',
+    nome: 'Bíblia Sagrada Couro Soft ACF Capa Marrom',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AEmY7dABa-c78gk/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4e9728cf2a2348c48715b6ea35313ac3~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
