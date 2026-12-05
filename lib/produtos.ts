@@ -289,4 +289,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AEqsHamGM-8uxxh/',
     imagem: IMG('a5954454b66b4d17a816d35b99b3a704'),
   },
+  {
+    id: 'caneca-seja-forte-e-corajosa',
+    nome: 'Caneca Personalizada Seja Forte e Corajosa',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95AEtNWyK1o-0H05A/',
+    imagem: IMG('419e1a37e49c4874935b7b64cbb1066b'),
+  },
 ];
