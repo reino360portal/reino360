@@ -218,10 +218,30 @@ export const EXAMPLE_VIDEOS: MediaItem[] = [
   },
 ];
 
-// Reels do Instagram do Pr WLenz (@prwlenz) — vídeos do portal, não são
-// exemplos: aparecem na TV para todos os visitantes, com ou sem ?igreja=.
-// Tocam pelo embed oficial do Instagram (sem URLs assinadas, que expiram).
+// Pregação do Pr WLenz no YouTube — conteúdo próprio do dono do portal
+// (sem direitos autorais de terceiros). Além de entrar na lista de
+// vídeos do portal abaixo, ela é o destaque no topo da TV (/tv):
+// toca sozinha, sem som e em loop contínuo, com o botão "Ouvir com som".
+export const PREGACAO_DESTAQUE: MediaItem = {
+  id: 'portal-pregacao-segredos-wlenz',
+  church_id: null,
+  kind: 'video',
+  title: 'SEGREDOS QUE VOCÊ PRECISA APRENDER - Pr. WLenz',
+  description:
+    'Pregação do Pr. WLenz — conteúdo do próprio portal Reino360. Também toca sem parar no destaque no topo da TV.',
+  media_url: 'https://www.youtube.com/watch?v=hAbEuvoseKY',
+  thumbnail_url: null,
+  duration_text: null,
+  published_at: '2026-12-05T15:12:00.000Z',
+  is_example: false,
+};
+
+// Vídeos do portal — não são exemplos: aparecem na TV para todos os
+// visitantes, com ou sem ?igreja=. A pregação em destaque vem primeiro;
+// depois os reels do Instagram do Pr WLenz (@prwlenz), que tocam pelo
+// embed oficial do Instagram (sem URLs assinadas, que expiram).
 export const PORTAL_VIDEOS: MediaItem[] = [
+  PREGACAO_DESTAQUE,
   {
     id: 'portal-reel-proverbios-4',
     church_id: null,
