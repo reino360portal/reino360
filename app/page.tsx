@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import LeadForm from '../components/LeadForm';
 import VersiculoDoDia from '../components/VersiculoDoDia';
+import VersePushSubscribe from '../components/VersePushSubscribe';
 import AoVivoAgora from '../components/AoVivoAgora';
 import { PLANS } from '../lib/types';
 
@@ -91,6 +92,8 @@ export default function Home() {
       </p>
 
       <VersiculoDoDia />
+
+      <VersePushSubscribe />
 
       <h2>O ecossistema</h2>
       <div className="grid">

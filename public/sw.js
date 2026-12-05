@@ -57,3 +57,41 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
+
+// ---------- Notificações push do Versículo do Dia ----------
+// O servidor envia o versículo de cada manhã (cron diário) e o
+// aplicativo mostra a notificação mesmo com o site fechado.
+self.addEventListener('push', (event) => {
+  let dados = {};
+  try {
+    dados = event.data ? event.data.json() : {};
+  } catch (_) {
+    dados = {};
+  }
+  const titulo = dados.title || 'Versículo do Dia — Reino360';
+  const opcoes = {
+    body: dados.body || 'Abra o portal para ler o versículo de hoje.',
+    icon: '/icon-192.png',
+    badge: '/icon-192.png',
+    data: { url: dados.url || '/' },
+  };
+  event.waitUntil(self.registration.showNotification(titulo, opcoes));
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const url =
+    (event.notification.data && event.notification.data.url) || '/';
+  event.waitUntil(
+    self.clients
+      .matchAll({ type: 'window', includeUncontrolled: true })
+      .then((clientes) => {
+        for (const cliente of clientes) {
+          if (new URL(cliente.url).pathname === url && 'focus' in cliente) {
+            return cliente.focus();
+          }
+        }
+        return self.clients.openWindow(url);
+      })
+  );
+});

@@ -1,1 +1,1 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","framework":"nextjs"}
+{"$schema":"https://openapi.vercel.sh/vercel.json","crons":[{"path":"/api/push/send-verse","schedule":"0 11 * * *"}],"framework":"nextjs"}
