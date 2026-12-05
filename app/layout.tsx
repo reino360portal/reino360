@@ -1,11 +1,23 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import InstallApp from '../components/InstallApp';
 import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Reino360 — Ecossistema Cristão',
   description:
     'Portal multi-igreja: comunicação, gestão, discipulado, finanças, eventos, atendimento pastoral e IA em um só lugar.',
+  manifest: '/manifest.json',
+  themeColor: '#121a45',
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'black-translucent',
+    title: 'Reino360',
+  },
+  icons: {
+    icon: '/icon-192.png',
+    apple: '/apple-touch-icon.png',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -29,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/painel">Painel da igreja</Link>
             <Link href="/entrar">Entrar</Link>
           </nav>
+          <InstallApp />
         </header>
         <main>{children}</main>
         <footer className="site">
