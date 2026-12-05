@@ -282,4 +282,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AEmY7dABa-c78gk/',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4e9728cf2a2348c48715b6ea35313ac3~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'biblia-harpa-alca-corrente-ziper',
+    nome: 'Bíblia com Harpa Alça Corrente Zíper Bolso Externo',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AEqsHamGM-8uxxh/',
+    imagem: IMG('a5954454b66b4d17a816d35b99b3a704'),
+  },
 ];
