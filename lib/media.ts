@@ -88,6 +88,32 @@ export function spotifyEmbedUrl(url: string | null | undefined): string | null {
   return `https://open.spotify.com/embed/playlist/${id}?theme=0`;
 }
 
+// ---------- YouTube — músicas inteiras na rádio ----------
+// Vídeo de louvor de exemplo da rádio do portal: 19 louvores completos
+// em sequência (1h30 de adoração). O YouTube toca as músicas inteiras
+// sem precisar entrar em nenhuma conta.
+export const DEFAULT_YOUTUBE_MUSIC_VIDEO_ID = 'FFf1KgRoGbI';
+export const DEFAULT_YOUTUBE_MUSIC_URL =
+  'https://www.youtube.com/watch?v=FFf1KgRoGbI';
+export const DEFAULT_YOUTUBE_MUSIC_TITLE =
+  'LOUVORES GOSPEL 2026 — 1h30 de Adoração';
+
+// URL de embed (youtube-nocookie, sem rastreadores) do vídeo de louvor.
+// Aceita link do YouTube (watch?v=, youtu.be, /live/, /embed/) ou o ID
+// direto. Retorna null se não der para identificar o vídeo.
+export function youtubeMusicEmbedUrl(url: string | null | undefined): string | null {
+  if (!url) return null;
+  const trimmed = url.trim();
+  if (!trimmed) return null;
+  // ID direto (11 caracteres)
+  if (/^[\w-]{11}$/.test(trimmed)) {
+    return `https://www.youtube-nocookie.com/embed/${trimmed}`;
+  }
+  const id = youtubeVideoId(trimmed);
+  if (!id) return null;
+  return `https://www.youtube-nocookie.com/embed/${id}`;
+}
+
 // ---------- Dados de exemplo ----------
 // Vídeos e áudios de exemplo (arquivos públicos de demonstração). São
 // marcados com is_example = true e a igreja deve trocá-los pelo conteúdo

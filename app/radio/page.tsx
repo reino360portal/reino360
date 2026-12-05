@@ -5,9 +5,12 @@ import MediaPlayer from '../../components/MediaPlayer';
 import {
   DEFAULT_SPOTIFY_PLAYLIST_TITLE,
   DEFAULT_SPOTIFY_PLAYLIST_URL,
+  DEFAULT_YOUTUBE_MUSIC_TITLE,
+  DEFAULT_YOUTUBE_MUSIC_URL,
   loadChannel,
   loadMediaItems,
   spotifyEmbedUrl,
+  youtubeMusicEmbedUrl,
 } from '../../lib/media';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
@@ -40,6 +43,12 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   }, []);
 
   const hasExamples = audios.some((a) => a.is_example);
+  // Vídeo de louvor do YouTube: o da igreja, se configurado no painel;
+  // senão, o vídeo de exemplo do portal (louvores inteiros em sequência).
+  const isDefaultYoutube = !channel?.youtube_music_url;
+  const youtubeMusicUrl = youtubeMusicEmbedUrl(
+    channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
+  );
   // Playlist de louvor do Spotify: a da igreja, se configurada no painel;
   // senão, a playlist de exemplo do portal.
   const isDefaultSpotify = !channel?.spotify_playlist_url;
@@ -71,6 +80,33 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
           </p>
         </div>
       )}
+
+      <h2>Louvor no YouTube — músicas inteiras</h2>
+      <div className="card">
+        <h3>
+          {isDefaultYoutube
+            ? DEFAULT_YOUTUBE_MUSIC_TITLE
+            : 'Louvor da igreja no YouTube'}
+        </h3>
+        <p>
+          São louvores completos em sequência, sem precisar entrar em nenhuma
+          conta: é só apertar o play e deixar tocando. A igreja pode trocar
+          pelo próprio vídeo de louvor no painel, na aba &ldquo;TV, Rádio e
+          Podcast&rdquo;.
+        </p>
+        {youtubeMusicUrl ? (
+          <div className="video-wrap">
+            <iframe
+              src={youtubeMusicUrl}
+              title="Louvor no YouTube — músicas inteiras"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        ) : (
+          <p className="muted">Vídeo de louvor indisponível no momento.</p>
+        )}
+      </div>
 
       <h2>Louvor no Spotify</h2>
       <div className="card">

@@ -81,6 +81,8 @@ export interface FinanceEntry {
 // church_id null = canal do portal (Reino360).
 // spotify_playlist_url: playlist de louvor do Spotify da rádio
 // (link open.spotify.com/playlist/ID ou o ID direto).
+// youtube_music_url: vídeo/playlist de louvor do YouTube da rádio
+// (link watch?v=, youtu.be ou o ID direto) — músicas inteiras.
 export interface MediaChannel {
   id: string;
   church_id: string | null;
@@ -88,6 +90,7 @@ export interface MediaChannel {
   title: string | null;
   live_url: string | null;
   spotify_playlist_url: string | null;
+  youtube_music_url: string | null;
   is_live: boolean;
   created_at: string;
   updated_at: string;
