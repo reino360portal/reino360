@@ -1,8 +1,8 @@
 // Produtos do TikTok Shopping indicados no portal Reino360.
-// Os preços não puderam ser lidos (o TikTok exige login para mostrar),
-// então os produtos entram sem preço: o visitante vê o preço ao abrir
-// o link no TikTok. Para adicionar o preço depois, basta incluir o campo
-// `preco` em cada produto e exibi-lo no cartão.
+// Os preços foram conferidos um por um no TikTok (conta @vellenz01 logada)
+// e estão no campo `preco` (com `precoAntigo` quando havia desconto).
+// Os produtos sem `preco` ainda não tiveram o preço conferido: o visitante
+// vê o preço ao abrir o link no TikTok.
 export type CategoriaProduto =
   | 'Camisetas Evangélicas'
   | 'Moda Feminina Evangélica'
@@ -17,6 +17,8 @@ export interface Produto {
   categoria: CategoriaProduto;
   link: string;
   imagem: string;
+  preco?: string;
+  precoAntigo?: string;
 }
 
 export const CATEGORIAS: CategoriaProduto[] = [
@@ -38,6 +40,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Masculina Cristã João 3:16',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95AvvArN5o5-KWOA6/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 35,36',
     imagem: IMG('2d5592dc73a049d284cb613f48acf363'),
   },
   {
@@ -45,6 +49,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Jesus Cristo Dry Fit Premium',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95AcYdp41LA-RqQHS/',
+    precoAntigo: 'R$ 69,90',
+    preco: 'R$ 28,96',
     imagem: IMG('32f07798428442bfa2ec8acb95dfe7ea'),
   },
   {
@@ -52,6 +58,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Gospel Feliz é a Nação — Salmo 33:12',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95AcY2EKPht-BdZWt/',
+    precoAntigo: 'R$ 78,90',
+    preco: 'R$ 25,35',
     imagem: IMG('13f563752596470cb85298fd9c79ddaa'),
   },
   {
@@ -59,6 +67,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Cristã Palavra Fé',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95AcrLC5UeW-NE3qH/',
+    preco: 'R$ 34,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c5cfcd9c9c3e4901b31387eadc3cc6b6~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -67,6 +76,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Tua Graça Me Basta',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95AcydNHarg-ke0jX/',
+    precoAntigo: 'R$ 54,99',
+    preco: 'R$ 25,74',
     imagem: IMG('8440fe69edda4c5ab27490354f6e413f'),
   },
   {
@@ -74,6 +85,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Um Dia de Cada Vez',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95AcPBRRL42-SrwwL/',
+    precoAntigo: 'R$ 79,99',
+    preco: 'R$ 26,39',
     imagem: IMG('84a4ff562d804cef9c71c68f0cc243af'),
   },
   {
@@ -81,6 +94,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Jesus Gold Diamond com Coroa de Ouro',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95AcVQBdw8k-JcN3f/',
+    precoAntigo: 'R$ 88,99',
+    preco: 'R$ 34,99',
     imagem: IMG('811f529b8e754b1697359fef5efe73b2'),
   },
   // Moda Feminina Evangélica
@@ -89,6 +104,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Feminina Círculo de Oração',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95AvKFfjqfJ-aVAQa/',
+    preco: 'R$ 29,90',
     imagem: IMG('eb8d2de522c3452a837e8b8b348c0491'),
   },
   {
@@ -96,6 +112,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conjunto Moda Evangélica Blusa Poá e Saia Midi',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95AcQ8KdFQk-xgdoq/',
+    precoAntigo: 'R$ 91,90',
+    preco: 'R$ 38,90',
     imagem: IMG('f61f6b04a72c4f5d880d5706bfc56d14'),
   },
   {
@@ -103,6 +121,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Vestido Midi Duna Linho com Cinto',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95Acq4QBBp7-asvOR/',
+    precoAntigo: 'R$ 129,99',
+    preco: 'R$ 46,30',
     imagem: IMG('5efcea61f085408796452c4dfaa3994a'),
   },
   {
@@ -110,6 +130,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Saia Plissada Alfaiataria',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95Acv3gf2x4-zXbYT/',
+    precoAntigo: 'R$ 69,88',
+    preco: 'R$ 49,88',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/df635aedabe74e5c8a1f823893d8802a~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -118,6 +140,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Vestido Elegante com Camisa Embutida',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3JhbcE3q-Iif0x/',
+    precoAntigo: 'R$ 89,99',
+    preco: 'R$ 69,99',
     imagem: IMG('1f148a7d9ff2455b873ea171895b7d48'),
   },
   {
@@ -125,6 +149,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Vestido Sobretudo Angela Manga Longa',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3eCA7cbY-5yNEa/',
+    precoAntigo: 'R$ 129,99',
+    preco: 'R$ 78,50',
     imagem: IMG('ee66e34dc4ba4f3a912066c741e3267e'),
   },
   {
@@ -132,6 +158,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Vestido Midi Plus Size Duna Linho',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3Y4ecYNA-G6Px3/',
+    precoAntigo: 'R$ 90,85',
+    preco: 'R$ 43,60',
     imagem: IMG('f7ba5178cca54679b34787134759238a'),
   },
   {
@@ -139,6 +167,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Saia Longa de Couro Sintético com Cinto',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3F77RDnY-VX0Fw/',
+    precoAntigo: 'R$ 79,99',
+    preco: 'R$ 29,94',
     imagem: IMG('b5d4c8f8815845029a67a8b9b37e7369'),
   },
   {
@@ -146,6 +176,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Vestido Midi com Botões Dourados',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3rSuHh3R-0IuKG/',
+    precoAntigo: 'R$ 188,00',
+    preco: 'R$ 147,00',
     imagem: IMG('ebc2f8bf65094d5d96b040b28ac723e1'),
   },
   {
@@ -153,6 +185,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conjunto Feminino em Linho Premium com Cinto',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3Us139ht-BJAmK/',
+    precoAntigo: 'R$ 158,00',
+    preco: 'R$ 74,98',
     imagem: IMG('98c6a3972cfa493791db7031a30e2ed5'),
   },
   {
@@ -160,6 +194,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Blusa Feminina Social Poá Gola Alta',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3xrWAoTX-KOFCD/',
+    precoAntigo: 'R$ 69,99',
+    preco: 'R$ 28,79',
     imagem: IMG('10712f7f52c0478ba96c8ad9d333ad69'),
   },
   {
@@ -167,6 +203,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Vestido Feminino Evangélico Longo com Bolso',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95A3QnbSe6m-FEe8Y/',
+    precoAntigo: 'R$ 133,30',
+    preco: 'R$ 59,98',
     imagem: IMG('34e2e07b0fa34366977fb9e95cb2e0dd'),
   },
   // Bíblias
@@ -301,6 +339,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Feminina É Tudo Sobre Ele Yeshua',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95AEvU3jEea-qe3BI/',
+    precoAntigo: 'R$ 105,98',
+    preco: 'R$ 26,39',
     imagem: 'https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b89d0cdfcfec4dbaae3667985ad484f6~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {

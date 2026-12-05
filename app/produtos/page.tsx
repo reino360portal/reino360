@@ -15,7 +15,8 @@ export default function Produtos() {
         portal. A compra é feita no TikTok Shop, no link de cada produto.
       </p>
       <p className="muted">
-        Os preços aparecem no TikTok ao abrir o produto — é só tocar em
+        Os preços de alguns produtos já aparecem aqui no site. Os demais
+        mostram o preço no TikTok ao abrir o produto — é só tocar em
         &ldquo;Aperte aqui para comprar&rdquo;.
       </p>
 
@@ -47,6 +48,20 @@ export default function Produtos() {
             <article className="product-card" key={p.id}>
               <img src={p.imagem} alt={p.nome} loading="lazy" />
               <h3>{p.nome}</h3>
+              {p.preco ? (
+                <p className="product-price">
+                  {p.precoAntigo ? (
+                    <>
+                      <span className="product-price-old">
+                        de {p.precoAntigo} por{' '}
+                      </span>
+                      <strong>{p.preco}</strong>
+                    </>
+                  ) : (
+                    <strong>{p.preco}</strong>
+                  )}
+                </p>
+              ) : null}
               <a
                 className="btn"
                 href={p.link}
