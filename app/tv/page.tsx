@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import MediaPlayer from '../../components/MediaPlayer';
-import { loadChannel, loadMediaItems, youtubeEmbedUrl } from '../../lib/media';
+import { loadChannel, loadMediaItems, youtubeEmbedUrl, PORTAL_VIDEOS } from '../../lib/media';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
 
@@ -28,7 +28,11 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
         loadMediaItems('video', churchId),
       ]);
       setChannel(ch);
-      setVideos(items);
+      // Reels do portal (Pr WLenz) aparecem para todos os visitantes, com
+      // ou sem ?igreja=: depois dos vídeos do banco, antes dos exemplos.
+      const dbItems = items.filter((v) => !v.is_example);
+      const examples = items.filter((v) => v.is_example);
+      setVideos([...dbItems, ...PORTAL_VIDEOS, ...examples]);
     })();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);

@@ -43,6 +43,25 @@ export function youtubeEmbedUrl(url: string): string | null {
   return null;
 }
 
+// ---------- Instagram ----------
+
+// URL de embed oficial do Instagram para reels e posts:
+// instagram.com/reel/<codigo> ou instagram.com/p/<codigo> (com ou sem
+// www, com barra final ou parâmetros) vira o /embed/ correspondente.
+// Usa o embed oficial, sem depender de URLs assinadas (que expiram).
+// Retorna null se não for um link do Instagram.
+export function instagramEmbedUrl(url: string): string | null {
+  try {
+    const u = new URL(url.trim());
+    if (!u.hostname.endsWith('instagram.com')) return null;
+    const m = u.pathname.match(/^\/(reel|p)\/([A-Za-z0-9_-]+)/);
+    if (!m) return null;
+    return `https://www.instagram.com/${m[1]}/${m[2]}/embed/`;
+  } catch {
+    return null;
+  }
+}
+
 export function formatDuration(totalSeconds: number): string {
   const m = Math.floor(totalSeconds / 60);
   const s = totalSeconds % 60;
@@ -153,6 +172,38 @@ export const EXAMPLE_VIDEOS: MediaItem[] = [
     duration_text: '11 min',
     published_at: '2026-12-03T10:00:00.000Z',
     is_example: true,
+  },
+];
+
+// Reels do Instagram do Pr WLenz (@prwlenz) — vídeos do portal, não são
+// exemplos: aparecem na TV para todos os visitantes, com ou sem ?igreja=.
+// Tocam pelo embed oficial do Instagram (sem URLs assinadas, que expiram).
+export const PORTAL_VIDEOS: MediaItem[] = [
+  {
+    id: 'portal-reel-proverbios-4',
+    church_id: null,
+    kind: 'video',
+    title: 'Cuide do seu coração — Provérbios 4:18-23',
+    description:
+      'A Palavra de Deus nos ensina grandes princípios para uma vida de sabedoria: o caminho dos justos brilha cada vez mais. Guarde a Palavra no coração — do coração procedem as fontes da vida. — Pr WLenz',
+    media_url: 'https://www.instagram.com/reel/DfxFLkOuvzV/',
+    thumbnail_url: null,
+    duration_text: '0:48',
+    published_at: '2026-11-15T07:16:24.000Z',
+    is_example: false,
+  },
+  {
+    id: 'portal-reel-isaias-40',
+    church_id: null,
+    kind: 'video',
+    title: 'Deus não perdeu o controle da sua história — Isaías 40',
+    description:
+      'Você pode estar cansado, mas Deus não perdeu o controle da sua história! O Senhor fortalece o cansado e renova as forças dos que esperam nele. — Pr WLenz',
+    media_url: 'https://www.instagram.com/reel/Df-vnAvOdGE/',
+    thumbnail_url: null,
+    duration_text: '1:00',
+    published_at: '2026-11-20T14:37:20.000Z',
+    is_example: false,
   },
 ];
 

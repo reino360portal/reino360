@@ -1,6 +1,7 @@
-import { youtubeEmbedUrl } from '../lib/media';
+import { instagramEmbedUrl, youtubeEmbedUrl } from '../lib/media';
 
-// Player de mídia: YouTube (embed), vídeo direto (mp4/webm) ou áudio (mp3).
+// Player de mídia: Instagram (embed oficial), YouTube (embed), vídeo direto
+// (mp4/webm) ou áudio (mp3).
 export default function MediaPlayer({
   url,
   kind,
@@ -10,6 +11,21 @@ export default function MediaPlayer({
   kind: 'video' | 'audio';
   title: string;
 }) {
+  const ig = kind === 'video' ? instagramEmbedUrl(url) : null;
+  if (ig) {
+    return (
+      <div>
+        <div className="video-wrap">
+          <iframe src={ig} title={title} allowFullScreen />
+        </div>
+        <p className="muted">
+          <a href={url} target="_blank" rel="noreferrer">
+            Abrir no Instagram
+          </a>
+        </p>
+      </div>
+    );
+  }
   const yt = kind === 'video' ? youtubeEmbedUrl(url) : null;
   if (yt) {
     return (
