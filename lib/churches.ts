@@ -33,3 +33,30 @@ export async function listPublicEvents(churchId: string): Promise<ChurchEvent[]>
   if (error || !data) return [];
   return data as ChurchEvent[];
 }
+
+// Eventos públicos de todas as igrejas, do mais próximo para o mais
+// distante. Retorna junto o nome da igreja de cada evento. A política RLS
+// "public read public events" (schema.sql) já permite a leitura pública
+// de eventos com is_public = true.
+export interface PublicEvent extends ChurchEvent {
+  church_name: string | null;
+}
+
+export async function listAllPublicEvents(): Promise<PublicEvent[]> {
+  if (!isSupabaseConfigured()) return [];
+  const sb = getSupabase();
+  const now = new Date().toISOString();
+  const { data, error } = await sb
+    .from('events')
+    .select('*')
+    .eq('is_public', true)
+    .gte('starts_at', now)
+    .order('starts_at');
+  if (error || !data) return [];
+  const churches = await listChurches();
+  const nameById = new Map(churches.map((c) => [c.id, c.name]));
+  return (data as ChurchEvent[]).map((ev) => ({
+    ...ev,
+    church_name: nameById.get(ev.church_id) ?? null,
+  }));
+}

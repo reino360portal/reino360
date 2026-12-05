@@ -31,6 +31,17 @@ export default function Home() {
           height={941}
         />
       </picture>
+
+      {/* Botões reais das funções da capa (os nomes na imagem da capa não
+          são clicáveis — estes levam para as páginas funcionais). */}
+      <nav className="cover-links" aria-label="Funções do portal">
+        <Link className="btn" href="/estudos">Estudos Bíblicos</Link>
+        <Link className="btn" href="/tv">Mensagens e Vídeos</Link>
+        <Link className="btn" href="/cursos">Cursos e Capacitação</Link>
+        <Link className="btn" href="/eventos">Eventos e Agenda</Link>
+        <Link className="btn" href="/oracao">Pedidos de Oração</Link>
+      </nav>
+
       <section className="hero">
         <h1>Igrejas conectadas. Vidas transformadas.</h1>
         <p className="lead">
