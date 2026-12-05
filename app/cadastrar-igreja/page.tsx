@@ -12,14 +12,34 @@ import { PIX_PLANOS, PIX_COMPROVANTE_EMAIL } from '../../lib/pix';
 function PixPagamento({ plan }: { plan: ChurchPlan }) {
   const pix = PIX_PLANOS[plan];
   const [copiado, setCopiado] = useState(false);
+  const [falhou, setFalhou] = useState(false);
 
   async function copiar() {
+    // Tenta a área de transferência moderna; no celular ela pode ser
+    // bloqueada, então usa o método antigo (textarea + execCommand) e,
+    // se nada funcionar, avisa para copiar o código à mão.
     try {
       await navigator.clipboard.writeText(pix.copiaECola);
       setCopiado(true);
       setTimeout(() => setCopiado(false), 3000);
+      return;
     } catch {
-      // Se o navegador bloquear a cópia, o código está visível para copiar à mão.
+      // continua para o método alternativo
+    }
+    try {
+      const area = document.createElement('textarea');
+      area.value = pix.copiaECola;
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.focus();
+      area.select();
+      document.execCommand('copy');
+      document.body.removeChild(area);
+      setCopiado(true);
+      setTimeout(() => setCopiado(false), 3000);
+    } catch {
+      setFalhou(true);
     }
   }
 
@@ -33,7 +53,14 @@ function PixPagamento({ plan }: { plan: ChurchPlan }) {
           {copiado ? 'Código copiado!' : 'Copiar código Pix'}
         </button>
       </p>
-      <p className="pix-codigo">{pix.copiaECola}</p>
+      {falhou && <p className="error">Não consegui copiar automaticamente. Aperte e segure o código abaixo, toque em &ldquo;Selecionar tudo&rdquo; e depois em &ldquo;Copiar&rdquo;.</p>}
+      <p className="pix-codigo" onClick={(e) => {
+        const range = document.createRange();
+        range.selectNodeContents(e.currentTarget);
+        const sel = window.getSelection();
+        sel?.removeAllRanges();
+        sel?.addRange(range);
+      }}>{pix.copiaECola}</p>
       <p className="muted">
         Depois de pagar, envie o comprovante para {PIX_COMPROVANTE_EMAIL} com o
         nome da igreja, para liberarmos o painel completo.
