@@ -366,4 +366,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AobP9tU7e-wk6rY/',
     imagem: IMG('1f2f49ebd19d44ad92456caf21125022'),
   },
+  {
+    id: 'pote-com-versiculos-biblicos',
+    nome: 'Pote com Versículos Bíblicos — Pote da Esperança',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Ao7ndcXpv-0gkfR/',
+    imagem: IMG('d134c2328d804caea0c120352626faea'),
+  },
 ];
