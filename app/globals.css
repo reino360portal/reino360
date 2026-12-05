@@ -54,3 +54,6 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .product-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 8px; display: block; }
 .product-card h3 { margin: 0.75rem 0 1rem; font-size: 1rem; flex: 1; }
 .product-card .btn { text-align: center; }
+.pix-box { background: #121a45; border: 1px solid #f5c542; border-radius: 12px; padding: 1.25rem; margin: 1.5rem 0; text-align: center; }
+.pix-box img { background: #fff; padding: 0.5rem; border-radius: 8px; }
+.pix-codigo { word-break: break-all; font-size: 0.8rem; background: #0a0f2e; border: 1px solid #2a3560; border-radius: 8px; padding: 0.75rem; text-align: left; }

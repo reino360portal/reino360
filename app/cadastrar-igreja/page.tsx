@@ -3,10 +3,45 @@
 import { useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
 import { slugify, type ChurchPlan } from '../../lib/types';
+import { PIX_PLANOS, PIX_COMPROVANTE_EMAIL } from '../../lib/pix';
 
 // Criar a página da igreja: só para igrejas pagantes (Pro ou Master).
-// A cobrança (PIX/cartão) ainda não está implementada — ver README.
+// O pagamento é via Pix (QR Code + copia e cola) e a liberação do plano é
+// manual: a igreja envia o comprovante para reino360oficial@gmail.com.
 // O cadastro cria a igreja com plan_status "pendente" até a assinatura ser confirmada.
+function PixPagamento({ plan }: { plan: ChurchPlan }) {
+  const pix = PIX_PLANOS[plan];
+  const [copiado, setCopiado] = useState(false);
+
+  async function copiar() {
+    try {
+      await navigator.clipboard.writeText(pix.copiaECola);
+      setCopiado(true);
+      setTimeout(() => setCopiado(false), 3000);
+    } catch {
+      // Se o navegador bloquear a cópia, o código está visível para copiar à mão.
+    }
+  }
+
+  return (
+    <div className="pix-box">
+      <h2>Pagamento via Pix — Plano {pix.nome} ({pix.valor})</h2>
+      <p>Escaneie o QR Code com o aplicativo do seu banco ou copie o código abaixo:</p>
+      <img src={pix.qr} alt={`QR Code Pix do plano ${pix.nome}`} width={220} height={220} />
+      <p>
+        <button className="btn" type="button" onClick={copiar}>
+          {copiado ? 'Código copiado!' : 'Copiar código Pix'}
+        </button>
+      </p>
+      <p className="pix-codigo">{pix.copiaECola}</p>
+      <p className="muted">
+        Depois de pagar, envie o comprovante para {PIX_COMPROVANTE_EMAIL} com o
+        nome da igreja, para liberarmos o painel completo.
+      </p>
+    </div>
+  );
+}
+
 export default function CadastrarIgrejaPage() {
   const [name, setName] = useState('');
   const [city, setCity] = useState('');
@@ -51,9 +86,11 @@ export default function CadastrarIgrejaPage() {
         <h1>Página criada</h1>
         <p className="notice">
           Sua igreja foi cadastrada com status pendente. Para ativar o painel
-          completo, confirme a assinatura do plano (a cobrança será ligada em
-          etapa futura — ver README). Depois, acesse o Painel da igreja.
+          completo, pague a assinatura do plano via Pix abaixo e envie o
+          comprovante para {PIX_COMPROVANTE_EMAIL} com o nome da igreja.
+          Depois, acesse o Painel da igreja.
         </p>
+        <PixPagamento plan={plan} />
       </>
     );
   }
@@ -78,6 +115,7 @@ export default function CadastrarIgrejaPage() {
         {error && <p className="error">{error}</p>}
         <button className="btn" type="submit">Criar página da igreja</button>
       </form>
+      <PixPagamento plan={plan} />
       <p className="muted">Você precisa estar logado com a conta da igreja antes de criar a página.</p>
     </>
   );
