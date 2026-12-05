@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import MediaPlayer from '../../components/MediaPlayer';
-import { loadChannel, loadMediaItems, youtubeEmbedUrl, PORTAL_VIDEOS } from '../../lib/media';
+import { loadChannel, loadMediaItems, youtubeEmbedUrl, youtubeNocookieEmbedUrl, PORTAL_VIDEOS, HARPA_VIDEOS } from '../../lib/media';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
 
@@ -104,6 +104,37 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
             {v.is_example && <p className="muted">Exemplo</p>}
           </div>
         ))}
+      </div>
+
+      <h2>Hinos da Harpa Cristã</h2>
+      <p className="muted">
+        Hinos antigos da Harpa Cristã, de domínio público — letra e melodia
+        livres de direitos autorais. As gravações pertencem aos canais que as
+        produziram e são exibidas aqui pelo player oficial do YouTube.
+      </p>
+      <div className="grid">
+        {HARPA_VIDEOS.map((v) => {
+          const embed = youtubeNocookieEmbedUrl(v.media_url);
+          return (
+            <div className="card" key={v.id}>
+              {embed ? (
+                <div className="video-wrap">
+                  <iframe
+                    src={embed}
+                    title={v.title}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                </div>
+              ) : (
+                <MediaPlayer url={v.media_url} kind="video" title={v.title} />
+              )}
+              <h3>{v.title}</h3>
+              {v.duration_text && <p className="muted">{v.duration_text}</p>}
+              {v.description && <p>{v.description}</p>}
+            </div>
+          );
+        })}
       </div>
     </>
   );

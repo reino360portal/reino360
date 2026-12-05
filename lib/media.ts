@@ -118,6 +118,23 @@ export const DEFAULT_YOUTUBE_MUSIC_URL =
 export const DEFAULT_YOUTUBE_MUSIC_TITLE =
   'LOUVORES GOSPEL 2026 — 1h30 de Adoração';
 
+// URL de embed do YouTube sem rastreadores (youtube-nocookie), como o
+// vídeo de louvor da rádio. Aceita link do YouTube (watch?v=, youtu.be,
+// /live/, /embed/) ou o ID direto. Retorna null se não der para
+// identificar o vídeo.
+export function youtubeNocookieEmbedUrl(url: string | null | undefined): string | null {
+  if (!url) return null;
+  const trimmed = url.trim();
+  if (!trimmed) return null;
+  // ID direto (11 caracteres)
+  if (/^[\w-]{11}$/.test(trimmed)) {
+    return `https://www.youtube-nocookie.com/embed/${trimmed}`;
+  }
+  const id = youtubeVideoId(trimmed);
+  if (!id) return null;
+  return `https://www.youtube-nocookie.com/embed/${id}`;
+}
+
 // URL de embed (youtube-nocookie, sem rastreadores) do vídeo de louvor.
 // Aceita link do YouTube (watch?v=, youtu.be, /live/, /embed/) ou o ID
 // direto. Retorna null se não der para identificar o vídeo.
@@ -202,6 +219,167 @@ export const PORTAL_VIDEOS: MediaItem[] = [
     thumbnail_url: null,
     duration_text: '1:00',
     published_at: '2026-11-20T14:37:20.000Z',
+    is_example: false,
+  },
+];
+
+// Hinos da Harpa Cristã — vídeos do portal, não são exemplos: aparecem
+// na TV para todos os visitantes, com ou sem ?igreja=. Os 640 hinos da
+// Harpa Cristã são de domínio público (letra e melodia livres de direitos
+// autorais); cada gravação pertence ao canal que a produziu — por isso os
+// vídeos só são incorporados pelo player oficial do YouTube
+// (youtube-nocookie), sem baixar nem subir o arquivo. Coletâneas primeiro
+// (deixam a TV rodando sem parar), hinos avulsos com letra depois.
+export const HARPA_VIDEOS: MediaItem[] = [
+  // Coletâneas
+  {
+    id: 'harpa-1-hora',
+    church_id: null,
+    kind: 'video',
+    title: '1 Hora de Hinos da Harpa Cristã',
+    description:
+      'Coletânea com vários hinos da Harpa Cristã — deixe a TV rodando.',
+    media_url: 'https://www.youtube.com/watch?v=PpNn04prHro',
+    thumbnail_url: null,
+    duration_text: '1:04:29',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-10-hinos-eternos',
+    church_id: null,
+    kind: 'video',
+    title: 'Harpa Cristã | 10 Hinos Eternos para Momentos com Deus',
+    description:
+      'Coletânea com 10 hinos eternos da Harpa Cristã para momentos com Deus.',
+    media_url: 'https://www.youtube.com/watch?v=IX50TLWAI_E',
+    thumbnail_url: null,
+    duration_text: '36:32',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-coletanea-11-hinos',
+    church_id: null,
+    kind: 'video',
+    title: 'Coletânea – Hinos da Harpa Cristã (11 Hinos Eternos)',
+    description:
+      'Coletânea de louvor tradicional com 11 hinos eternos da Harpa Cristã.',
+    media_url: 'https://www.youtube.com/watch?v=4HIv8W3--78',
+    thumbnail_url: null,
+    duration_text: '37:38',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-vol-4',
+    church_id: null,
+    kind: 'video',
+    title: 'Os Melhores Hinos da Harpa Cristã – Vol. 4',
+    description:
+      'Coletânea com os melhores hinos da Harpa Cristã — deixe a TV rodando.',
+    media_url: 'https://www.youtube.com/watch?v=KuxhsO3DD0s',
+    thumbnail_url: null,
+    duration_text: '31:29',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-louvores-antigos-letra',
+    church_id: null,
+    kind: 'video',
+    title: 'Os Melhores Hinos da Harpa Cristã | Louvores Antigos | Letra na Tela',
+    description:
+      'Hinos antigos da Harpa Cristã com letra na tela — deixe a TV rodando.',
+    media_url: 'https://www.youtube.com/watch?v=9CPo0xRHFyk',
+    thumbnail_url: null,
+    duration_text: '26:39',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  // Hinos avulsos (com letra)
+  {
+    id: 'harpa-303-precisamos-de-jesus',
+    church_id: null,
+    kind: 'video',
+    title: 'Hino 303 – "Precisamos de Jesus!"',
+    description: 'Hino 303 da Harpa Cristã, com letra.',
+    media_url: 'https://www.youtube.com/watch?v=PwiPT2cpWJ8',
+    thumbnail_url: null,
+    duration_text: '3:13',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-184-meu-jesus',
+    church_id: null,
+    kind: 'video',
+    title: 'Hino 184 – "Meu Jesus, Meu Jesus"',
+    description: 'Hino 184 da Harpa Cristã, com letra.',
+    media_url: 'https://www.youtube.com/watch?v=0xNwCzjhihs',
+    thumbnail_url: null,
+    duration_text: '3:37',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-597-gracas-dou',
+    church_id: null,
+    kind: 'video',
+    title: 'Hino 597 – "Graças Dou"',
+    description: 'Hino 597 da Harpa Cristã, com letra.',
+    media_url: 'https://www.youtube.com/watch?v=LHmH5PxwGTA',
+    thumbnail_url: null,
+    duration_text: '2:49',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-392-peregrinos-somos',
+    church_id: null,
+    kind: 'video',
+    title: 'Hino 392 – "Peregrinos Somos"',
+    description: 'Hino 392 da Harpa Cristã, com letra.',
+    media_url: 'https://www.youtube.com/watch?v=GqArTbPwiGU',
+    thumbnail_url: null,
+    duration_text: '4:48',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-351-felicidade-da-salvacao',
+    church_id: null,
+    kind: 'video',
+    title: 'Hino 351 – "A Felicidade da Salvação"',
+    description: 'Hino 351 da Harpa Cristã, com letra.',
+    media_url: 'https://www.youtube.com/watch?v=i4gPUMDnajM',
+    thumbnail_url: null,
+    duration_text: '4:51',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-279-ali-quero-ir',
+    church_id: null,
+    kind: 'video',
+    title: 'Hino 279 – "Ali Quero Ir, e Tu?"',
+    description: 'Hino 279 da Harpa Cristã, com letra.',
+    media_url: 'https://www.youtube.com/watch?v=85MIIXUzomc',
+    thumbnail_url: null,
+    duration_text: '3:45',
+    published_at: '2026-12-05T12:00:00.000Z',
+    is_example: false,
+  },
+  {
+    id: 'harpa-526-grandioso-es-tu',
+    church_id: null,
+    kind: 'video',
+    title: 'Hino 526 – "Grandioso És Tu"',
+    description: 'Hino 526 da Harpa Cristã, com letra.',
+    media_url: 'https://www.youtube.com/watch?v=QPAM6-TKKrQ',
+    thumbnail_url: null,
+    duration_text: '6:12',
+    published_at: '2026-12-05T12:00:00.000Z',
     is_example: false,
   },
 ];
