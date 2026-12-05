@@ -140,9 +140,8 @@ export function youtubeMusicEmbedUrl(url: string | null | undefined): string | n
 // dela no painel (aba "TV, Rádio e Podcast").
 
 const SAMPLE_VIDEO_1 =
-  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4';
-const SAMPLE_VIDEO_2 =
-  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4';
+  'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4';
+const SAMPLE_VIDEO_2 = 'https://media.w3.org/2010/05/sintel/trailer.mp4';
 const SAMPLE_AUDIO_1 = 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3';
 const SAMPLE_AUDIO_2 = 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3';
 
@@ -156,7 +155,7 @@ export const EXAMPLE_VIDEOS: MediaItem[] = [
       'Exemplo de vídeo gravado. Troque pelo link do culto da sua igreja no painel (aba "TV, Rádio e Podcast").',
     media_url: SAMPLE_VIDEO_1,
     thumbnail_url: null,
-    duration_text: '10 min',
+    duration_text: '5 seg',
     published_at: '2026-12-04T10:00:00.000Z',
     is_example: true,
   },
@@ -169,7 +168,7 @@ export const EXAMPLE_VIDEOS: MediaItem[] = [
       'Exemplo de pregação gravada. Cadastre o link do YouTube ou do arquivo de vídeo da sua igreja no painel.',
     media_url: SAMPLE_VIDEO_2,
     thumbnail_url: null,
-    duration_text: '11 min',
+    duration_text: '52 seg',
     published_at: '2026-12-03T10:00:00.000Z',
     is_example: true,
   },

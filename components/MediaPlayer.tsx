@@ -15,7 +15,7 @@ export default function MediaPlayer({
   if (ig) {
     return (
       <div>
-        <div className="video-wrap">
+        <div className="video-wrap-vertical">
           <iframe src={ig} title={title} allowFullScreen />
         </div>
         <p className="muted">
