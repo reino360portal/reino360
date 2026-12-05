@@ -9,7 +9,7 @@ nav a { color: #dfe4ff; text-decoration: none; }
 nav a:hover { color: #f5c542; }
 main { max-width: 1080px; margin: 0 auto; padding: 1.5rem; }
 footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top: 1px solid #26306b; }
-.hero-cover { width: 100%; border-radius: 12px; display: block; }
+.hero-cover { width: 100%; height: auto; object-fit: cover; border-radius: 12px; display: block; }
 .hero { text-align: center; padding: 2rem 0 1rem; }
 .hero h1 { font-size: 2.2rem; margin: 0.5rem 0; }
 .hero p.lead { font-size: 1.15rem; color: #dfe4ff; }
@@ -41,5 +41,11 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .media-card .media-icon { font-size: 2.5rem; line-height: 1; }
 .media-card h2, .media-card h3 { margin: 0.5rem 0; color: #fff; }
 .media-card p { color: #dfe4ff; margin: 0.5rem 0 1rem; }
+.verse-day { background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; text-align: center; }
+.verse-day h2 { margin: 0 0 0.25rem; color: #fff; }
+.verse-day .verse-date { color: #9aa3c7; font-size: 0.9rem; margin: 0 0 1rem; }
+.verse-day .verse-word { display: inline-block; background: #f5c542; color: #1a1400; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 0.25rem 0.9rem; border-radius: 999px; font-size: 0.85rem; }
+.verse-day blockquote { font-size: 1.25rem; font-style: italic; color: #fff; margin: 1rem 0 0.5rem; }
+.verse-day cite { color: #f5c542; font-style: normal; font-weight: 700; }
 .live-badge { color: #ff5a5a; font-weight: 800; letter-spacing: 0.05em; }
 .studio-video { width: 100%; max-height: 360px; border-radius: 12px; background: #000; margin: 0.5rem 0; }

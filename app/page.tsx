@@ -1,6 +1,6 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import LeadForm from '../components/LeadForm';
+import VersiculoDoDia from '../components/VersiculoDoDia';
 import { PLANS } from '../lib/types';
 
 const MODULES = [
@@ -17,14 +17,19 @@ const MODULES = [
 export default function Home() {
   return (
     <>
-      <Image
-        className="hero-cover"
-        src="/capa.jpg"
-        alt="Reino360 — Ecossistema Cristão: unindo igrejas e famílias através do amor de Cristo"
-        width={1672}
-        height={941}
-        priority
-      />
+      {/* Capa responsiva: no celular usa o recorte vertical (capa-mobile.jpg),
+          que mantém título, cruz e textos legíveis sem esticar; no computador
+          usa a capa larga original. */}
+      <picture>
+        <source media="(max-width: 768px)" srcSet="/capa-mobile.jpg" />
+        <img
+          className="hero-cover"
+          src="/capa.jpg"
+          alt="Reino360 — Ecossistema Cristão: unindo igrejas e famílias através do amor de Cristo"
+          width={1672}
+          height={941}
+        />
+      </picture>
       <section className="hero">
         <h1>Igrejas conectadas. Vidas transformadas.</h1>
         <p className="lead">
@@ -58,6 +63,8 @@ export default function Home() {
         Também temos o <Link href="/podcast">Podcast Reino360</Link> — episódios
         em áudio e vídeo, e um estúdio para gravar o seu.
       </p>
+
+      <VersiculoDoDia />
 
       <h2>O ecossistema</h2>
       <div className="grid">
