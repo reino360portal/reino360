@@ -462,6 +462,19 @@ export const EXAMPLE_AUDIOS: MediaItem[] = [
 
 export const EXAMPLE_EPISODES: PodcastEpisode[] = [
   {
+    id: 'portal-devocional-1',
+    church_id: null,
+    title: 'Devocional do Dia — Não temas (Isaías 41:10)',
+    description:
+      'O devocional diário do Reino360 em áudio: uma palavra de fé e uma oração para começar o dia. Novo devocional todo dia às 06:00, na página inicial do portal.',
+    media_url:
+      'https://hdquodtijtlcesrbnnpu.supabase.co/storage/v1/object/public/devocionais/devocional-1-audio.mp3',
+    media_kind: 'audio',
+    duration_seconds: 60,
+    published_at: '2026-12-05T09:00:00.000Z',
+    is_example: false,
+  },
+  {
     id: 'ex-ep-1',
     church_id: null,
     title: 'Episódio de exemplo — Fé em tempos difíceis',

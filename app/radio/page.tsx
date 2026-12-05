@@ -55,6 +55,13 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const spotifyUrl = spotifyEmbedUrl(
     channel?.spotify_playlist_url || DEFAULT_SPOTIFY_PLAYLIST_URL,
   );
+  // Seções fixas do portal: Harpa Cristã e louvores antigos no YouTube.
+  const harpaUrl = youtubeMusicEmbedUrl(
+    'https://www.youtube.com/watch?v=PpNn04prHro',
+  );
+  const antigosUrl = youtubeMusicEmbedUrl(
+    'https://www.youtube.com/watch?v=9CPo0xRHFyk',
+  );
 
   return (
     <>
@@ -105,6 +112,48 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
           </div>
         ) : (
           <p className="muted">Vídeo de louvor indisponível no momento.</p>
+        )}
+      </div>
+
+      <h2>Harpa Cristã — 1 hora de hinos</h2>
+      <div className="card">
+        <h3>Hinos da Harpa Cristã</h3>
+        <p>
+          Os hinos que marcaram gerações, em sequência: aperte o play e deixe
+          tocando na sua casa, no trabalho ou na igreja.
+        </p>
+        {harpaUrl ? (
+          <div className="video-wrap">
+            <iframe
+              src={harpaUrl}
+              title="Harpa Cristã — 1 hora de hinos"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        ) : (
+          <p className="muted">Vídeo indisponível no momento.</p>
+        )}
+      </div>
+
+      <h2>Louvores Antigos — letra na tela</h2>
+      <div className="card">
+        <h3>Louvores antigos com letra</h3>
+        <p>
+          Louvores antigos e inesquecíveis, com a letra na tela para você
+          cantar junto e adorar.
+        </p>
+        {antigosUrl ? (
+          <div className="video-wrap">
+            <iframe
+              src={antigosUrl}
+              title="Louvores Antigos — letra na tela"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        ) : (
+          <p className="muted">Vídeo indisponível no momento.</p>
         )}
       </div>
 

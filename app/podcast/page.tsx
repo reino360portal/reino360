@@ -32,7 +32,7 @@ export default function PodcastPage() {
       <h2>Episódios</h2>
       {hasExamples && (
         <p className="muted">
-          Os episódios abaixo são exemplos — a igreja pode trocá-los pelos
+          Alguns episódios abaixo são exemplos — a igreja pode trocá-los pelos
           próprios no painel.
         </p>
       )}

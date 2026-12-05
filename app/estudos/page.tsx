@@ -9,11 +9,32 @@ const ESTUDOS = [
     pages: '6 páginas',
   },
   {
+    title: 'Oração — Falando com Deus',
+    description:
+      'Estudo bíblico sobre a oração: o modelo do Pai Nosso, os tipos de oração, como criar o hábito de orar todos os dias e o que fazer quando Deus parece em silêncio. Com desafio prático de 7 dias.',
+    file: '/estudos/estudo-biblico-oracao.pdf',
+    pages: '4 páginas',
+  },
+  {
+    title: 'Fé — Vivendo pela fé',
+    description:
+      'Estudo bíblico sobre a fé: o que é crer de verdade, os exemplos de Hebreus 11 (Abraão, Moisés, Raabe e Davi), a fé que age e como fortalecer a sua fé. Base: "A fé é a certeza daquilo que esperamos" (Hebreus 11.1).',
+    file: '/estudos/estudo-biblico-fe.pdf',
+    pages: '3 páginas',
+  },
+  {
     title: 'Área Kids — Palavras Cruzadas e Perguntas e Respostas',
     description:
       'Atividades bíblicas para crianças de 4 a 12 anos: cruzadinhas e quiz com gabarito e certificado, para usar em casa, na escola dominical ou no culto infantil.',
     file: '/estudos/area-kids.pdf',
     pages: '8 páginas',
+  },
+  {
+    title: 'Área Kids 2 — Caça-Palavras e Perguntas e Respostas',
+    description:
+      'Mais atividades para crianças de 4 a 12 anos: dois caça-palavras (personagens e histórias da Bíblia), perguntas e respostas, versículo para decorar, gabarito e certificado.',
+    file: '/estudos/area-kids-2.pdf',
+    pages: '7 páginas',
   },
 ];
 
