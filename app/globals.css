@@ -29,12 +29,12 @@ footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top
    rodando, sem borda e sem fundo; o título "Devocional do Dia" fica
    ACIMA do vídeo (sobre a capa, não dentro do vídeo) e, enquanto o
    som não liga, um avisozinho "Toque para ouvir" aparece abaixo. */
-.devocional-capa { position: absolute; left: 3%; bottom: 17%; width: 14%; max-width: 64px; min-width: 56px; z-index: 3; display: flex; flex-direction: column; gap: 0.15rem; }
+.devocional-capa { position: absolute; left: 3%; bottom: 13%; width: 14%; max-width: 64px; min-width: 56px; z-index: 3; display: flex; flex-direction: column; gap: 0.15rem; }
 .devocional-capa video { width: 100%; aspect-ratio: 9 / 16; height: auto; object-fit: cover; display: block; background: #000; cursor: pointer; border-radius: 8px; }
 .devocional-capa-titulo { margin: 0; text-align: center; font-size: 0.6rem; font-weight: 800; color: #f5c542; line-height: 1.1; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9); pointer-events: none; }
 .devocional-capa-ouvir { margin: 0; text-align: center; font-size: 0.52rem; font-weight: 700; color: #ffffff; line-height: 1.1; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9); pointer-events: none; }
 @media (max-width: 768px) {
-  .devocional-capa { left: 3%; bottom: 17%; width: 12%; max-width: 44px; min-width: 40px; }
+  .devocional-capa { left: 3%; bottom: 13%; width: 12%; max-width: 44px; min-width: 40px; }
   .devocional-capa-titulo { font-size: 0.5rem; }
   .devocional-capa-ouvir { font-size: 0.46rem; }
 }
