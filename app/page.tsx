@@ -40,6 +40,25 @@ export default function Home() {
         </p>
       </section>
 
+      <section className="media-cards" aria-label="TV e Rádio online">
+        <Link className="media-card" href="/tv">
+          <span className="media-icon" aria-hidden="true">▶</span>
+          <h2>TV Online</h2>
+          <p>Assista aos cultos e às pregações ao vivo e gravados, direto no portal.</p>
+          <span className="btn">Assistir ao vivo</span>
+        </Link>
+        <Link className="media-card" href="/radio">
+          <span className="media-icon" aria-hidden="true">♪</span>
+          <h2>Rádio Online</h2>
+          <p>Louvores, devocionais e programas ao vivo e gravados, com playlist de louvor do Spotify.</p>
+          <span className="btn">Ouvir agora</span>
+        </Link>
+      </section>
+      <p className="muted">
+        Também temos o <Link href="/podcast">Podcast Reino360</Link> — episódios
+        em áudio e vídeo, e um estúdio para gravar o seu.
+      </p>
+
       <h2>O ecossistema</h2>
       <div className="grid">
         {MODULES.map((m) => (
@@ -48,25 +67,6 @@ export default function Home() {
             <p>{m.text}</p>
           </div>
         ))}
-      </div>
-
-      <h2>TV, Rádio e Podcast</h2>
-      <div className="grid">
-        <div className="card">
-          <h3>TV Reino360</h3>
-          <p>Cultos e pregações ao vivo (YouTube) e vídeos gravados.</p>
-          <Link className="btn" href="/tv">Assistir</Link>
-        </div>
-        <div className="card">
-          <h3>Rádio Reino360</h3>
-          <p>Louvores, devocionais e programas ao vivo e gravados.</p>
-          <Link className="btn" href="/radio">Ouvir</Link>
-        </div>
-        <div className="card">
-          <h3>Podcast Reino360</h3>
-          <p>Episódios em áudio e vídeo — e um estúdio para gravar o seu.</p>
-          <Link className="btn" href="/podcast">Ouvir e gravar</Link>
-        </div>
       </div>
 
       <h2>Planos para a igreja</h2>

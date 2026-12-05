@@ -2,7 +2,13 @@
 
 import { useEffect, useState } from 'react';
 import MediaPlayer from '../../components/MediaPlayer';
-import { loadChannel, loadMediaItems } from '../../lib/media';
+import {
+  DEFAULT_SPOTIFY_PLAYLIST_TITLE,
+  DEFAULT_SPOTIFY_PLAYLIST_URL,
+  loadChannel,
+  loadMediaItems,
+  spotifyEmbedUrl,
+} from '../../lib/media';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
 
@@ -34,6 +40,12 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   }, []);
 
   const hasExamples = audios.some((a) => a.is_example);
+  // Playlist de louvor do Spotify: a da igreja, se configurada no painel;
+  // senão, a playlist de exemplo do portal.
+  const isDefaultSpotify = !channel?.spotify_playlist_url;
+  const spotifyUrl = spotifyEmbedUrl(
+    channel?.spotify_playlist_url || DEFAULT_SPOTIFY_PLAYLIST_URL,
+  );
 
   return (
     <>
@@ -59,6 +71,35 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
           </p>
         </div>
       )}
+
+      <h2>Louvor no Spotify</h2>
+      <div className="card">
+        <h3>
+          {isDefaultSpotify
+            ? DEFAULT_SPOTIFY_PLAYLIST_TITLE
+            : 'Playlist de louvor da igreja'}
+        </h3>
+        <p>
+          Aperte o play para ouvir louvores e adoração. Para ouvir a playlist
+          inteira, é só ter uma conta no Spotify (grátis). A igreja pode
+          trocar pela própria playlist no painel, na aba &ldquo;TV, Rádio e
+          Podcast&rdquo;.
+        </p>
+        {spotifyUrl ? (
+          <iframe
+            className="spotify-embed"
+            src={spotifyUrl}
+            width="100%"
+            height="380"
+            frameBorder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            title="Playlist de louvor no Spotify"
+          />
+        ) : (
+          <p className="muted">Playlist do Spotify indisponível no momento.</p>
+        )}
+      </div>
 
       <h2>Programas gravados</h2>
       {hasExamples && (

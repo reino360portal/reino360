@@ -52,6 +52,42 @@ export function formatDuration(totalSeconds: number): string {
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
+// ---------- Spotify ----------
+// Playlist de louvor de exemplo da rádio do portal.
+export const DEFAULT_SPOTIFY_PLAYLIST_ID = '061jx8DxM6A8V0qEQFxGT3';
+export const DEFAULT_SPOTIFY_PLAYLIST_URL =
+  'https://open.spotify.com/playlist/061jx8DxM6A8V0qEQFxGT3';
+export const DEFAULT_SPOTIFY_PLAYLIST_TITLE =
+  'GOSPEL 2027 — As mais ouvidas | Louvores e Adoração';
+
+// Extrai o ID da playlist de um link do Spotify
+// (open.spotify.com/playlist/ID, embed/playlist/ID) ou do ID direto.
+export function spotifyPlaylistId(url: string | null | undefined): string | null {
+  if (!url) return null;
+  const trimmed = url.trim();
+  if (!trimmed) return null;
+  // ID direto (22 caracteres alfanuméricos)
+  if (/^[A-Za-z0-9]{22}$/.test(trimmed)) return trimmed;
+  try {
+    const u = new URL(trimmed);
+    if (u.hostname.includes('spotify.com')) {
+      const m = u.pathname.match(/\/playlist\/([A-Za-z0-9]{22})/);
+      if (m) return m[1];
+    }
+  } catch {
+    // ignora
+  }
+  return null;
+}
+
+// URL de embed do player do Spotify (tema escuro). Retorna null se o
+// link não for uma playlist válida.
+export function spotifyEmbedUrl(url: string | null | undefined): string | null {
+  const id = spotifyPlaylistId(url);
+  if (!id) return null;
+  return `https://open.spotify.com/embed/playlist/${id}?theme=0`;
+}
+
 // ---------- Dados de exemplo ----------
 // Vídeos e áudios de exemplo (arquivos públicos de demonstração). São
 // marcados com is_example = true e a igreja deve trocá-los pelo conteúdo

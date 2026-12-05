@@ -34,5 +34,12 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; background: #000; margin: 0.5rem 0 1rem; }
 .video-wrap iframe, .video-wrap video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
 .audio-player { width: 100%; margin: 0.5rem 0; }
+.spotify-embed { width: 100%; height: 380px; border: 0; border-radius: 12px; margin: 0.5rem 0; }
+.media-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.media-card { display: block; text-decoration: none; color: #f5f1e6; background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.5rem; }
+.media-card:hover { background: #1a2458; }
+.media-card .media-icon { font-size: 2.5rem; line-height: 1; }
+.media-card h2, .media-card h3 { margin: 0.5rem 0; color: #fff; }
+.media-card p { color: #dfe4ff; margin: 0.5rem 0 1rem; }
 .live-badge { color: #ff5a5a; font-weight: 800; letter-spacing: 0.05em; }
 .studio-video { width: 100%; max-height: 360px; border-radius: 12px; background: #000; margin: 0.5rem 0; }

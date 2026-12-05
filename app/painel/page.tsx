@@ -62,6 +62,7 @@ export default function PainelPage() {
   const [tvIsLive, setTvIsLive] = useState(false);
   const [radioTitle, setRadioTitle] = useState('');
   const [radioStreamUrl, setRadioStreamUrl] = useState('');
+  const [radioSpotifyUrl, setRadioSpotifyUrl] = useState('');
   const [radioIsLive, setRadioIsLive] = useState(false);
   const [itemTitle, setItemTitle] = useState('');
   const [itemDesc, setItemDesc] = useState('');
@@ -102,7 +103,7 @@ export default function PainelPage() {
       const tv = (ch.data as MediaChannel[]).find((c) => c.kind === 'tv');
       const radio = (ch.data as MediaChannel[]).find((c) => c.kind === 'radio');
       if (tv) { setTvTitle(tv.title || ''); setTvLiveUrl(tv.live_url || ''); setTvIsLive(tv.is_live); }
-      if (radio) { setRadioTitle(radio.title || ''); setRadioStreamUrl(radio.live_url || ''); setRadioIsLive(radio.is_live); }
+      if (radio) { setRadioTitle(radio.title || ''); setRadioStreamUrl(radio.live_url || ''); setRadioSpotifyUrl(radio.spotify_playlist_url || ''); setRadioIsLive(radio.is_live); }
     }
     if (mi.data) setMediaItems(mi.data as MediaItem[]);
     if (pe.data) setPodcastEps(pe.data as PodcastEpisode[]);
@@ -163,7 +164,9 @@ export default function PainelPage() {
   }
 
   // TV / Rádio ao vivo: cria o canal da igreja ou atualiza o existente.
-  async function saveChannel(kind: 'tv' | 'radio', title: string, liveUrl: string, isLive: boolean) {
+  // spotifyPlaylistUrl só vale para a rádio. Se o banco ainda não tiver
+  // a coluna (migration 001 não rodada), salva sem ela e avisa.
+  async function saveChannel(kind: 'tv' | 'radio', title: string, liveUrl: string, isLive: boolean, spotifyPlaylistUrl?: string) {
     setError('');
     setNotice('');
     const sb = getSupabase();
@@ -173,10 +176,26 @@ export default function PainelPage() {
       .eq('church_id', churchId)
       .eq('kind', kind)
       .maybeSingle();
-    const row = { title, live_url: liveUrl || null, is_live: isLive, updated_at: new Date().toISOString() };
-    const { error: err } = existing
-      ? await sb.from('media_channels').update(row).eq('id', existing.id)
-      : await sb.from('media_channels').insert({ ...row, church_id: churchId, kind });
+    const row: Record<string, unknown> = { title, live_url: liveUrl || null, is_live: isLive, updated_at: new Date().toISOString() };
+    if (kind === 'radio' && spotifyPlaylistUrl !== undefined) {
+      row.spotify_playlist_url = spotifyPlaylistUrl.trim() || null;
+    }
+    const upsert = async (r: Record<string, unknown>) => existing
+      ? sb.from('media_channels').update(r).eq('id', existing.id)
+      : sb.from('media_channels').insert({ ...r, church_id: churchId, kind });
+    let { error: err } = await upsert(row);
+    if (err && err.message.includes('spotify_playlist_url')) {
+      delete row.spotify_playlist_url;
+      ({ error: err } = await upsert(row));
+      if (!err) {
+        setNotice(
+          (kind === 'tv' ? 'TV ao vivo salva.' : 'Rádio ao vivo salva.') +
+          ' A playlist do Spotify só vai valer depois de rodar a migration 001_tv_radio_podcast.sql no SQL Editor do Supabase.',
+        );
+        loadAll(churchId);
+        return;
+      }
+    }
     if (err) setError(err.message);
     else {
       setNotice(kind === 'tv' ? 'TV ao vivo salva.' : 'Rádio ao vivo salva.');
@@ -389,7 +408,7 @@ export default function PainelPage() {
           </form>
 
           <h3>Rádio ao vivo (stream de áudio)</h3>
-          <form onSubmit={(e) => { e.preventDefault(); saveChannel('radio', radioTitle, radioStreamUrl, radioIsLive); }}>
+          <form onSubmit={(e) => { e.preventDefault(); saveChannel('radio', radioTitle, radioStreamUrl, radioIsLive, radioSpotifyUrl); }}>
             <label>Título da rádio<input value={radioTitle} onChange={(e) => setRadioTitle(e.target.value)} placeholder="Ex.: Rádio Reino360" /></label>
             <label>
               Endereço do stream (URL do áudio ao vivo)
@@ -399,6 +418,19 @@ export default function PainelPage() {
                 placeholder="Ex.: https://stream.exemplo.com/radio.mp3"
               />
             </label>
+            <label>
+              Playlist de louvor do Spotify
+              <input
+                value={radioSpotifyUrl}
+                onChange={(e) => setRadioSpotifyUrl(e.target.value)}
+                placeholder="Ex.: https://open.spotify.com/playlist/061jx8DxM6A8V0qEQFxGT3"
+              />
+            </label>
+            <p className="muted">
+              Cole o link da playlist de louvor da igreja (ou o ID dela). Ela
+              aparece na página da rádio. Sem preencher, vale a playlist de
+              exemplo do portal.
+            </p>
             <label>
               <input
                 type="checkbox"

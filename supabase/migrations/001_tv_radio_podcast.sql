@@ -24,6 +24,11 @@ create unique index if not exists media_channels_church_kind_idx
 create unique index if not exists media_channels_portal_kind_idx
   on media_channels (kind) where church_id is null;
 
+-- Playlist de louvor do Spotify da rádio (link ou ID). Se vazio, a página
+-- da rádio usa a playlist de exemplo do portal.
+alter table media_channels
+  add column if not exists spotify_playlist_url text;
+
 -- ================= Vídeos e áudios gravados =================
 create table if not exists media_items (
   id uuid primary key default gen_random_uuid(),
@@ -93,6 +98,11 @@ values
   (null, 'tv', 'TV Reino360 — ao vivo', null, false),
   (null, 'radio', 'Rádio Reino360 — ao vivo', null, false)
 on conflict do nothing;
+
+-- Playlist de louvor de exemplo da rádio do portal (Spotify).
+update media_channels
+  set spotify_playlist_url = 'https://open.spotify.com/playlist/061jx8DxM6A8V0qEQFxGT3'
+  where church_id is null and kind = 'radio' and spotify_playlist_url is null;
 
 -- Vídeos e áudios de exemplo (arquivos públicos de demonstração).
 -- A igreja troca pelo conteúdo dela no painel.
