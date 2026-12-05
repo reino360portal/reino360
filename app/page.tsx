@@ -4,6 +4,7 @@ import VersiculoDoDia from '../components/VersiculoDoDia';
 import VersePushSubscribe from '../components/VersePushSubscribe';
 import AoVivoAgora from '../components/AoVivoAgora';
 import AnunciosDestaque from '../components/AnunciosDestaque';
+import { InstallAppCard } from '../components/InstallApp';
 import { PLANS } from '../lib/types';
 
 // Links invisíveis sobre os 5 ícones pequenos da capa (fileira inferior).
@@ -70,6 +71,8 @@ export default function Home() {
           A igreja paga para criar sua página.
         </p>
       </section>
+
+      <InstallAppCard />
 
       <AnunciosDestaque />
 

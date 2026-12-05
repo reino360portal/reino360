@@ -15,9 +15,8 @@ export default function Produtos() {
         portal. A compra é feita no TikTok Shop, no link de cada produto.
       </p>
       <p className="muted">
-        Os preços de alguns produtos já aparecem aqui no site. Os demais
-        mostram o preço no TikTok ao abrir o produto — é só tocar em
-        &ldquo;Aperte aqui para comprar&rdquo;.
+        Os preços já aparecem aqui no site, conferidos no TikTok. Para comprar,
+        é só tocar em &ldquo;Aperte aqui para comprar&rdquo;.
       </p>
 
       <div className="tabs" role="tablist" aria-label="Categorias de produtos">

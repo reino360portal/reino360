@@ -1,8 +1,7 @@
 // Produtos do TikTok Shopping indicados no portal Reino360.
 // Os preços foram conferidos um por um no TikTok (conta @vellenz01 logada)
 // e estão no campo `preco` (com `precoAntigo` quando havia desconto).
-// Os produtos sem `preco` ainda não tiveram o preço conferido: o visitante
-// vê o preço ao abrir o link no TikTok.
+// Todos os produtos têm o preço conferido e exibido no site.
 export type CategoriaProduto =
   | 'Camisetas Evangélicas'
   | 'Moda Feminina Evangélica'
@@ -213,6 +212,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Evangélica Glitter Rosa Feminina',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95ATwbH3DAP-lnYuY/',
+    precoAntigo: 'R$ 49,90',
+    preco: 'R$ 29,94',
     imagem: IMG('25799440fb9c45f0a53a1ba405e3df3f'),
   },
   {
@@ -220,6 +221,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Masculina Preta Leão NVI',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AwdB9K1M6-wI9zI/',
+    precoAntigo: 'R$ 72,90',
+    preco: 'R$ 52,90',
     imagem: IMG('19b0230350fe42469b8eefdcd69bded9'),
   },
   {
@@ -227,6 +230,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada com Abas Adesivas Flores Aquarela',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AwRFLoosX-Xscwy/',
+    precoAntigo: 'R$ 45,99',
+    preco: 'R$ 39,89',
     imagem: IMG('e0962f6b61aa4df69e85b3be7456eded'),
   },
   {
@@ -234,6 +239,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia de Estudo para o Cotidiano do Homem',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95Aw6UfrNL2-BvoNL/',
+    precoAntigo: 'R$ 89,99',
+    preco: 'R$ 46,99',
     imagem: IMG('fdcdcec1f6d44c0db3dbb724aa947463'),
   },
   {
@@ -241,6 +248,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Iluminada Letras Hiper Gigante',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AwPDUScoT-8ZaBF/',
+    precoAntigo: 'R$ 67,97',
+    preco: 'R$ 47,97',
     imagem: IMG('e30687e10068474b9c5864cc711f807c'),
   },
   {
@@ -248,6 +257,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada com Abas Adesivas Yeshua',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AwC73sCLw-XuoTn/',
+    precoAntigo: 'R$ 45,99',
+    preco: 'R$ 25,79',
     imagem: IMG('12ebff5d4def4bcb8dd13e77103ec4bc'),
   },
   {
@@ -255,6 +266,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Evangélica Preta Harpa e Corinhos',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AwbKu2nge-VLEW1/',
+    precoAntigo: 'R$ 56,90',
+    preco: 'R$ 29,19',
     imagem: IMG('22769b20e9204d16979a72eafa486bee'),
   },
   {
@@ -262,6 +275,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada com Abas Adesivas Raio Azul',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AwbVQASGR-LO0Xw/',
+    precoAntigo: 'R$ 49,99',
+    preco: 'R$ 28,19',
     imagem: IMG('8acac222fde648adb27a11804450d698'),
   },
   {
@@ -269,6 +284,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Rosa Harpa e Corinhos Full Color',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AwvRPPtQ8-oNZbB/',
+    precoAntigo: 'R$ 52,90',
+    preco: 'R$ 32,90',
     imagem: IMG('3b0cd292be73477693e64fdaa577bb9c'),
   },
   {
@@ -276,6 +293,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Hipergigante Luxo Bicolor Caramelo',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AK6yGQe8f-jwD4O/',
+    precoAntigo: 'R$ 59,99',
+    preco: 'R$ 29,99',
     imagem: IMG('94047c519d274acba52aebb698751982'),
   },
   {
@@ -283,6 +302,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Capa Flexível Couro Marrom NTLH',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AE1xC7vBv-SrvpF/',
+    precoAntigo: 'R$ 89,99',
+    preco: 'R$ 43,99',
     imagem: IMG('dfa305cf9a52446d8bd6c9a660714bb5'),
   },
   {
@@ -290,6 +311,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Casal Bíblia de Estudo para o Cotidiano',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AE8NSF1xD-ZQI73/',
+    precoAntigo: 'R$ 169,99',
+    preco: 'R$ 122,99',
     imagem: IMG('0267600b1f5644c08aa44b4031e5bb3b'),
   },
   {
@@ -297,6 +320,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Cor Marrom Letra Gigante Capa Semi Flexível',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AE6YSjtrL-wIXez/',
+    precoAntigo: 'R$ 60,90',
+    preco: 'R$ 29,23',
     imagem: IMG('6dfd034ae10b4948a4cfd9922417220c'),
   },
   {
@@ -304,6 +329,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Feminina Jumbo Luxo Lady Lilás',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AEhJm1vyd-7dkXP/',
+    precoAntigo: 'R$ 99,99',
+    preco: 'R$ 51,99',
     imagem: IMG('f9afb22ba8d24ab189eb683ddcaa0c31'),
   },
   {
@@ -311,6 +338,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada RC Slim com Harpa Luxo Marrom',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AEfYtXuFS-EuJgC/',
+    precoAntigo: 'R$ 98,50',
+    preco: 'R$ 78,50',
     imagem: IMG('7d29f2a59cb24fdc967512dad503beae'),
   },
   {
@@ -318,6 +347,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Sagrada Couro Soft ACF Capa Marrom',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AEmY7dABa-c78gk/',
+    precoAntigo: 'R$ 105,80',
+    preco: 'R$ 69,93',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4e9728cf2a2348c48715b6ea35313ac3~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -325,6 +356,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia com Harpa Alça Corrente Zíper Bolso Externo',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AEqsHamGM-8uxxh/',
+    precoAntigo: 'R$ 79,90',
+    preco: 'R$ 47,85',
     imagem: IMG('a5954454b66b4d17a816d35b99b3a704'),
   },
   {
@@ -332,6 +365,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caneca Personalizada Seja Forte e Corajosa',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95AEtNWyK1o-0H05A/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 25,14',
     imagem: IMG('419e1a37e49c4874935b7b64cbb1066b'),
   },
   {
@@ -348,6 +383,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional Crianças com Deus — 365 Dias de Descobertas',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95AE3VqTvt3-MqTC1/',
+    preco: 'R$ 35,90',
     imagem: IMG('8bff9fd1652e44b0a3e9744dcf246187'),
   },
   {
@@ -355,6 +391,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 10 Canetas com Marcador de Página Bíblico',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95AEEv9wcNd-jGhdN/',
+    precoAntigo: 'R$ 69,90',
+    preco: 'R$ 29,94',
     imagem: IMG('aac3f411e7fb41b48a04ffd92966b46c'),
   },
   {
@@ -362,6 +400,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Copo Garrafa Térmica 900ml Frase Religiosa',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95AodXvnrVP-qasoV/',
+    precoAntigo: 'R$ 110,00',
+    preco: 'R$ 46,90',
     imagem: IMG('7e1c8f3412f2430ea51a0efe6ec8d3ad'),
   },
   {
@@ -369,6 +409,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conjunto Feminino Alfaiataria Modesta Saia Longa e Blusa',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95AoLX578Rb-RF8BU/',
+    precoAntigo: 'R$ 74,90',
+    preco: 'R$ 54,90',
     imagem: IMG('ee463922591348a2b668dcff6408237c'),
   },
   {
@@ -376,6 +418,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Combo Caneca + Bíblia Sagrada NVI Rosa Flor',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95AoBjHPrc8-ZCqs8/',
+    precoAntigo: 'R$ 69,90',
+    preco: 'R$ 49,90',
     imagem: IMG('48db6b08e0ce4efcb4770c266625beac'),
   },
   {
@@ -383,6 +427,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Quarto de Guerra para Mulheres',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95AoUea9Vch-p8fiy/',
+    precoAntigo: 'R$ 59,90',
+    preco: 'R$ 19,90',
     imagem: IMG('c96b1898ae234387a70fc0ddfe48132b'),
   },
   {
@@ -390,6 +436,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional 2027 Mulheres — 365 Dias ao Lado de Deus',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95AoPsVV7Ye-NMwg6/',
+    precoAntigo: 'R$ 49,90',
+    preco: 'R$ 34,90',
     imagem: IMG('9d963d82a80c4763bdd3465402a09fc7'),
   },
   {
@@ -397,6 +445,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Véu CCB Congregação Cristã Luxo Mod Bico',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95AomNjTxf3-4LIpi/',
+    precoAntigo: 'R$ 79,90',
+    preco: 'R$ 59,90',
     imagem: IMG('b29630deb4bd479ead667b1b9fab7ad3'),
   },
   {
@@ -404,6 +454,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caneca Cristã com Versículo Bíblico Floral 325ml',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95AobP9tU7e-wk6rY/',
+    precoAntigo: 'R$ 40,90',
+    preco: 'R$ 24,54',
     imagem: IMG('1f2f49ebd19d44ad92456caf21125022'),
   },
   {
@@ -411,6 +463,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pote com Versículos Bíblicos — Pote da Esperança',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95Ao7ndcXpv-0gkfR/',
+    precoAntigo: 'R$ 79,00',
+    preco: 'R$ 38,99',
     imagem: IMG('d134c2328d804caea0c120352626faea'),
   },
   {
@@ -418,6 +472,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Enfeite Decorativo Cristão Foi Por Você',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95AoTHCdKo8-Sy9wD/',
+    precoAntigo: 'R$ 39,00',
+    preco: 'R$ 26,60',
     imagem: IMG('90845b4a70da4695bc9d045e36a7feb7'),
   },
   {
@@ -425,6 +481,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Boné Jesus Salva Unissex Aba Curva Ajustável',
     categoria: 'Moda Masculina Evangélica',
     link: 'https://vt.tiktok.com/ZS95D11jLtq4q-lw6oX/',
+    precoAntigo: 'R$ 49,90',
+    preco: 'R$ 29,94',
     imagem: IMG('7280d957f64247c898204f48d76aa2c2'),
   },
   {
@@ -432,6 +490,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Café com Deus Pai 2026',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95D1Y3fdhpD-ZIpfE/',
+    precoAntigo: 'R$ 49,90',
+    preco: 'R$ 28,44',
     imagem: IMG('ab0816cf60114c418cc02f6ae416dd61'),
   },
   {
@@ -439,6 +499,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Livro Café com Deus Pai — 6ª Edição Vol. 6',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95D1NQR8NbP-5DMxF/',
+    precoAntigo: 'R$ 78,90',
+    preco: 'R$ 58,90',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/795fe20ed92744a6b7c0a2f85591f02c~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -446,6 +508,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional Café com Deus Pai — Edição 2025',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95D1ksep4Ek-z4CG7/',
+    preco: 'R$ 34,99',
     imagem: IMG('b19d5e444f954d8da25e55b1e594046c'),
   },
   {
@@ -453,6 +516,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caneca Alça Rosa Flores Rosas Lindas',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95DeKD4f6qo-X4PW0/',
+    precoAntigo: 'R$ 42,50',
+    preco: 'R$ 25,50',
     imagem: IMG('3d686879720f417f98a99fc63c5558c5'),
   },
   {
@@ -460,6 +525,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Vestido Midi em Malha Rodado 4 Botões e Cinto Plus Size',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95DdjeVQo64-VJwqf/',
+    precoAntigo: 'R$ 119,80',
+    preco: 'R$ 39,90',
     imagem: IMG('eceae8634b3a4b8b8b113fc3899ef0e8'),
   },
 ];
