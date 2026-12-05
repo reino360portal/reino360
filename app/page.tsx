@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import LeadForm from '../components/LeadForm';
 import VersiculoDoDia from '../components/VersiculoDoDia';
+import AoVivoAgora from '../components/AoVivoAgora';
 import { PLANS } from '../lib/types';
 
 const MODULES = [
@@ -44,6 +45,8 @@ export default function Home() {
           A igreja paga para criar sua página.
         </p>
       </section>
+
+      <AoVivoAgora />
 
       <section className="media-cards" aria-label="TV e Rádio online">
         <Link className="media-card" href="/tv">

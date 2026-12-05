@@ -1,4 +1,5 @@
 import { getSupabase, isSupabaseConfigured } from './supabase';
+import { listChurches } from './churches';
 import type { MediaChannel, MediaItem, PodcastEpisode } from './types';
 
 // ---------- YouTube ----------
@@ -228,6 +229,54 @@ export async function loadChannel(
     .maybeSingle();
   if (error || !data) return null;
   return data as MediaChannel;
+}
+
+// ---------- AO VIVO AGORA (página inicial) ----------
+// Igrejas com o canal de TV ligado (kind='tv', is_live=true), com o nome,
+// o slug e a cidade da igreja resolvidos. O canal do portal (church_id
+// null) aparece como "Reino360" e leva para /tv. A leitura é pública:
+// media_channels e churches já têm política de leitura pública no banco
+// (migrations 001 e schema principal), então o visitante sem login vê.
+export interface LiveTvChannel {
+  channel: MediaChannel;
+  churchName: string;
+  churchSlug: string | null;
+  churchCity: string | null;
+}
+
+export async function loadLiveTvChannels(): Promise<LiveTvChannel[]> {
+  if (!isSupabaseConfigured()) return [];
+  const { data, error } = await getSupabase()
+    .from('media_channels')
+    .select('*')
+    .eq('kind', 'tv')
+    .eq('is_live', true)
+    .order('updated_at', { ascending: false });
+  if (error || !data) return [];
+  const channels = data as MediaChannel[];
+  const churches = await listChurches();
+  const byId = new Map(churches.map((c) => [c.id, c]));
+  const lives: LiveTvChannel[] = [];
+  for (const channel of channels) {
+    if (!channel.church_id) {
+      lives.push({
+        channel,
+        churchName: 'Reino360',
+        churchSlug: null,
+        churchCity: null,
+      });
+      continue;
+    }
+    const church = byId.get(channel.church_id);
+    if (!church) continue;
+    lives.push({
+      channel,
+      churchName: church.name,
+      churchSlug: church.slug,
+      churchCity: church.city,
+    });
+  }
+  return lives;
 }
 
 export async function loadMediaItems(
