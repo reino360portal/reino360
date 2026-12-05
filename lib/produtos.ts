@@ -240,4 +240,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AK6yGQe8f-jwD4O/',
     imagem: IMG('94047c519d274acba52aebb698751982'),
   },
+  {
+    id: 'biblia-capa-flexivel-couro-marrom-ntlh',
+    nome: 'Bíblia Sagrada Capa Flexível Couro Marrom NTLH',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AE1xC7vBv-SrvpF/',
+    imagem: IMG('dfa305cf9a52446d8bd6c9a660714bb5'),
+  },
 ];
