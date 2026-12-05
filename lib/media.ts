@@ -118,21 +118,41 @@ export const DEFAULT_YOUTUBE_MUSIC_URL =
 export const DEFAULT_YOUTUBE_MUSIC_TITLE =
   'LOUVORES GOSPEL 2026 — 1h30 de Adoração';
 
+// Opções de reprodução do embed do YouTube. Navegadores bloqueiam
+// autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro
+// playlist com o mesmo ID do vídeo.
+export interface YoutubeEmbedOptions {
+  autoplay?: boolean;
+  mute?: boolean;
+  loop?: boolean;
+}
+
 // URL de embed do YouTube sem rastreadores (youtube-nocookie), como o
 // vídeo de louvor da rádio. Aceita link do YouTube (watch?v=, youtu.be,
 // /live/, /embed/) ou o ID direto. Retorna null se não der para
 // identificar o vídeo.
-export function youtubeNocookieEmbedUrl(url: string | null | undefined): string | null {
+export function youtubeNocookieEmbedUrl(
+  url: string | null | undefined,
+  options?: YoutubeEmbedOptions,
+): string | null {
   if (!url) return null;
   const trimmed = url.trim();
   if (!trimmed) return null;
-  // ID direto (11 caracteres)
-  if (/^[\w-]{11}$/.test(trimmed)) {
-    return `https://www.youtube-nocookie.com/embed/${trimmed}`;
-  }
-  const id = youtubeVideoId(trimmed);
+  // ID direto (11 caracteres) ou extraído do link.
+  const id = /^[\w-]{11}$/.test(trimmed) ? trimmed : youtubeVideoId(trimmed);
   if (!id) return null;
-  return `https://www.youtube-nocookie.com/embed/${id}`;
+  const base = `https://www.youtube-nocookie.com/embed/${id}`;
+  if (!options || (!options.autoplay && !options.mute && !options.loop)) {
+    return base;
+  }
+  const params = new URLSearchParams();
+  if (options.autoplay) params.set('autoplay', '1');
+  if (options.mute) params.set('mute', '1');
+  if (options.loop) {
+    params.set('loop', '1');
+    params.set('playlist', id);
+  }
+  return `${base}?${params.toString()}`;
 }
 
 // URL de embed (youtube-nocookie, sem rastreadores) do vídeo de louvor.

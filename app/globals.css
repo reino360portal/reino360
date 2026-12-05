@@ -126,6 +126,15 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .install-card h2 { margin: 0 0 0.25rem; color: #fff; }
 .install-card p { margin: 0.25rem 0 1rem; color: #dfe4ff; }
 .install-card-texto { flex: 1; min-width: 220px; }
+
+/* Mini-player da TV na página inicial: vídeo tocando (sem som) ao lado
+   do texto. No celular o vídeo fica em cima e o texto embaixo. */
+.mini-player { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.mini-player-video { flex: 1 1 320px; min-width: 280px; }
+.mini-player-video .video-wrap { margin: 0; }
+.mini-player-texto { flex: 1 1 220px; min-width: 220px; }
+.mini-player-texto h2 { margin: 0 0 0.5rem; color: #fff; }
+.mini-player-texto p { margin: 0.25rem 0 1rem; color: #dfe4ff; }
 .btn.instalado { background: #1a2a12; color: #b9e39a; border: 1px solid #4a7a3a; opacity: 1; cursor: default; }
 .install-overlay { position: fixed; inset: 0; z-index: 100; background: rgba(4, 6, 20, 0.85); display: flex; align-items: flex-start; justify-content: center; padding: 1rem; overflow-y: auto; }
 .install-panel { background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.5rem; max-width: 560px; width: 100%; margin: 2rem 0; }

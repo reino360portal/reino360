@@ -6,6 +6,7 @@ import AoVivoAgora from '../components/AoVivoAgora';
 import AnunciosDestaque from '../components/AnunciosDestaque';
 import { InstallAppCard } from '../components/InstallApp';
 import { PLANS } from '../lib/types';
+import { HARPA_VIDEOS, youtubeNocookieEmbedUrl } from '../lib/media';
 
 // Links invisíveis sobre os 5 ícones pequenos da capa (fileira inferior).
 // Desktop: a capa tem 8 ícones — os 5 primeiros são estes; no celular
@@ -30,6 +31,16 @@ const MODULES = [
 ];
 
 export default function Home() {
+  // Mini-player da TV: o vídeo "1 Hora de Hinos da Harpa Cristã" toca
+  // sozinho, sem som (autoplay com som é bloqueado pelos navegadores) e
+  // em loop. Para ouvir, a pessoa toca no alto-falante do próprio vídeo.
+  const harpaTocando = HARPA_VIDEOS[0];
+  const miniPlayerEmbed = youtubeNocookieEmbedUrl(harpaTocando.media_url, {
+    autoplay: true,
+    mute: true,
+    loop: true,
+  });
+
   return (
     <>
       {/* Capa responsiva: no celular usa o recorte vertical (capa-mobile.jpg),
@@ -70,6 +81,31 @@ export default function Home() {
           Visitante é grátis: passeie pelo portal e entre no chat da comunidade.
           A igreja paga para criar sua página.
         </p>
+      </section>
+
+      <section className="mini-player" aria-label="Tocando agora na TV Reino360">
+        <div className="mini-player-video">
+          {miniPlayerEmbed && (
+            <div className="video-wrap">
+              <iframe
+                src={miniPlayerEmbed}
+                title="Tocando agora — 1 Hora de Hinos da Harpa Cristã"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          )}
+        </div>
+        <div className="mini-player-texto">
+          <h2>▶ Tocando agora — Hinos da Harpa Cristã</h2>
+          <p>
+            O vídeo já está tocando, sem som. Para ouvir, toque no ícone de
+            alto-falante do vídeo.
+          </p>
+          <p>
+            <Link className="btn" href="/tv">Ver TV completa</Link>
+          </p>
+        </div>
       </section>
 
       <InstallAppCard />

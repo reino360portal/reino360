@@ -113,8 +113,14 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
         produziram e são exibidas aqui pelo player oficial do YouTube.
       </p>
       <div className="grid">
-        {HARPA_VIDEOS.map((v) => {
-          const embed = youtubeNocookieEmbedUrl(v.media_url);
+        {HARPA_VIDEOS.map((v, i) => {
+          // O primeiro vídeo da Harpa (1 Hora de Hinos) começa sozinho,
+          // sem som — autoplay com som é bloqueado pelos navegadores.
+          // Os outros vídeos só tocam quando a pessoa clica.
+          const embed = youtubeNocookieEmbedUrl(
+            v.media_url,
+            i === 0 ? { autoplay: true, mute: true } : undefined,
+          );
           return (
             <div className="card" key={v.id}>
               {embed ? (
@@ -130,6 +136,12 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
                 <MediaPlayer url={v.media_url} kind="video" title={v.title} />
               )}
               <h3>{v.title}</h3>
+              {i === 0 && (
+                <p className="muted">
+                  Tocando agora, sem som — toque no ícone de alto-falante do
+                  vídeo para ouvir.
+                </p>
+              )}
               {v.duration_text && <p className="muted">{v.duration_text}</p>}
               {v.description && <p>{v.description}</p>}
             </div>
