@@ -331,4 +331,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AoLX578Rb-RF8BU/',
     imagem: IMG('ee463922591348a2b668dcff6408237c'),
   },
+  {
+    id: 'combo-caneca-biblia-nvi-rosa-flor',
+    nome: 'Combo Caneca + Bíblia Sagrada NVI Rosa Flor',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AoBjHPrc8-ZCqs8/',
+    imagem: IMG('48db6b08e0ce4efcb4770c266625beac'),
+  },
 ];
