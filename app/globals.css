@@ -60,7 +60,7 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
    largura máxima de 400px (900px de altura). Sem isso o player 16:9
    cortava o vídeo e escondia o botão de reproduzir. */
 .video-wrap-vertical { position: relative; width: 100%; max-width: 400px; aspect-ratio: 4 / 9; min-height: 800px; margin: 0.5rem auto 1rem; border-radius: 12px; background: #000; overflow: hidden; }
-.video-wrap-vertical iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+.video-wrap-vertical iframe, .video-wrap-vertical video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
 .audio-player { width: 100%; margin: 0.5rem 0; }
 .spotify-embed { width: 100%; height: 380px; border: 0; border-radius: 12px; margin: 0.5rem 0; }
 .media-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
@@ -135,6 +135,17 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .mini-player-texto { flex: 1 1 220px; min-width: 220px; }
 .mini-player-texto h2 { margin: 0 0 0.5rem; color: #fff; }
 .mini-player-texto p { margin: 0.25rem 0 1rem; color: #dfe4ff; }
+
+/* Vídeo tutorial na página inicial: os 6 clipes montados em 1 minuto.
+   Mesmo padrão visual do mini-player; no celular o vídeo fica em cima
+   e o texto embaixo. O vídeo é vertical 9:16, por isso o wrap usa
+   aspect-ratio 9/16 (sem o min-height do wrap de reels). */
+.tutorial-video { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; }
+.tutorial-video-video { flex: 1 1 280px; min-width: 240px; }
+.tutorial-video-video .video-wrap-vertical { aspect-ratio: 9 / 16; min-height: 0; margin: 0; }
+.tutorial-video-texto { flex: 1 1 220px; min-width: 220px; }
+.tutorial-video-texto h2 { margin: 0 0 0.5rem; color: #fff; }
+.tutorial-video-texto p { margin: 0.25rem 0 1rem; color: #dfe4ff; }
 .btn.instalado { background: #1a2a12; color: #b9e39a; border: 1px solid #4a7a3a; opacity: 1; cursor: default; }
 .install-overlay { position: fixed; inset: 0; z-index: 100; background: rgba(4, 6, 20, 0.85); display: flex; align-items: flex-start; justify-content: center; padding: 1rem; overflow-y: auto; }
 .install-panel { background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.5rem; max-width: 560px; width: 100%; margin: 2rem 0; }

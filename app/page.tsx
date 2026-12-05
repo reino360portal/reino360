@@ -89,6 +89,29 @@ export default function Home() {
 
       {miniPlayerEmbed && <MiniPlayer embedUrl={miniPlayerEmbed} />}
 
+      {/* Vídeo tutorial: os 6 clipes de 10 segundos montados em 1 minuto,
+          com os apresentadores falando. Arquivo local em public/. */}
+      <section className="tutorial-video" aria-label="Como usar o Reino360">
+        <div className="tutorial-video-video">
+          <div className="video-wrap-vertical">
+            <video
+              src="/video-tutorial-como-usar-reino360.mp4"
+              controls
+              preload="metadata"
+              playsInline
+              title="Como usar o Reino360 — vídeo tutorial de 1 minuto"
+            />
+          </div>
+        </div>
+        <div className="tutorial-video-texto">
+          <h2>▶ Como usar o Reino360</h2>
+          <p>
+            Aprenda a usar o portal em 1 minuto: TV, rádio, estudos,
+            produtos, notícias e como a sua igreja cria a página dela.
+          </p>
+        </div>
+      </section>
+
       <InstallAppCard />
 
       <AnunciosDestaque />
