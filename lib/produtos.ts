@@ -247,4 +247,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AE1xC7vBv-SrvpF/',
     imagem: IMG('dfa305cf9a52446d8bd6c9a660714bb5'),
   },
+  {
+    id: 'kit-casal-biblia-estudo-cotidiano',
+    nome: 'Kit Casal Bíblia de Estudo para o Cotidiano',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AE8NSF1xD-ZQI73/',
+    imagem: IMG('0267600b1f5644c08aa44b4031e5bb3b'),
+  },
 ];
