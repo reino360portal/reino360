@@ -324,4 +324,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AodXvnrVP-qasoV/',
     imagem: IMG('7e1c8f3412f2430ea51a0efe6ec8d3ad'),
   },
+  {
+    id: 'conjunto-feminino-alfaiataria-modesta',
+    nome: 'Conjunto Feminino Alfaiataria Modesta Saia Longa e Blusa',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95AoLX578Rb-RF8BU/',
+    imagem: IMG('ee463922591348a2b668dcff6408237c'),
+  },
 ];
