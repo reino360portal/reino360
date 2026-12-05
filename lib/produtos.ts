@@ -352,4 +352,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AoPsVV7Ye-NMwg6/',
     imagem: IMG('9d963d82a80c4763bdd3465402a09fc7'),
   },
+  {
+    id: 'veu-ccb-luxo-mod-bico',
+    nome: 'Véu CCB Congregação Cristã Luxo Mod Bico',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95AomNjTxf3-4LIpi/',
+    imagem: IMG('b29630deb4bd479ead667b1b9fab7ad3'),
+  },
 ];
