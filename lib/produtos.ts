@@ -254,4 +254,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AE8NSF1xD-ZQI73/',
     imagem: IMG('0267600b1f5644c08aa44b4031e5bb3b'),
   },
+  {
+    id: 'biblia-cor-marrom-letra-gigante',
+    nome: 'Bíblia Cor Marrom Letra Gigante Capa Semi Flexível',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AE6YSjtrL-wIXez/',
+    imagem: IMG('6dfd034ae10b4948a4cfd9922417220c'),
+  },
+  {
+    id: 'biblia-feminina-jumbo-luxo-lady-lilas',
+    nome: 'Bíblia Sagrada Feminina Jumbo Luxo Lady Lilás',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AEhJm1vyd-7dkXP/',
+    imagem: IMG('f9afb22ba8d24ab189eb683ddcaa0c31'),
+  },
 ];
