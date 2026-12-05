@@ -310,4 +310,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AE3VqTvt3-MqTC1/',
     imagem: IMG('8bff9fd1652e44b0a3e9744dcf246187'),
   },
+  {
+    id: 'kit-10-canetas-marcador-pagina',
+    nome: 'Kit 10 Canetas com Marcador de Página Bíblico',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95AEEv9wcNd-jGhdN/',
+    imagem: IMG('aac3f411e7fb41b48a04ffd92966b46c'),
+  },
+  {
+    id: 'copo-garrafa-termica-900ml',
+    nome: 'Copo Garrafa Térmica 900ml Frase Religiosa',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95AodXvnrVP-qasoV/',
+    imagem: IMG('7e1c8f3412f2430ea51a0efe6ec8d3ad'),
+  },
 ];
