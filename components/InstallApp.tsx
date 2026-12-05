@@ -26,6 +26,7 @@ export default function InstallApp() {
   if (!promptEvent) return null;
 
   async function instalar() {
+    if (!promptEvent) return;
     await promptEvent.prompt();
     const choice = await promptEvent.userChoice;
     if (choice.outcome === 'accepted') setPromptEvent(null);
