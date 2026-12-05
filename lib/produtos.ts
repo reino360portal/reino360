@@ -408,4 +408,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95D1ksep4Ek-z4CG7/',
     imagem: IMG('b19d5e444f954d8da25e55b1e594046c'),
   },
+  {
+    id: 'caneca-alca-rosa-flores',
+    nome: 'Caneca Alça Rosa Flores Rosas Lindas',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95DeKD4f6qo-X4PW0/',
+    imagem: IMG('3d686879720f417f98a99fc63c5558c5'),
+  },
+  {
+    id: 'vestido-midi-malha-rodado-plus-size',
+    nome: 'Vestido Midi em Malha Rodado 4 Botões e Cinto Plus Size',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95DdjeVQo64-VJwqf/',
+    imagem: IMG('eceae8634b3a4b8b8b113fc3899ef0e8'),
+  },
 ];
