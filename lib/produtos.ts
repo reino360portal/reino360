@@ -296,4 +296,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AEtNWyK1o-0H05A/',
     imagem: IMG('419e1a37e49c4874935b7b64cbb1066b'),
   },
+  {
+    id: 'camiseta-feminina-e-tudo-sobre-ele',
+    nome: 'Camiseta Feminina É Tudo Sobre Ele Yeshua',
+    categoria: 'Moda Feminina Evangélica',
+    link: 'https://vt.tiktok.com/ZS95AEvU3jEea-qe3BI/',
+    imagem: 'https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b89d0cdfcfec4dbaae3667985ad484f6~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'devocional-criancas-com-deus',
+    nome: 'Devocional Crianças com Deus — 365 Dias de Descobertas',
+    categoria: 'Livros',
+    link: 'https://vt.tiktok.com/ZS95AE3VqTvt3-MqTC1/',
+    imagem: IMG('8bff9fd1652e44b0a3e9744dcf246187'),
+  },
 ];
