@@ -373,4 +373,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Ao7ndcXpv-0gkfR/',
     imagem: IMG('d134c2328d804caea0c120352626faea'),
   },
+  {
+    id: 'enfeite-decorativo-foi-por-voce',
+    nome: 'Enfeite Decorativo Cristão Foi Por Você',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95AoTHCdKo8-Sy9wD/',
+    imagem: IMG('90845b4a70da4695bc9d045e36a7feb7'),
+  },
 ];
