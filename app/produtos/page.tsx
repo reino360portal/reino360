@@ -16,7 +16,7 @@ export default function Produtos() {
       </p>
       <p className="muted">
         Os preços aparecem no TikTok ao abrir o produto — é só tocar em
-        &ldquo;Ver no TikTok&rdquo;.
+        &ldquo;Compre aqui&rdquo;.
       </p>
 
       <div className="tabs" role="tablist" aria-label="Categorias de produtos">
@@ -53,7 +53,7 @@ export default function Produtos() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Ver no TikTok
+                Compre aqui
               </a>
             </article>
           ))}
