@@ -95,3 +95,17 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 
 .mostrar-senha { display: flex; align-items: center; gap: 0.4rem; font-weight: 400; cursor: pointer; }
 .mostrar-senha input { width: auto; accent-color: #d4a017; }
+
+/* Anúncios pagos: banner grande de destaque (R$ 299/mês) e 2 cartões
+   menores (R$ 199/mês) na página inicial. Fundo escuro e borda dourada,
+   combinando com o site. Os espaços vazios linkam para /anuncios. */
+.anuncios-destaque { margin: 1.5rem 0; }
+.anuncio-banner { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; min-height: 120px; text-decoration: none; color: #f5f1e6; background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.5rem; }
+.anuncio-banner:hover { background: #1a2458; }
+.anuncio-menores { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.anuncio-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; min-height: 100px; text-decoration: none; color: #f5f1e6; background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.25rem; }
+.anuncio-card:hover { background: #1a2458; }
+.anuncio-titulo { font-size: 1.25rem; font-weight: 800; color: #fff; }
+.anuncio-preco { font-size: 0.95rem; font-weight: 700; color: #f5c542; }
+.anuncio-preenchido { padding: 0; overflow: hidden; }
+.anuncio-preenchido img { width: 100%; height: auto; display: block; }
