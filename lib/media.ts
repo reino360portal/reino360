@@ -223,12 +223,26 @@ export const EXAMPLE_VIDEOS: MediaItem[] = [
 // vídeos do portal abaixo, ela é o destaque no topo da TV (/tv):
 // toca sozinha, sem som e em loop contínuo, com o botão "Ouvir com som".
 export const PREGACAO_DESTAQUE: MediaItem = {
+  id: 'portal-pregacao-cura-interior-wlenz',
+  church_id: null,
+  kind: 'video',
+  title: 'Cura Interior - Pr. WLenz',
+  description:
+    'Pregação do Pr. WLenz — conteúdo do próprio portal Reino360. Também toca sem parar no destaque no topo da TV.',
+  media_url: 'https://www.youtube.com/watch?v=tW2KegSCVUc',
+  thumbnail_url: null,
+  duration_text: null,
+  published_at: '2026-12-05T18:49:00.000Z',
+  is_example: false,
+};
+
+export const PREGACAO_SEGREDOS: MediaItem = {
   id: 'portal-pregacao-segredos-wlenz',
   church_id: null,
   kind: 'video',
   title: 'SEGREDOS QUE VOCÊ PRECISA APRENDER - Pr. WLenz',
   description:
-    'Pregação do Pr. WLenz — conteúdo do próprio portal Reino360. Também toca sem parar no destaque no topo da TV.',
+    'Pregação do Pr. WLenz — conteúdo do próprio portal Reino360.',
   media_url: 'https://www.youtube.com/watch?v=hAbEuvoseKY',
   thumbnail_url: null,
   duration_text: null,
@@ -242,6 +256,7 @@ export const PREGACAO_DESTAQUE: MediaItem = {
 // embed oficial do Instagram (sem URLs assinadas, que expiram).
 export const PORTAL_VIDEOS: MediaItem[] = [
   PREGACAO_DESTAQUE,
+  PREGACAO_SEGREDOS,
   {
     id: 'portal-reel-proverbios-4',
     church_id: null,
