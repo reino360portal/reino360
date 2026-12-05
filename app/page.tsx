@@ -4,6 +4,7 @@ import VersiculoDoDia from '../components/VersiculoDoDia';
 import DevocionalCapa from '../components/DevocionalCapa';
 import VersePushSubscribe from '../components/VersePushSubscribe';
 import AoVivoAgora from '../components/AoVivoAgora';
+import CultoDestaque from '../components/CultoDestaque';
 import AnunciosDestaque from '../components/AnunciosDestaque';
 import { InstallAppCard } from '../components/InstallApp';
 import MiniPlayer from '../components/MiniPlayer';
@@ -88,6 +89,8 @@ export default function Home() {
           A igreja paga para criar sua página.
         </p>
       </section>
+
+      <CultoDestaque />
 
       {miniPlayerEmbed && <MiniPlayer embedUrl={miniPlayerEmbed} />}
 

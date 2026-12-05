@@ -111,6 +111,15 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .live-now h2 { margin: 0 0 0.75rem; color: #fff; }
 .live-dot { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; background: #ff5a5a; margin-right: 0.4em; animation: live-pulse 1.2s infinite; }
 @keyframes live-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+/* Destaque temporário de culto na página inicial (Grande Culto da
+   Família, 06/12/2026): mesmo padrão visual do AO VIVO — fundo escuro e
+   borda dourada — com selo dourado de "amanhã/hoje à noite". */
+.culto-destaque { background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+.culto-destaque h2 { margin: 0.5rem 0; color: #fff; }
+.culto-destaque p { color: #dfe4ff; }
+.culto-badge { display: inline-block; background: #f5c542; color: #121a45; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.05em; border-radius: 999px; padding: 0.25rem 0.75rem; }
+.culto-quando { font-size: 1.05rem; }
 .live-now-list { display: grid; gap: 0.75rem; }
 .live-now-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; background: #0a0f2e; border: 1px solid #2a3560; border-radius: 8px; padding: 0.75rem 1rem; }
 .live-now-item p { margin: 0.25rem 0 0; }
