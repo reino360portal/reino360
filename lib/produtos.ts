@@ -268,4 +268,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AEhJm1vyd-7dkXP/',
     imagem: IMG('f9afb22ba8d24ab189eb683ddcaa0c31'),
   },
+  {
+    id: 'biblia-rc-slim-harpa-luxo-marrom',
+    nome: 'Bíblia Sagrada RC Slim com Harpa Luxo Marrom',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AEfYtXuFS-EuJgC/',
+    imagem: IMG('7d29f2a59cb24fdc967512dad503beae'),
+  },
 ];
