@@ -2,15 +2,16 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
-import { formatBRL, PLANS, type Church, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
+import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
 
-type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'chat' | 'ia' | 'midia';
+type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'chat' | 'ia' | 'midia';
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'resumo', label: 'Visão geral' },
   { id: 'membros', label: 'Membros' },
   { id: 'visitantes', label: 'Visitantes' },
   { id: 'oracoes', label: 'Orações' },
+  { id: 'aconselhamento', label: 'Aconselhamento' },
   { id: 'eventos', label: 'Eventos' },
   { id: 'sermoes', label: 'Sermões' },
   { id: 'financas', label: 'Finanças' },
@@ -29,6 +30,7 @@ export default function PainelPage() {
   const [members, setMembers] = useState<Member[]>([]);
   const [visitors, setVisitors] = useState<Visitor[]>([]);
   const [prayers, setPrayers] = useState<PrayerRequest[]>([]);
+  const [counseling, setCounseling] = useState<CounselingRequest[]>([]);
   const [events, setEvents] = useState<ChurchEvent[]>([]);
   const [sermons, setSermons] = useState<Sermon[]>([]);
   const [finance, setFinance] = useState<FinanceEntry[]>([]);
@@ -78,10 +80,11 @@ export default function PainelPage() {
 
   async function loadAll(id: string) {
     const sb = getSupabase();
-    const [m, v, p, e, s, f, a, cm, ch, mi, pe] = await Promise.all([
+    const [m, v, p, co, e, s, f, a, cm, ch, mi, pe] = await Promise.all([
       sb.from('members').select('*').eq('church_id', id).order('name'),
       sb.from('visitors').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('prayer_requests').select('*').eq('church_id', id).order('created_at', { ascending: false }),
+      sb.from('counseling_requests').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('events').select('*').eq('church_id', id).order('starts_at'),
       sb.from('sermons').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('finance_entries').select('*').eq('church_id', id).order('entry_date', { ascending: false }),
@@ -94,6 +97,7 @@ export default function PainelPage() {
     if (m.data) setMembers(m.data as Member[]);
     if (v.data) setVisitors(v.data as Visitor[]);
     if (p.data) setPrayers(p.data as PrayerRequest[]);
+    if (co.data) setCounseling(co.data as CounselingRequest[]);
     if (e.data) setEvents(e.data as ChurchEvent[]);
     if (s.data) setSermons(s.data as Sermon[]);
     if (f.data) setFinance(f.data as FinanceEntry[]);
@@ -220,6 +224,21 @@ export default function PainelPage() {
     }
   }
 
+  // Aconselhamento pastoral: marca o pedido como respondido.
+  async function markCounselingAnswered(id: string) {
+    setError('');
+    setNotice('');
+    const { error: err } = await getSupabase()
+      .from('counseling_requests')
+      .update({ respondido: true })
+      .eq('id', id);
+    if (err) setError(err.message);
+    else {
+      setNotice('Pedido marcado como respondido.');
+      loadAll(churchId);
+    }
+  }
+
   function askAI() {
     // PENDENTE: o assistente pastoral com IA precisa de uma chave de provedor
     // (ex.: OpenAI) configurada no servidor — ver README. Por enquanto, mostra
@@ -261,6 +280,7 @@ export default function PainelPage() {
           <div className="card"><h3>Membros ativos</h3><p className="price">{members.filter((m) => m.active).length}</p></div>
           <div className="card"><h3>Visitantes</h3><p className="price">{visitors.length}</p></div>
           <div className="card"><h3>Pedidos de oração</h3><p className="price">{prayers.length}</p></div>
+          <div className="card"><h3>Aconselhamento</h3><p className="price">{counseling.filter((c) => !c.respondido).length} pendente(s)</p></div>
           <div className="card"><h3>Saldo do mês</h3><p className="price">{formatBRL(totals.saldo)}</p></div>
         </div>
       )}
@@ -297,6 +317,39 @@ export default function PainelPage() {
             <button className="btn" type="submit">Registrar pedido</button>
           </form>
           {prayers.map((p) => (<div className="card" key={p.id}><h3>{p.title}</h3><p>{p.content}</p><p className="muted">{p.is_public ? 'Público' : 'Privado'} — {p.answered ? 'Respondido' : 'Em oração'}</p></div>))}
+        </>
+      )}
+
+      {tab === 'aconselhamento' && (
+        <>
+          <p className="muted">
+            Pedidos de aconselhamento enviados pelo portal — confidenciais, só
+            a sua igreja vê. Entre em contato com a pessoa e marque como
+            respondido depois do atendimento.
+          </p>
+          {counseling.length === 0 ? (
+            <p className="muted">Nenhum pedido de aconselhamento ainda.</p>
+          ) : (
+            counseling.map((c) => (
+              <div className="card" key={c.id}>
+                <h3>{c.assunto}</h3>
+                <p>
+                  <strong>{c.nome || 'Sem nome'}</strong>
+                  {c.contato ? ` — ${c.contato}` : ''}
+                </p>
+                <p>{c.mensagem}</p>
+                <p className="muted">
+                  {new Date(c.created_at).toLocaleString('pt-BR')} —{' '}
+                  {c.respondido ? 'Respondido' : 'Aguardando resposta'}
+                </p>
+                {!c.respondido && (
+                  <button className="btn" type="button" onClick={() => markCounselingAnswered(c.id)}>
+                    Marcar como respondido
+                  </button>
+                )}
+              </div>
+            ))
+          )}
         </>
       )}
 

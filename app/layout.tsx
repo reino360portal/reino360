@@ -23,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/radio">Rádio</Link>
             <Link href="/podcast">Podcast</Link>
             <Link href="/produtos">Produtos</Link>
+            <Link href="/aconselhamento">Aconselhamento</Link>
             <Link href="/chat">Chat da comunidade</Link>
             <Link href="/cadastrar-igreja">Criar página da igreja</Link>
             <Link href="/painel">Painel da igreja</Link>

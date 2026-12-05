@@ -47,6 +47,19 @@ export interface PrayerRequest {
   created_at: string;
 }
 
+// Pedidos de aconselhamento pastoral (confidenciais): qualquer visitante
+// envia para a igreja que escolher; só o dono daquela igreja vê e responde.
+export interface CounselingRequest {
+  id: string;
+  church_id: string;
+  nome: string | null;
+  contato: string | null;
+  assunto: string;
+  mensagem: string;
+  respondido: boolean;
+  created_at: string;
+}
+
 export interface ChurchEvent {
   id: string;
   church_id: string;

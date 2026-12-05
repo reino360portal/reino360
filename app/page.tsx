@@ -64,6 +64,12 @@ export default function Home() {
           <p>Camisetas evangélicas, moda feminina e masculina, livros, Bíblias e artigos indicados pelo portal.</p>
           <span className="btn">Ver os produtos</span>
         </Link>
+        <Link className="media-card" href="/aconselhamento">
+          <span className="media-icon" aria-hidden="true">✝</span>
+          <h2>Aconselhamento Pastoral</h2>
+          <p>Conversa gratuita e confidencial com pastores da igreja que você escolher — só ela vê o seu pedido.</p>
+          <span className="btn">Pedir aconselhamento</span>
+        </Link>
       </section>
       <p className="muted">
         Também temos o <Link href="/podcast">Podcast Reino360</Link> — episódios
