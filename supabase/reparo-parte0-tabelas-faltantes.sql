@@ -62,3 +62,4 @@ create table if not exists leads (
   church_name text,
   plan_interest text,
   created_at timestamptz not null default now()
+);
