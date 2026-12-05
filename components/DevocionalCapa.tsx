@@ -65,6 +65,8 @@ export default function DevocionalCapa() {
         muted
         loop
         playsInline
+        disableRemotePlayback
+        disablePictureInPicture
         preload="auto"
         poster={devocional.capa_url ?? undefined}
         src={devocional.video_url}
