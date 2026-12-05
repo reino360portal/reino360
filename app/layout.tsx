@@ -34,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/tv">TV</Link>
             <Link href="/radio">Rádio</Link>
             <Link href="/podcast">Podcast</Link>
+            <Link href="/noticias">Notícias</Link>
             <Link href="/produtos">Produtos</Link>
             <Link href="/aconselhamento">Aconselhamento</Link>
             <Link href="/chat">Chat da comunidade</Link>

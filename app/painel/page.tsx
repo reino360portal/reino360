@@ -4,9 +4,9 @@ import { useEffect, useMemo, useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
 import { getVersiculoDoDia } from '../../lib/versiculo-do-dia';
 import { linkWhatsApp, mensagemAviso, mensagemVersiculoDoDia, normalizarTelefoneWaMe } from '../../lib/enviar';
-import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
+import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type NewsItem, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
 
-type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'enviar' | 'chat' | 'ia' | 'midia';
+type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'noticias' | 'enviar' | 'chat' | 'ia' | 'midia';
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'resumo', label: 'Visão geral' },
@@ -18,6 +18,7 @@ const TABS: { id: Tab; label: string }[] = [
   { id: 'sermoes', label: 'Sermões' },
   { id: 'financas', label: 'Finanças' },
   { id: 'mural', label: 'Mural' },
+  { id: 'noticias', label: 'Notícias' },
   { id: 'enviar', label: 'Enviar aos membros' },
   { id: 'chat', label: 'Chat interno' },
   { id: 'ia', label: 'IA pastoral' },
@@ -38,6 +39,7 @@ export default function PainelPage() {
   const [sermons, setSermons] = useState<Sermon[]>([]);
   const [finance, setFinance] = useState<FinanceEntry[]>([]);
   const [announcements, setAnnouncements] = useState<{ id: string; title: string; content: string }[]>([]);
+  const [news, setNews] = useState<NewsItem[]>([]);
   const [chatMessages, setChatMessages] = useState<{ id: string; author_name: string; content: string; created_at: string }[]>([]);
   const [channels, setChannels] = useState<MediaChannel[]>([]);
   const [mediaItems, setMediaItems] = useState<MediaItem[]>([]);
@@ -58,6 +60,10 @@ export default function PainelPage() {
   const [financeDesc, setFinanceDesc] = useState('');
   const [annTitle, setAnnTitle] = useState('');
   const [annContent, setAnnContent] = useState('');
+  const [newsTitle, setNewsTitle] = useState('');
+  const [newsSummary, setNewsSummary] = useState('');
+  const [newsContent, setNewsContent] = useState('');
+  const [newsSourceUrl, setNewsSourceUrl] = useState('');
   const [chatName, setChatName] = useState('');
   const [chatContent, setChatContent] = useState('');
   const [aiQuestion, setAiQuestion] = useState('');
@@ -104,7 +110,7 @@ export default function PainelPage() {
 
   async function loadAll(id: string) {
     const sb = getSupabase();
-    const [m, v, p, co, e, s, f, a, cm, ch, mi, pe] = await Promise.all([
+    const [m, v, p, co, e, s, f, a, nw, cm, ch, mi, pe] = await Promise.all([
       sb.from('members').select('*').eq('church_id', id).order('name'),
       sb.from('visitors').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('prayer_requests').select('*').eq('church_id', id).order('created_at', { ascending: false }),
@@ -113,6 +119,7 @@ export default function PainelPage() {
       sb.from('sermons').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('finance_entries').select('*').eq('church_id', id).order('entry_date', { ascending: false }),
       sb.from('announcements').select('*').eq('church_id', id).order('created_at', { ascending: false }),
+      sb.from('news').select('*').eq('church_id', id).order('published_at', { ascending: false }),
       sb.from('messages').select('*').eq('church_id', id).eq('scope', 'interno').order('created_at', { ascending: false }).limit(50),
       sb.from('media_channels').select('*').eq('church_id', id),
       sb.from('media_items').select('*').eq('church_id', id).order('created_at', { ascending: false }),
@@ -126,6 +133,7 @@ export default function PainelPage() {
     if (s.data) setSermons(s.data as Sermon[]);
     if (f.data) setFinance(f.data as FinanceEntry[]);
     if (a.data) setAnnouncements(a.data);
+    if (nw.data) setNews(nw.data as NewsItem[]);
     if (cm.data) setChatMessages(cm.data);
     if (ch.data) {
       setChannels(ch.data as MediaChannel[]);
@@ -435,6 +443,34 @@ export default function PainelPage() {
             <button className="btn" type="submit">Publicar aviso</button>
           </form>
           {announcements.map((a) => (<div className="card" key={a.id}><h3>{a.title}</h3><p>{a.content}</p></div>))}
+        </>
+      )}
+
+      {tab === 'noticias' && (
+        <>
+          <p className="muted">
+            As notícias publicadas aqui aparecem na página pública de Notícias
+            do portal, com o nome da sua igreja.
+          </p>
+          <form onSubmit={(e) => { e.preventDefault(); insert('news', { title: newsTitle, summary: newsSummary.trim() || null, content: newsContent.trim() || null, source_url: newsSourceUrl.trim() || null }); setNewsTitle(''); setNewsSummary(''); setNewsContent(''); setNewsSourceUrl(''); }}>
+            <label>Título<input value={newsTitle} onChange={(e) => setNewsTitle(e.target.value)} required /></label>
+            <label>Resumo<input value={newsSummary} onChange={(e) => setNewsSummary(e.target.value)} placeholder="Uma frase curta que aparece na lista de notícias" /></label>
+            <label>Texto da notícia<textarea value={newsContent} onChange={(e) => setNewsContent(e.target.value)} rows={6} /></label>
+            <label>Link da fonte (opcional)<input value={newsSourceUrl} onChange={(e) => setNewsSourceUrl(e.target.value)} placeholder="Ex.: https://www.exemplo.com/noticia" /></label>
+            <button className="btn" type="submit">Publicar notícia</button>
+          </form>
+          {news.length === 0 ? (
+            <p className="muted">Nenhuma notícia publicada ainda.</p>
+          ) : (
+            news.map((n) => (
+              <div className="card" key={n.id}>
+                <h3>{n.title}</h3>
+                <p className="muted">{new Date(n.published_at).toLocaleDateString('pt-BR')}</p>
+                {n.summary && <p>{n.summary}</p>}
+                <button className="btn secondary" type="button" onClick={() => deleteMedia('news', n.id)}>Excluir</button>
+              </div>
+            ))
+          )}
         </>
       )}
 

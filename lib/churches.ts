@@ -1,5 +1,5 @@
 import { getSupabase, isSupabaseConfigured } from './supabase';
-import type { Church, ChurchEvent } from './types';
+import type { Church, ChurchEvent, NewsItem } from './types';
 
 export async function listChurches(): Promise<Church[]> {
   if (!isSupabaseConfigured()) return [];
@@ -59,4 +59,42 @@ export async function listAllPublicEvents(): Promise<PublicEvent[]> {
     ...ev,
     church_name: nameById.get(ev.church_id) ?? null,
   }));
+}
+
+// Notícias públicas de todas as igrejas, da mais recente para a mais
+// antiga. Retorna junto o nome da igreja de cada notícia. A política RLS
+// "public read news" (migration 006) já permite a leitura pública.
+export interface PublicNewsItem extends NewsItem {
+  church_name: string | null;
+}
+
+export async function listAllPublicNews(): Promise<PublicNewsItem[]> {
+  if (!isSupabaseConfigured()) return [];
+  const sb = getSupabase();
+  const { data, error } = await sb
+    .from('news')
+    .select('*')
+    .order('published_at', { ascending: false });
+  if (error || !data) return [];
+  const churches = await listChurches();
+  const nameById = new Map(churches.map((c) => [c.id, c.name]));
+  return (data as NewsItem[]).map((n) => ({
+    ...n,
+    church_name: nameById.get(n.church_id) ?? null,
+  }));
+}
+
+export async function getPublicNewsById(id: string): Promise<PublicNewsItem | null> {
+  if (!isSupabaseConfigured()) return null;
+  const sb = getSupabase();
+  const { data, error } = await sb
+    .from('news')
+    .select('*')
+    .eq('id', id)
+    .single();
+  if (error || !data) return null;
+  const item = data as NewsItem;
+  const churches = await listChurches();
+  const nameById = new Map(churches.map((c) => [c.id, c.name]));
+  return { ...item, church_name: nameById.get(item.church_id) ?? null };
 }

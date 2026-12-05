@@ -145,6 +145,19 @@ export interface Message {
   created_at: string;
 }
 
+// Notícias das igrejas: a igreja publica no painel (aba Notícias) e
+// qualquer visitante lê no portal (/noticias).
+export interface NewsItem {
+  id: string;
+  church_id: string;
+  title: string;
+  summary: string | null;
+  content: string | null;
+  source_url: string | null;
+  published_at: string;
+  created_at: string;
+}
+
 export const PLANS: Record<
   ChurchPlan,
   { name: string; price: string; blurb: string; features: string[] }

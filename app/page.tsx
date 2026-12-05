@@ -85,6 +85,12 @@ export default function Home() {
           <p>Conversa gratuita e confidencial com pastores da igreja que você escolher — só ela vê o seu pedido.</p>
           <span className="btn">Pedir aconselhamento</span>
         </Link>
+        <Link className="media-card" href="/noticias">
+          <span className="media-icon" aria-hidden="true">📰</span>
+          <h2>Notícias</h2>
+          <p>Notícias das igrejas do portal, publicadas por cada igreja no painel dela.</p>
+          <span className="btn">Ler as notícias</span>
+        </Link>
       </section>
       <p className="muted">
         Também temos o <Link href="/podcast">Podcast Reino360</Link> — episódios
