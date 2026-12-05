@@ -401,4 +401,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95D1NQR8NbP-5DMxF/',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/795fe20ed92744a6b7c0a2f85591f02c~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'devocional-cafe-com-deus-pai-2025',
+    nome: 'Devocional Café com Deus Pai — Edição 2025',
+    categoria: 'Livros',
+    link: 'https://vt.tiktok.com/ZS95D1ksep4Ek-z4CG7/',
+    imagem: IMG('b19d5e444f954d8da25e55b1e594046c'),
+  },
 ];
