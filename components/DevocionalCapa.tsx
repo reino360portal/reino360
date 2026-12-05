@@ -4,15 +4,15 @@ import { useEffect, useRef, useState } from 'react';
 import { getDevocionalAtual, type DevocionalVideo } from '../lib/devocional';
 
 // Devocional do Dia num cantinho da capa principal (pedido do Waldir):
-// um cartãozinho bem pequeno embaixo, no lado esquerdo da capa, abaixo
-// da escrita e acima da fileira de ícones. O vídeo começa a tocar
-// SOZINHO (sem som) quando a pessoa abre o site — autoplay com som é
-// bloqueado pelos navegadores, então o som liga no botãozinho
-// "Ouvir com som" ou tocando no vídeo. Se ainda não houver devocional
-// publicado, não renderiza nada e a capa fica limpa como antes.
+// cartãozinho bem pequeno embaixo, no lado esquerdo da capa, com o
+// título em cima e o nome do devocional embaixo, tudo dentro do cartão.
+// O vídeo começa a tocar SOZINHO ao abrir o site. Os navegadores
+// bloqueiam som automático, então ele começa sem som e o som liga
+// sozinho no primeiro toque da pessoa em qualquer lugar do site
+// (tocar no próprio vídeo também liga/desliga o som). Se ainda não
+// houver devocional publicado, não renderiza nada.
 export default function DevocionalCapa() {
   const [devocional, setDevocional] = useState<DevocionalVideo | null>(null);
-  const [comSom, setComSom] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -25,6 +25,22 @@ export default function DevocionalCapa() {
     };
   }, []);
 
+  // Liga o som sozinho no primeiro toque da pessoa no site.
+  useEffect(() => {
+    if (!devocional) return;
+    function ligarSom() {
+      const v = videoRef.current;
+      if (v && v.muted) {
+        v.muted = false;
+        v.volume = 1;
+        v.play().catch(() => {});
+      }
+      document.removeEventListener('pointerdown', ligarSom);
+    }
+    document.addEventListener('pointerdown', ligarSom);
+    return () => document.removeEventListener('pointerdown', ligarSom);
+  }, [devocional]);
+
   function alternarSom() {
     const v = videoRef.current;
     if (!v) return;
@@ -33,7 +49,6 @@ export default function DevocionalCapa() {
       v.volume = 1;
       v.play().catch(() => {});
     }
-    setComSom(!v.muted);
   }
 
   if (!devocional) return null;
@@ -52,9 +67,6 @@ export default function DevocionalCapa() {
         src={devocional.video_url}
         onClick={alternarSom}
       />
-      <button type="button" className="devocional-capa-som" onClick={alternarSom}>
-        {comSom ? 'Silenciar' : 'Ouvir com som'}
-      </button>
       <p className="devocional-capa-nome">{devocional.titulo}</p>
     </div>
   );

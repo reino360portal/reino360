@@ -27,16 +27,14 @@ footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top
 /* Devocional do Dia num cantinho da capa (embaixo, no lado esquerdo,
    abaixo da escrita da capa e acima da fileira de ícones): cartão
    bem pequeno com o vídeo vertical do dia sobre a imagem da capa. */
-.devocional-capa { position: absolute; left: 3%; bottom: 17%; width: 20%; max-width: 100px; min-width: 76px; background: rgba(10, 15, 46, 0.9); border: 2px solid #f5c542; border-radius: 10px; padding: 0.3rem; z-index: 3; }
-.devocional-capa-titulo { margin: 0 0 0.2rem; text-align: center; font-size: 0.6rem; font-weight: 800; color: #f5c542; white-space: nowrap; }
-.devocional-capa video { width: 100%; height: 88px; object-fit: cover; display: block; border-radius: 6px; background: #000; cursor: pointer; }
-.devocional-capa-som { width: 100%; margin-top: 0.2rem; padding: 0.18rem 0.2rem; font-size: 0.6rem; font-weight: 700; color: #121a45; background: #f5c542; border: none; border-radius: 6px; cursor: pointer; white-space: nowrap; }
+.devocional-capa { position: absolute; left: 3%; bottom: 17%; width: 20%; max-width: 100px; min-width: 76px; background: rgba(10, 15, 46, 0.9); border: 2px solid #f5c542; border-radius: 10px; padding: 0.3rem; z-index: 3; overflow: hidden; }
+.devocional-capa-titulo { margin: 0 0 0.2rem; text-align: center; font-size: 0.6rem; font-weight: 800; color: #f5c542; }
+.devocional-capa video { width: 100%; height: 96px; object-fit: cover; display: block; border-radius: 6px; background: #000; cursor: pointer; }
 .devocional-capa-nome { margin: 0.2rem 0 0; text-align: center; font-size: 0.58rem; color: #dfe4ff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 768px) {
   .devocional-capa { left: 3%; bottom: 17%; width: 17%; max-width: 64px; min-width: 60px; padding: 0.22rem; }
-  .devocional-capa video { height: 44px; }
+  .devocional-capa video { height: 54px; }
   .devocional-capa-titulo { font-size: 0.5rem; }
-  .devocional-capa-som { font-size: 0.48rem; padding: 0.14rem 0.08rem; }
   .devocional-capa-nome { font-size: 0.48rem; }
 }
 @media (max-width: 768px) {
