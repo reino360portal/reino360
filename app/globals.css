@@ -10,8 +10,28 @@ nav a:hover { color: #f5c542; }
 main { max-width: 1080px; margin: 0 auto; padding: 1.5rem; }
 footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top: 1px solid #26306b; }
 .hero-cover { width: 100%; height: auto; object-fit: cover; border-radius: 12px; display: block; }
-.cover-links { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin: 1.25rem 0 0; }
-.cover-links .btn { flex: 1 1 160px; text-align: center; }
+/* Capa com os 5 ícones pequenos clicáveis: links transparentes sobre a
+   fileira inferior da imagem (ícone + nome). Desktop: a capa tem 8 ícones
+   em colunas de 12,5% — os 5 primeiros são estes. Sem fundo nem borda,
+   para não cobrir a imagem; a área de toque cobre a coluna inteira. */
+.cover-wrap { position: relative; border-radius: 12px; overflow: hidden; }
+.cover-wrap picture { display: block; }
+.cover-link { position: absolute; top: 84%; height: 16%; width: 12.5%; display: block; }
+.cover-link-1 { left: 0; }
+.cover-link-2 { left: 12.5%; }
+.cover-link-3 { left: 25%; }
+.cover-link-4 { left: 37.5%; }
+.cover-link-5 { left: 50%; }
+.cover-link:focus-visible { outline: 2px solid #f5c542; outline-offset: -2px; }
+@media (max-width: 768px) {
+  /* No celular a capa é um recorte com só os 5 ícones, em 5 colunas de 20%. */
+  .cover-link { width: 20%; }
+  .cover-link-1 { left: 0; }
+  .cover-link-2 { left: 20%; }
+  .cover-link-3 { left: 40%; }
+  .cover-link-4 { left: 60%; }
+  .cover-link-5 { left: 80%; }
+}
 .hero { text-align: center; padding: 2rem 0 1rem; }
 .hero h1 { font-size: 2.2rem; margin: 0.5rem 0; }
 .hero p.lead { font-size: 1.15rem; color: #dfe4ff; }

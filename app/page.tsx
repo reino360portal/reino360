@@ -5,6 +5,17 @@ import VersePushSubscribe from '../components/VersePushSubscribe';
 import AoVivoAgora from '../components/AoVivoAgora';
 import { PLANS } from '../lib/types';
 
+// Links invisíveis sobre os 5 ícones pequenos da capa (fileira inferior).
+// Desktop: a capa tem 8 ícones — os 5 primeiros são estes; no celular
+// a capa é um recorte com só estes 5. As posições % estão em globals.css.
+const COVER_LINKS = [
+  { href: '/estudos', label: 'Estudos Bíblicos' },
+  { href: '/tv', label: 'Mensagens e Vídeos' },
+  { href: '/cursos', label: 'Cursos e Capacitação' },
+  { href: '/eventos', label: 'Eventos e Agenda' },
+  { href: '/oracao', label: 'Pedidos de Oração' },
+];
+
 const MODULES = [
   { title: 'Mural de avisos', text: 'Comunicados da igreja para todos os membros.' },
   { title: 'Chat', text: 'Chat da comunidade (grátis) e chat interno da igreja.' },
@@ -21,27 +32,28 @@ export default function Home() {
     <>
       {/* Capa responsiva: no celular usa o recorte vertical (capa-mobile.jpg),
           que mantém título, cruz e textos legíveis sem esticar; no computador
-          usa a capa larga original. */}
-      <picture>
-        <source media="(max-width: 768px)" srcSet="/capa-mobile.jpg" />
-        <img
-          className="hero-cover"
-          src="/capa.jpg"
-          alt="Reino360 — Ecossistema Cristão: unindo igrejas e famílias através do amor de Cristo"
-          width={1672}
-          height={941}
-        />
-      </picture>
-
-      {/* Botões reais das funções da capa (os nomes na imagem da capa não
-          são clicáveis — estes levam para as páginas funcionais). */}
-      <nav className="cover-links" aria-label="Funções do portal">
-        <Link className="btn" href="/estudos">Estudos Bíblicos</Link>
-        <Link className="btn" href="/tv">Mensagens e Vídeos</Link>
-        <Link className="btn" href="/cursos">Cursos e Capacitação</Link>
-        <Link className="btn" href="/eventos">Eventos e Agenda</Link>
-        <Link className="btn" href="/oracao">Pedidos de Oração</Link>
-      </nav>
+          usa a capa larga original. Os 5 ícones pequenos da fileira inferior
+          da capa são clicáveis (links transparentes sobre a imagem). */}
+      <div className="cover-wrap">
+        <picture>
+          <source media="(max-width: 768px)" srcSet="/capa-mobile.jpg" />
+          <img
+            className="hero-cover"
+            src="/capa.jpg"
+            alt="Reino360 — Ecossistema Cristão: unindo igrejas e famílias através do amor de Cristo"
+            width={1672}
+            height={941}
+          />
+        </picture>
+        {COVER_LINKS.map((l, i) => (
+          <Link
+            key={l.href}
+            className={`cover-link cover-link-${i + 1}`}
+            href={l.href}
+            aria-label={l.label}
+          />
+        ))}
+      </div>
 
       <section className="hero">
         <h1>Igrejas conectadas. Vidas transformadas.</h1>
