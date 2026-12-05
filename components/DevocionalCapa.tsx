@@ -4,13 +4,13 @@ import { useEffect, useRef, useState } from 'react';
 import { getDevocionalAtual, type DevocionalVideo } from '../lib/devocional';
 
 // Devocional do Dia num cantinho da capa principal (pedido do Waldir):
-// cartãozinho bem pequeno embaixo, no lado esquerdo da capa, com o
-// título em cima e o nome do devocional embaixo, tudo dentro do cartão.
-// O vídeo começa a tocar SOZINHO ao abrir o site. Os navegadores
-// bloqueiam som automático, então ele começa sem som e o som liga
-// sozinho no primeiro toque da pessoa em qualquer lugar do site
-// (tocar no próprio vídeo também liga/desliga o som). Se ainda não
-// houver devocional publicado, não renderiza nada.
+// só o vídeo rodando embaixo, no lado esquerdo da capa — sem borda,
+// sem fundo e sem descrição; apenas o título "Devocional do Dia"
+// escrito por cima do vídeo. O vídeo começa a tocar SOZINHO ao abrir
+// o site. Os navegadores bloqueiam som automático, então ele começa
+// sem som e o som liga sozinho no primeiro toque da pessoa em
+// qualquer lugar do site (tocar no próprio vídeo também liga/desliga
+// o som). Se ainda não houver devocional publicado, não renderiza nada.
 export default function DevocionalCapa() {
   const [devocional, setDevocional] = useState<DevocionalVideo | null>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -55,7 +55,6 @@ export default function DevocionalCapa() {
 
   return (
     <div className="devocional-capa">
-      <p className="devocional-capa-titulo">Devocional do Dia</p>
       <video
         ref={videoRef}
         autoPlay
@@ -67,7 +66,7 @@ export default function DevocionalCapa() {
         src={devocional.video_url}
         onClick={alternarSom}
       />
-      <p className="devocional-capa-nome">{devocional.titulo}</p>
+      <p className="devocional-capa-titulo">Devocional do Dia</p>
     </div>
   );
 }
