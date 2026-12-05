@@ -58,6 +58,7 @@ export default function DevocionalCapa() {
 
   return (
     <div className="devocional-capa">
+      <p className="devocional-capa-titulo">Devocional do Dia</p>
       <video
         ref={videoRef}
         autoPlay
@@ -69,7 +70,6 @@ export default function DevocionalCapa() {
         src={devocional.video_url}
         onClick={alternarSom}
       />
-      <p className="devocional-capa-titulo">Devocional do Dia</p>
       {!ouvindo && <p className="devocional-capa-ouvir">Toque para ouvir</p>}
     </div>
   );
