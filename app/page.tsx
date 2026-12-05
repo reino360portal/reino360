@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import LeadForm from '../components/LeadForm';
-import VersiculoDoDia from '../components/VersiculoDoDia';
+import DevocionalDoDia from '../components/DevocionalDoDia';
 import VersePushSubscribe from '../components/VersePushSubscribe';
 import AoVivoAgora from '../components/AoVivoAgora';
 import AnunciosDestaque from '../components/AnunciosDestaque';
@@ -162,7 +162,7 @@ export default function Home() {
         em áudio e vídeo, e um estúdio para gravar o seu.
       </p>
 
-      <VersiculoDoDia />
+      <DevocionalDoDia />
 
       <VersePushSubscribe />
 
