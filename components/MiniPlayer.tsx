@@ -46,17 +46,19 @@ export default function MiniPlayer({ embedUrl }: { embedUrl: string }) {
             allowFullScreen
           />
         </div>
+        <div className="mini-player-som">
+          <button type="button" className="btn btn-som-mini" onClick={alternarSom}>
+            {comSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+          </button>
+        </div>
       </div>
       <div className="mini-player-texto">
         <h2>▶ Tocando agora — Hinos da Harpa Cristã</h2>
         <p>
-          O vídeo já está tocando, sem som. Para ouvir, toque no botão
-          &ldquo;Ouvir com som&rdquo; abaixo.
+          O vídeo já está tocando, sem som. Para ouvir, toque no
+          botãozinho &ldquo;Ouvir com som&rdquo; logo abaixo do vídeo.
         </p>
         <p>
-          <button type="button" className="btn" onClick={alternarSom}>
-            {comSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
-          </button>{' '}
           <Link className="btn" href="/tv">Ver TV completa</Link>
         </p>
       </div>

@@ -135,6 +135,8 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .mini-player-texto { flex: 1 1 220px; min-width: 220px; }
 .mini-player-texto h2 { margin: 0 0 0.5rem; color: #fff; }
 .mini-player-texto p { margin: 0.25rem 0 1rem; color: #dfe4ff; }
+.mini-player-som { display: flex; justify-content: flex-end; margin-top: 0.5rem; }
+.btn-som-mini { padding: 0.35rem 0.75rem; font-size: 0.85rem; border-radius: 999px; }
 
 /* Vídeo tutorial na página inicial: os 6 clipes montados em 1 minuto.
    Mesmo padrão visual do mini-player; no celular o vídeo fica em cima
