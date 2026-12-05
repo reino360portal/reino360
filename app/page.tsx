@@ -5,6 +5,7 @@ import VersePushSubscribe from '../components/VersePushSubscribe';
 import AoVivoAgora from '../components/AoVivoAgora';
 import AnunciosDestaque from '../components/AnunciosDestaque';
 import { InstallAppCard } from '../components/InstallApp';
+import MiniPlayer from '../components/MiniPlayer';
 import { PLANS } from '../lib/types';
 import { HARPA_VIDEOS, youtubeNocookieEmbedUrl } from '../lib/media';
 
@@ -33,12 +34,15 @@ const MODULES = [
 export default function Home() {
   // Mini-player da TV: o vídeo "1 Hora de Hinos da Harpa Cristã" toca
   // sozinho, sem som (autoplay com som é bloqueado pelos navegadores) e
-  // em loop. Para ouvir, a pessoa toca no alto-falante do próprio vídeo.
+  // em loop. O som é ligado pelo botão "Ouvir com som" do componente
+  // MiniPlayer (API do YouTube via postMessage). jsapi: true é o que
+  // permite esse controle.
   const harpaTocando = HARPA_VIDEOS[0];
   const miniPlayerEmbed = youtubeNocookieEmbedUrl(harpaTocando.media_url, {
     autoplay: true,
     mute: true,
     loop: true,
+    jsapi: true,
   });
 
   return (
@@ -83,30 +87,7 @@ export default function Home() {
         </p>
       </section>
 
-      <section className="mini-player" aria-label="Tocando agora na TV Reino360">
-        <div className="mini-player-video">
-          {miniPlayerEmbed && (
-            <div className="video-wrap">
-              <iframe
-                src={miniPlayerEmbed}
-                title="Tocando agora — 1 Hora de Hinos da Harpa Cristã"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            </div>
-          )}
-        </div>
-        <div className="mini-player-texto">
-          <h2>▶ Tocando agora — Hinos da Harpa Cristã</h2>
-          <p>
-            O vídeo já está tocando, sem som. Para ouvir, toque no ícone de
-            alto-falante do vídeo.
-          </p>
-          <p>
-            <Link className="btn" href="/tv">Ver TV completa</Link>
-          </p>
-        </div>
-      </section>
+      {miniPlayerEmbed && <MiniPlayer embedUrl={miniPlayerEmbed} />}
 
       <InstallAppCard />
 

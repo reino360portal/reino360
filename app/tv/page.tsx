@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import MediaPlayer from '../../components/MediaPlayer';
 import { loadChannel, loadMediaItems, youtubeEmbedUrl, youtubeNocookieEmbedUrl, PORTAL_VIDEOS, HARPA_VIDEOS } from '../../lib/media';
 import { getChurchBySlug } from '../../lib/churches';
@@ -12,6 +12,33 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
   const [channel, setChannel] = useState<MediaChannel | null>(null);
   const [videos, setVideos] = useState<MediaItem[]>([]);
   const [churchName, setChurchName] = useState('');
+
+  // Som do primeiro vídeo da Harpa (o que começa sozinho, sem som):
+  // mesmo controle do mini-player da página inicial — botão visível
+  // "Ouvir com som" (API do YouTube via postMessage), porque o botão
+  // de alto-falante fica escondido dentro dos controles do player.
+  const harpaSomRef = useRef<HTMLIFrameElement>(null);
+  const [harpaComSom, setHarpaComSom] = useState(false);
+
+  function enviarComandoHarpa(func: string, args: unknown[] = []) {
+    const iframe = harpaSomRef.current;
+    if (!iframe?.contentWindow) return;
+    iframe.contentWindow.postMessage(
+      JSON.stringify({ event: 'command', func, args }),
+      '*',
+    );
+  }
+
+  function alternarSomHarpa() {
+    if (harpaComSom) {
+      enviarComandoHarpa('mute');
+      setHarpaComSom(false);
+    } else {
+      enviarComandoHarpa('unMute');
+      enviarComandoHarpa('setVolume', [100]);
+      setHarpaComSom(true);
+    }
+  }
 
   useEffect(() => {
     (async () => {
@@ -116,16 +143,19 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
         {HARPA_VIDEOS.map((v, i) => {
           // O primeiro vídeo da Harpa (1 Hora de Hinos) começa sozinho,
           // sem som — autoplay com som é bloqueado pelos navegadores.
-          // Os outros vídeos só tocam quando a pessoa clica.
+          // jsapi: true permite o botão "Ouvir com som" controlar o
+          // som por postMessage. Os outros vídeos só tocam quando a
+          // pessoa clica.
           const embed = youtubeNocookieEmbedUrl(
             v.media_url,
-            i === 0 ? { autoplay: true, mute: true } : undefined,
+            i === 0 ? { autoplay: true, mute: true, jsapi: true } : undefined,
           );
           return (
             <div className="card" key={v.id}>
               {embed ? (
                 <div className="video-wrap">
                   <iframe
+                    ref={i === 0 ? harpaSomRef : undefined}
                     src={embed}
                     title={v.title}
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -137,10 +167,21 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
               )}
               <h3>{v.title}</h3>
               {i === 0 && (
-                <p className="muted">
-                  Tocando agora, sem som — toque no ícone de alto-falante do
-                  vídeo para ouvir.
-                </p>
+                <>
+                  <p className="muted">
+                    Tocando agora, sem som — toque no botão &ldquo;Ouvir com
+                    som&rdquo; para ouvir.
+                  </p>
+                  <p>
+                    <button
+                      type="button"
+                      className="btn"
+                      onClick={alternarSomHarpa}
+                    >
+                      {harpaComSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+                    </button>
+                  </p>
+                </>
               )}
               {v.duration_text && <p className="muted">{v.duration_text}</p>}
               {v.description && <p>{v.description}</p>}

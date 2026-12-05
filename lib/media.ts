@@ -120,11 +120,14 @@ export const DEFAULT_YOUTUBE_MUSIC_TITLE =
 
 // Opções de reprodução do embed do YouTube. Navegadores bloqueiam
 // autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro
-// playlist com o mesmo ID do vídeo.
+// playlist com o mesmo ID do vídeo. jsapi liga a API do player
+// (enablejsapi=1), que permite controlar o som por postMessage
+// (unMute/mute/setVolume) a partir de um botão da página.
 export interface YoutubeEmbedOptions {
   autoplay?: boolean;
   mute?: boolean;
   loop?: boolean;
+  jsapi?: boolean;
 }
 
 // URL de embed do YouTube sem rastreadores (youtube-nocookie), como o
@@ -142,7 +145,10 @@ export function youtubeNocookieEmbedUrl(
   const id = /^[\w-]{11}$/.test(trimmed) ? trimmed : youtubeVideoId(trimmed);
   if (!id) return null;
   const base = `https://www.youtube-nocookie.com/embed/${id}`;
-  if (!options || (!options.autoplay && !options.mute && !options.loop)) {
+  if (
+    !options ||
+    (!options.autoplay && !options.mute && !options.loop && !options.jsapi)
+  ) {
     return base;
   }
   const params = new URLSearchParams();
@@ -152,6 +158,7 @@ export function youtubeNocookieEmbedUrl(
     params.set('loop', '1');
     params.set('playlist', id);
   }
+  if (options.jsapi) params.set('enablejsapi', '1');
   return `${base}?${params.toString()}`;
 }
 
