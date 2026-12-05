@@ -28,13 +28,13 @@ footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top
    abaixo da escrita da capa e acima da fileira de ícones): cartão
    bem pequeno com o vídeo vertical do dia sobre a imagem da capa. */
 .devocional-capa { position: absolute; left: 3%; bottom: 17%; width: 20%; max-width: 110px; min-width: 76px; background: rgba(10, 15, 46, 0.9); border: 2px solid #f5c542; border-radius: 10px; padding: 0.3rem; z-index: 3; }
-.devocional-capa-titulo { margin: 0 0 0.2rem; text-align: center; font-size: 0.62rem; font-weight: 800; color: #f5c542; }
-.devocional-capa video { width: 100%; height: 118px; object-fit: cover; display: block; border-radius: 6px; background: #000; }
+.devocional-capa-titulo { margin: 0 0 0.2rem; text-align: center; font-size: 0.6rem; font-weight: 800; color: #f5c542; white-space: nowrap; }
+.devocional-capa video { width: 100%; height: 100px; object-fit: cover; display: block; border-radius: 6px; background: #000; }
 .devocional-capa-nome { margin: 0.2rem 0 0; text-align: center; font-size: 0.58rem; color: #dfe4ff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 768px) {
-  .devocional-capa { left: 3%; bottom: 17%; width: 24%; max-width: 88px; }
-  .devocional-capa video { height: 74px; }
-  .devocional-capa-titulo { font-size: 0.56rem; }
+  .devocional-capa { left: 3%; bottom: 17%; width: 23%; max-width: 84px; min-width: 84px; }
+  .devocional-capa video { height: 58px; }
+  .devocional-capa-titulo { font-size: 0.54rem; }
   .devocional-capa-nome { font-size: 0.52rem; }
 }
 @media (max-width: 768px) {
