@@ -19,6 +19,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <nav>
             <Link href="/">Início</Link>
             <Link href="/igrejas">Igrejas</Link>
+            <Link href="/tv">TV</Link>
+            <Link href="/radio">Rádio</Link>
+            <Link href="/podcast">Podcast</Link>
             <Link href="/chat">Chat da comunidade</Link>
             <Link href="/cadastrar-igreja">Criar página da igreja</Link>
             <Link href="/painel">Painel da igreja</Link>

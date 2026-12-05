@@ -1,0 +1,241 @@
+import { getSupabase, isSupabaseConfigured } from './supabase';
+import type { MediaChannel, MediaItem, PodcastEpisode } from './types';
+
+// ---------- YouTube ----------
+
+// Extrai o ID do vídeo de URLs do YouTube (watch, youtu.be, /live/, /embed/).
+export function youtubeVideoId(url: string): string | null {
+  try {
+    const u = new URL(url);
+    if (u.hostname.includes('youtube.com')) {
+      const v = u.searchParams.get('v');
+      if (v) return v;
+      const live = u.pathname.match(/^\/live\/([\w-]{6,})/);
+      if (live) return live[1];
+      const embed = u.pathname.match(/^\/embed\/([\w-]{6,})/);
+      if (embed) return embed[1];
+    }
+    if (u.hostname === 'youtu.be') {
+      const id = u.pathname.replace(/^\//, '').split(/[?&#]/)[0];
+      if (id) return id;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+// URL de embed para o player. Também aceita o formato de live por canal:
+// https://www.youtube.com/embed/live_stream?channel=ID_DO_CANAL
+export function youtubeEmbedUrl(url: string): string | null {
+  const id = youtubeVideoId(url);
+  if (id) return `https://www.youtube.com/embed/${id}`;
+  try {
+    const u = new URL(url);
+    const channel = u.searchParams.get('channel');
+    if (u.pathname.includes('live_stream') && channel) {
+      return `https://www.youtube.com/embed/live_stream?channel=${channel}`;
+    }
+  } catch {
+    // ignora
+  }
+  return null;
+}
+
+export function formatDuration(totalSeconds: number): string {
+  const m = Math.floor(totalSeconds / 60);
+  const s = totalSeconds % 60;
+  if (m >= 60) {
+    const h = Math.floor(m / 60);
+    return `${h}h ${String(m % 60).padStart(2, '0')}min`;
+  }
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+// ---------- Dados de exemplo ----------
+// Vídeos e áudios de exemplo (arquivos públicos de demonstração). São
+// marcados com is_example = true e a igreja deve trocá-los pelo conteúdo
+// dela no painel (aba "TV, Rádio e Podcast").
+
+const SAMPLE_VIDEO_1 =
+  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4';
+const SAMPLE_VIDEO_2 =
+  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4';
+const SAMPLE_AUDIO_1 = 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3';
+const SAMPLE_AUDIO_2 = 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3';
+
+export const EXAMPLE_VIDEOS: MediaItem[] = [
+  {
+    id: 'ex-video-1',
+    church_id: null,
+    kind: 'video',
+    title: 'Vídeo de exemplo — Culto de domingo',
+    description:
+      'Exemplo de vídeo gravado. Troque pelo link do culto da sua igreja no painel (aba "TV, Rádio e Podcast").',
+    media_url: SAMPLE_VIDEO_1,
+    thumbnail_url: null,
+    duration_text: '10 min',
+    published_at: '2026-12-04T10:00:00.000Z',
+    is_example: true,
+  },
+  {
+    id: 'ex-video-2',
+    church_id: null,
+    kind: 'video',
+    title: 'Vídeo de exemplo — Pregação da semana',
+    description:
+      'Exemplo de pregação gravada. Cadastre o link do YouTube ou do arquivo de vídeo da sua igreja no painel.',
+    media_url: SAMPLE_VIDEO_2,
+    thumbnail_url: null,
+    duration_text: '11 min',
+    published_at: '2026-12-03T10:00:00.000Z',
+    is_example: true,
+  },
+];
+
+export const EXAMPLE_AUDIOS: MediaItem[] = [
+  {
+    id: 'ex-audio-1',
+    church_id: null,
+    kind: 'audio',
+    title: 'Áudio de exemplo — Devocional da manhã',
+    description:
+      'Exemplo de programa gravado para a rádio. Troque pelo áudio da sua igreja no painel.',
+    media_url: SAMPLE_AUDIO_1,
+    thumbnail_url: null,
+    duration_text: '6 min',
+    published_at: '2026-12-04T08:00:00.000Z',
+    is_example: true,
+  },
+  {
+    id: 'ex-audio-2',
+    church_id: null,
+    kind: 'audio',
+    title: 'Áudio de exemplo — Louvores e adoração',
+    description:
+      'Exemplo de programa musical gravado. Cadastre os áudios da sua igreja no painel.',
+    media_url: SAMPLE_AUDIO_2,
+    thumbnail_url: null,
+    duration_text: '7 min',
+    published_at: '2026-12-03T08:00:00.000Z',
+    is_example: true,
+  },
+];
+
+export const EXAMPLE_EPISODES: PodcastEpisode[] = [
+  {
+    id: 'ex-ep-1',
+    church_id: null,
+    title: 'Episódio de exemplo — Fé em tempos difíceis',
+    description:
+      'Episódio de exemplo (áudio). Grave o seu no estúdio abaixo ou cadastre o link do episódio da sua igreja.',
+    media_url: SAMPLE_AUDIO_1,
+    media_kind: 'audio',
+    duration_seconds: 372,
+    published_at: '2026-12-04T09:00:00.000Z',
+    is_example: true,
+  },
+  {
+    id: 'ex-ep-2',
+    church_id: null,
+    title: 'Episódio de exemplo — Família no altar (com vídeo)',
+    description:
+      'Episódio de exemplo (vídeo). O podcast pode ser só áudio ou áudio com vídeo.',
+    media_url: SAMPLE_VIDEO_1,
+    media_kind: 'video',
+    duration_seconds: 596,
+    published_at: '2026-12-02T09:00:00.000Z',
+    is_example: true,
+  },
+];
+
+// ---------- Carregamento do Supabase ----------
+// Se o banco não estiver configurado, a tabela ainda não existir ou não
+// houver conteúdo, devolve os exemplos acima para a página já funcionar.
+
+export async function loadChannel(
+  kind: 'tv' | 'radio',
+  churchId: string | null = null,
+): Promise<MediaChannel | null> {
+  if (!isSupabaseConfigured()) return null;
+  const { data, error } = await getSupabase()
+    .from('media_channels')
+    .select('*')
+    .eq('kind', kind)
+    .is('church_id', churchId)
+    .maybeSingle();
+  if (error || !data) return null;
+  return data as MediaChannel;
+}
+
+export async function loadMediaItems(
+  kind: 'video' | 'audio',
+  churchId: string | null = null,
+): Promise<MediaItem[]> {
+  const examples = kind === 'video' ? EXAMPLE_VIDEOS : EXAMPLE_AUDIOS;
+  if (!isSupabaseConfigured()) return examples;
+  const { data, error } = await getSupabase()
+    .from('media_items')
+    .select('*')
+    .eq('kind', kind)
+    .is('church_id', churchId)
+    .order('published_at', { ascending: false });
+  if (error || !data || data.length === 0) return examples;
+  return data as MediaItem[];
+}
+
+export async function loadPodcastEpisodes(
+  churchId: string | null = null,
+): Promise<PodcastEpisode[]> {
+  if (!isSupabaseConfigured()) return EXAMPLE_EPISODES;
+  const { data, error } = await getSupabase()
+    .from('podcast_episodes')
+    .select('*')
+    .is('church_id', churchId)
+    .order('published_at', { ascending: false });
+  if (error || !data || data.length === 0) return EXAMPLE_EPISODES;
+  return data as PodcastEpisode[];
+}
+
+// Episódios gravados no estúdio ficam salvos só neste navegador
+// (localStorage), até o upload para a nuvem ser configurado.
+const LOCAL_EPISODES_KEY = 'reino360_podcast_episodes';
+
+export interface LocalEpisode {
+  id: string;
+  title: string;
+  description: string;
+  media_kind: 'audio' | 'video';
+  duration_seconds: number;
+  published_at: string;
+}
+
+export function loadLocalEpisodes(): LocalEpisode[] {
+  try {
+    const raw = localStorage.getItem(LOCAL_EPISODES_KEY);
+    if (!raw) return [];
+    return JSON.parse(raw) as LocalEpisode[];
+  } catch {
+    return [];
+  }
+}
+
+export function saveLocalEpisode(ep: LocalEpisode): LocalEpisode[] {
+  const list = [ep, ...loadLocalEpisodes()];
+  try {
+    localStorage.setItem(LOCAL_EPISODES_KEY, JSON.stringify(list));
+  } catch {
+    // armazenamento cheio ou indisponível: segue só em memória
+  }
+  return list;
+}
+
+export function removeLocalEpisode(id: string): LocalEpisode[] {
+  const list = loadLocalEpisodes().filter((e) => e.id !== id);
+  try {
+    localStorage.setItem(LOCAL_EPISODES_KEY, JSON.stringify(list));
+  } catch {
+    // ignora
+  }
+  return list;
+}

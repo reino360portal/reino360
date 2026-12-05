@@ -2,9 +2,9 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
-import { formatBRL, PLANS, type Church, type FinanceEntry, type Member, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
+import { formatBRL, PLANS, type Church, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
 
-type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'chat' | 'ia';
+type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'chat' | 'ia' | 'midia';
 
 const TABS: { id: Tab; label: string }[] = [
   { id: 'resumo', label: 'Visão geral' },
@@ -17,6 +17,7 @@ const TABS: { id: Tab; label: string }[] = [
   { id: 'mural', label: 'Mural' },
   { id: 'chat', label: 'Chat interno' },
   { id: 'ia', label: 'IA pastoral' },
+  { id: 'midia', label: 'TV, Rádio e Podcast' },
 ];
 
 export default function PainelPage() {
@@ -33,6 +34,9 @@ export default function PainelPage() {
   const [finance, setFinance] = useState<FinanceEntry[]>([]);
   const [announcements, setAnnouncements] = useState<{ id: string; title: string; content: string }[]>([]);
   const [chatMessages, setChatMessages] = useState<{ id: string; author_name: string; content: string; created_at: string }[]>([]);
+  const [channels, setChannels] = useState<MediaChannel[]>([]);
+  const [mediaItems, setMediaItems] = useState<MediaItem[]>([]);
+  const [podcastEps, setPodcastEps] = useState<PodcastEpisode[]>([]);
 
   // formulários simples
   const [memberName, setMemberName] = useState('');
@@ -52,11 +56,27 @@ export default function PainelPage() {
   const [aiQuestion, setAiQuestion] = useState('');
   const [aiAnswer, setAiAnswer] = useState('');
 
+  // TV, Rádio e Podcast
+  const [tvTitle, setTvTitle] = useState('');
+  const [tvLiveUrl, setTvLiveUrl] = useState('');
+  const [tvIsLive, setTvIsLive] = useState(false);
+  const [radioTitle, setRadioTitle] = useState('');
+  const [radioStreamUrl, setRadioStreamUrl] = useState('');
+  const [radioIsLive, setRadioIsLive] = useState(false);
+  const [itemTitle, setItemTitle] = useState('');
+  const [itemDesc, setItemDesc] = useState('');
+  const [itemUrl, setItemUrl] = useState('');
+  const [itemKind, setItemKind] = useState<'video' | 'audio'>('video');
+  const [epTitle, setEpTitle] = useState('');
+  const [epDesc, setEpDesc] = useState('');
+  const [epUrl, setEpUrl] = useState('');
+  const [epKind, setEpKind] = useState<'audio' | 'video'>('audio');
+
   const church = churches.find((c) => c.id === churchId);
 
   async function loadAll(id: string) {
     const sb = getSupabase();
-    const [m, v, p, e, s, f, a, cm] = await Promise.all([
+    const [m, v, p, e, s, f, a, cm, ch, mi, pe] = await Promise.all([
       sb.from('members').select('*').eq('church_id', id).order('name'),
       sb.from('visitors').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('prayer_requests').select('*').eq('church_id', id).order('created_at', { ascending: false }),
@@ -65,6 +85,9 @@ export default function PainelPage() {
       sb.from('finance_entries').select('*').eq('church_id', id).order('entry_date', { ascending: false }),
       sb.from('announcements').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('messages').select('*').eq('church_id', id).eq('scope', 'interno').order('created_at', { ascending: false }).limit(50),
+      sb.from('media_channels').select('*').eq('church_id', id),
+      sb.from('media_items').select('*').eq('church_id', id).order('created_at', { ascending: false }),
+      sb.from('podcast_episodes').select('*').eq('church_id', id).order('created_at', { ascending: false }),
     ]);
     if (m.data) setMembers(m.data as Member[]);
     if (v.data) setVisitors(v.data as Visitor[]);
@@ -74,6 +97,15 @@ export default function PainelPage() {
     if (f.data) setFinance(f.data as FinanceEntry[]);
     if (a.data) setAnnouncements(a.data);
     if (cm.data) setChatMessages(cm.data);
+    if (ch.data) {
+      setChannels(ch.data as MediaChannel[]);
+      const tv = (ch.data as MediaChannel[]).find((c) => c.kind === 'tv');
+      const radio = (ch.data as MediaChannel[]).find((c) => c.kind === 'radio');
+      if (tv) { setTvTitle(tv.title || ''); setTvLiveUrl(tv.live_url || ''); setTvIsLive(tv.is_live); }
+      if (radio) { setRadioTitle(radio.title || ''); setRadioStreamUrl(radio.live_url || ''); setRadioIsLive(radio.is_live); }
+    }
+    if (mi.data) setMediaItems(mi.data as MediaItem[]);
+    if (pe.data) setPodcastEps(pe.data as PodcastEpisode[]);
   }
 
   useEffect(() => {
@@ -126,6 +158,39 @@ export default function PainelPage() {
     if (err) setError(err.message);
     else {
       setNotice('Salvo com sucesso.');
+      loadAll(churchId);
+    }
+  }
+
+  // TV / Rádio ao vivo: cria o canal da igreja ou atualiza o existente.
+  async function saveChannel(kind: 'tv' | 'radio', title: string, liveUrl: string, isLive: boolean) {
+    setError('');
+    setNotice('');
+    const sb = getSupabase();
+    const { data: existing } = await sb
+      .from('media_channels')
+      .select('id')
+      .eq('church_id', churchId)
+      .eq('kind', kind)
+      .maybeSingle();
+    const row = { title, live_url: liveUrl || null, is_live: isLive, updated_at: new Date().toISOString() };
+    const { error: err } = existing
+      ? await sb.from('media_channels').update(row).eq('id', existing.id)
+      : await sb.from('media_channels').insert({ ...row, church_id: churchId, kind });
+    if (err) setError(err.message);
+    else {
+      setNotice(kind === 'tv' ? 'TV ao vivo salva.' : 'Rádio ao vivo salva.');
+      loadAll(churchId);
+    }
+  }
+
+  async function deleteMedia(table: string, id: string) {
+    setError('');
+    setNotice('');
+    const { error: err } = await getSupabase().from(table).delete().eq('id', id);
+    if (err) setError(err.message);
+    else {
+      setNotice('Removido.');
       loadAll(churchId);
     }
   }
@@ -288,6 +353,107 @@ export default function PainelPage() {
           <label>Pergunta / tema<input value={aiQuestion} onChange={(e) => setAiQuestion(e.target.value)} placeholder="Ex.: sermão sobre fé em tempos difíceis" /></label>
           <button className="btn" onClick={askAI}>Pedir ajuda</button>
           {aiAnswer && <pre style={{ whiteSpace: 'pre-wrap' }}>{aiAnswer}</pre>}
+        </>
+      )}
+
+      {tab === 'midia' && (
+        <>
+          <p>
+            Configure a TV e a rádio ao vivo da igreja e cadastre vídeos, áudios
+            e episódios de podcast. Eles aparecem nas páginas públicas{' '}
+            <a href="/tv">TV</a>, <a href="/radio">Rádio</a> e <a href="/podcast">Podcast</a>{' '}
+            (com <code>?igreja={church?.slug}</code> mostra só os da sua igreja).
+          </p>
+
+          <h3>TV ao vivo (YouTube)</h3>
+          <form onSubmit={(e) => { e.preventDefault(); saveChannel('tv', tvTitle, tvLiveUrl, tvIsLive); }}>
+            <label>Título da transmissão<input value={tvTitle} onChange={(e) => setTvTitle(e.target.value)} placeholder="Ex.: Culto de domingo ao vivo" /></label>
+            <label>
+              Link do YouTube ao vivo
+              <input
+                value={tvLiveUrl}
+                onChange={(e) => setTvLiveUrl(e.target.value)}
+                placeholder="Ex.: https://www.youtube.com/watch?v=... ou https://www.youtube.com/embed/live_stream?channel=..."
+              />
+            </label>
+            <label>
+              <input
+                type="checkbox"
+                checked={tvIsLive}
+                onChange={(e) => setTvIsLive(e.target.checked)}
+                style={{ width: 'auto' }}
+              />{' '}
+              Estamos ao vivo agora
+            </label>
+            <button className="btn" type="submit">Salvar TV ao vivo</button>
+          </form>
+
+          <h3>Rádio ao vivo (stream de áudio)</h3>
+          <form onSubmit={(e) => { e.preventDefault(); saveChannel('radio', radioTitle, radioStreamUrl, radioIsLive); }}>
+            <label>Título da rádio<input value={radioTitle} onChange={(e) => setRadioTitle(e.target.value)} placeholder="Ex.: Rádio Reino360" /></label>
+            <label>
+              Endereço do stream (URL do áudio ao vivo)
+              <input
+                value={radioStreamUrl}
+                onChange={(e) => setRadioStreamUrl(e.target.value)}
+                placeholder="Ex.: https://stream.exemplo.com/radio.mp3"
+              />
+            </label>
+            <label>
+              <input
+                type="checkbox"
+                checked={radioIsLive}
+                onChange={(e) => setRadioIsLive(e.target.checked)}
+                style={{ width: 'auto' }}
+              />{' '}
+              Estamos no ar agora
+            </label>
+            <button className="btn" type="submit">Salvar rádio ao vivo</button>
+          </form>
+
+          <h3>Vídeo ou áudio gravado</h3>
+          <form onSubmit={(e) => { e.preventDefault(); insert('media_items', { kind: itemKind, title: itemTitle, description: itemDesc, media_url: itemUrl }); setItemTitle(''); setItemDesc(''); setItemUrl(''); }}>
+            <label>
+              Tipo
+              <select value={itemKind} onChange={(e) => setItemKind(e.target.value as typeof itemKind)}>
+                <option value="video">Vídeo (TV)</option>
+                <option value="audio">Áudio (Rádio)</option>
+              </select>
+            </label>
+            <label>Título<input value={itemTitle} onChange={(e) => setItemTitle(e.target.value)} required /></label>
+            <label>Descrição<input value={itemDesc} onChange={(e) => setItemDesc(e.target.value)} /></label>
+            <label>Link do vídeo/áudio (YouTube ou arquivo mp4/mp3)<input value={itemUrl} onChange={(e) => setItemUrl(e.target.value)} required /></label>
+            <button className="btn" type="submit">Cadastrar</button>
+          </form>
+          {mediaItems.map((item) => (
+            <div className="card" key={item.id}>
+              <h3>{item.title}</h3>
+              <p className="muted">{item.kind === 'video' ? 'Vídeo' : 'Áudio'} — {item.media_url}</p>
+              <button className="btn secondary" type="button" onClick={() => deleteMedia('media_items', item.id)}>Remover</button>
+            </div>
+          ))}
+
+          <h3>Episódio de podcast</h3>
+          <form onSubmit={(e) => { e.preventDefault(); insert('podcast_episodes', { title: epTitle, description: epDesc, media_url: epUrl, media_kind: epKind }); setEpTitle(''); setEpDesc(''); setEpUrl(''); }}>
+            <label>
+              Tipo
+              <select value={epKind} onChange={(e) => setEpKind(e.target.value as typeof epKind)}>
+                <option value="audio">Áudio</option>
+                <option value="video">Vídeo</option>
+              </select>
+            </label>
+            <label>Título do episódio<input value={epTitle} onChange={(e) => setEpTitle(e.target.value)} required /></label>
+            <label>Descrição<input value={epDesc} onChange={(e) => setEpDesc(e.target.value)} /></label>
+            <label>Link do episódio (YouTube, arquivo mp3/mp4 ou outro)<input value={epUrl} onChange={(e) => setEpUrl(e.target.value)} required /></label>
+            <button className="btn" type="submit">Cadastrar episódio</button>
+          </form>
+          {podcastEps.map((ep) => (
+            <div className="card" key={ep.id}>
+              <h3>{ep.title}</h3>
+              <p className="muted">{ep.media_kind === 'video' ? 'Vídeo' : 'Áudio'} — {ep.media_url}</p>
+              <button className="btn secondary" type="button" onClick={() => deleteMedia('podcast_episodes', ep.id)}>Remover</button>
+            </div>
+          ))}
         </>
       )}
     </>

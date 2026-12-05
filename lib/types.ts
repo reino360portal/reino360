@@ -77,6 +77,46 @@ export interface FinanceEntry {
   entry_date: string;
 }
 
+// TV e Rádio ao vivo: configuração da transmissão por igreja.
+// church_id null = canal do portal (Reino360).
+export interface MediaChannel {
+  id: string;
+  church_id: string | null;
+  kind: 'tv' | 'radio';
+  title: string | null;
+  live_url: string | null;
+  is_live: boolean;
+  created_at: string;
+  updated_at: string;
+}
+
+// Vídeos e áudios gravados (TV e Rádio).
+export interface MediaItem {
+  id: string;
+  church_id: string | null;
+  kind: 'video' | 'audio';
+  title: string;
+  description: string | null;
+  media_url: string;
+  thumbnail_url: string | null;
+  duration_text: string | null;
+  published_at: string | null;
+  is_example: boolean;
+}
+
+// Episódios de podcast (áudio ou vídeo).
+export interface PodcastEpisode {
+  id: string;
+  church_id: string | null;
+  title: string;
+  description: string | null;
+  media_url: string;
+  media_kind: 'audio' | 'video';
+  duration_seconds: number | null;
+  published_at: string | null;
+  is_example: boolean;
+}
+
 export interface Message {
   id: string;
   church_id: string | null;

@@ -73,6 +73,16 @@ npm run build                # testa se o projeto compila
 
 ## Pendente — não está implementado (para depois)
 
+- **TV, Rádio e Podcast — rodar a migration no Supabase:** as tabelas
+  `media_channels`, `media_items` e `podcast_episodes` estão no arquivo
+  `supabase/migrations/001_tv_radio_podcast.sql`. Rode esse SQL no SQL
+  Editor do Supabase para as páginas `/tv`, `/radio` e `/podcast`
+  carregarem o conteúdo cadastrado (antes disso, elas mostram exemplos).
+- **Upload de podcast para a nuvem:** o estúdio da página `/podcast`
+  grava no navegador e salva o episódio só neste navegador; o arquivo
+  precisa ser baixado. Para publicar para todos, suba o arquivo
+  (YouTube, Google Drive ou outro) e cadastre o link no painel, na aba
+  "TV, Rádio e Podcast".
 - **Cobrança das igrejas (Pro/Master):** o cadastro cria a igreja com
   status `pendente`. Falta ligar o pagamento (PIX/cartão, ex.: Mercado
   Pago ou Stripe) e mudar o status para `ativa` quando o pagamento

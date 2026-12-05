@@ -1,0 +1,106 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import MediaPlayer from '../../components/MediaPlayer';
+import { loadChannel, loadMediaItems, youtubeEmbedUrl } from '../../lib/media';
+import { getChurchBySlug } from '../../lib/churches';
+import type { MediaChannel, MediaItem } from '../../lib/types';
+
+// TV online do Reino360: transmissão ao vivo (YouTube) + vídeos gravados.
+// Para ver a TV de uma igreja específica, use /tv?igreja=slug-da-igreja.
+export default function TvPage({ searchParams }: { searchParams?: { igreja?: string } }) {
+  const [channel, setChannel] = useState<MediaChannel | null>(null);
+  const [videos, setVideos] = useState<MediaItem[]>([]);
+  const [churchName, setChurchName] = useState('');
+
+  useEffect(() => {
+    (async () => {
+      let churchId: string | null = null;
+      if (searchParams?.igreja) {
+        const c = await getChurchBySlug(searchParams.igreja);
+        if (c) {
+          churchId = c.id;
+          setChurchName(c.name);
+        }
+      }
+      const [ch, items] = await Promise.all([
+        loadChannel('tv', churchId),
+        loadMediaItems('video', churchId),
+      ]);
+      setChannel(ch);
+      setVideos(items);
+    })();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const liveEmbed = channel?.is_live && channel.live_url ? youtubeEmbedUrl(channel.live_url) : null;
+  const liveVideoFile =
+    channel?.is_live && channel.live_url && !liveEmbed && /\.(mp4|webm|mov)(\?|$)/i.test(channel.live_url)
+      ? channel.live_url
+      : null;
+  const hasExamples = videos.some((v) => v.is_example);
+
+  return (
+    <>
+      <h1>TV Reino360 {churchName ? `— ${churchName}` : ''}</h1>
+      <p>Assista aos cultos e às pregações ao vivo e gravados, direto no portal.</p>
+
+      <h2>
+        {channel?.is_live ? (
+          <span className="live-badge">● AO VIVO</span>
+        ) : (
+          'Transmissão ao vivo'
+        )}{' '}
+        {channel?.title ? `— ${channel.title}` : ''}
+      </h2>
+      {channel?.is_live && liveEmbed ? (
+        <div className="video-wrap">
+          <iframe
+            src={liveEmbed}
+            title={channel.title || 'Transmissão ao vivo'}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+      ) : channel?.is_live && liveVideoFile ? (
+        <div className="video-wrap">
+          <video src={liveVideoFile} controls autoPlay />
+        </div>
+      ) : channel?.is_live && channel.live_url ? (
+        <p>
+          <a className="btn" href={channel.live_url} target="_blank" rel="noreferrer">
+            Abrir transmissão ao vivo
+          </a>
+        </p>
+      ) : (
+        <div className="card">
+          <h3>Nenhuma transmissão ao vivo no momento</h3>
+          <p>
+            Quando a igreja entrar ao vivo no YouTube, a transmissão aparece aqui.
+            A igreja configura o link do ao vivo no painel, na aba &ldquo;TV, Rádio
+            e Podcast&rdquo;.
+          </p>
+        </div>
+      )}
+
+      <h2>Vídeos gravados</h2>
+      {hasExamples && (
+        <p className="muted">
+          Os vídeos abaixo são exemplos — a igreja pode trocá-los pelos próprios
+          cultos e pregações no painel.
+        </p>
+      )}
+      <div className="grid">
+        {videos.map((v) => (
+          <div className="card" key={v.id}>
+            <MediaPlayer url={v.media_url} kind="video" title={v.title} />
+            <h3>{v.title}</h3>
+            {v.duration_text && <p className="muted">{v.duration_text}</p>}
+            {v.description && <p>{v.description}</p>}
+            {v.is_example && <p className="muted">Exemplo</p>}
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}

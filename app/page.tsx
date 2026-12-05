@@ -50,6 +50,25 @@ export default function Home() {
         ))}
       </div>
 
+      <h2>TV, Rádio e Podcast</h2>
+      <div className="grid">
+        <div className="card">
+          <h3>TV Reino360</h3>
+          <p>Cultos e pregações ao vivo (YouTube) e vídeos gravados.</p>
+          <Link className="btn" href="/tv">Assistir</Link>
+        </div>
+        <div className="card">
+          <h3>Rádio Reino360</h3>
+          <p>Louvores, devocionais e programas ao vivo e gravados.</p>
+          <Link className="btn" href="/radio">Ouvir</Link>
+        </div>
+        <div className="card">
+          <h3>Podcast Reino360</h3>
+          <p>Episódios em áudio e vídeo — e um estúdio para gravar o seu.</p>
+          <Link className="btn" href="/podcast">Ouvir e gravar</Link>
+        </div>
+      </div>
+
       <h2>Planos para a igreja</h2>
       <p>Não há plano grátis para igrejas. O visitante não paga nada.</p>
       <div className="grid">
