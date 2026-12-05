@@ -233,4 +233,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95AwvRPPtQ8-oNZbB/',
     imagem: IMG('3b0cd292be73477693e64fdaa577bb9c'),
   },
+  {
+    id: 'biblia-hipergigante-luxo-bicolor-caramelo',
+    nome: 'Bíblia Sagrada Hipergigante Luxo Bicolor Caramelo',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95AK6yGQe8f-jwD4O/',
+    imagem: IMG('94047c519d274acba52aebb698751982'),
+  },
 ];
