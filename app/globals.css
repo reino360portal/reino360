@@ -92,3 +92,6 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .live-now-list { display: grid; gap: 0.75rem; }
 .live-now-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; background: #0a0f2e; border: 1px solid #2a3560; border-radius: 8px; padding: 0.75rem 1rem; }
 .live-now-item p { margin: 0.25rem 0 0; }
+
+.mostrar-senha { display: flex; align-items: center; gap: 0.4rem; font-weight: 400; cursor: pointer; }
+.mostrar-senha input { width: auto; accent-color: #d4a017; }

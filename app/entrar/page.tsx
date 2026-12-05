@@ -6,6 +6,7 @@ import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
 export default function EntrarPage() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [mostrarSenha, setMostrarSenha] = useState(false);
   const [mode, setMode] = useState<'login' | 'signup'>('login');
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
@@ -33,7 +34,8 @@ export default function EntrarPage() {
       <p>Login da igreja (quem criou a página). O visitante não precisa de login para passear pelo portal e usar o chat da comunidade.</p>
       <form onSubmit={submit}>
         <label>E-mail<input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required /></label>
-        <label>Senha<input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required /></label>
+        <label>Senha<input type={mostrarSenha ? 'text' : 'password'} value={password} onChange={(e) => setPassword(e.target.value)} required /></label>
+        <label className="mostrar-senha"><input type="checkbox" checked={mostrarSenha} onChange={(e) => setMostrarSenha(e.target.checked)} /> Mostrar senha</label>
         {error && <p className="error">{error}</p>}
         {message && <p className="notice">{message}</p>}
         <button className="btn" type="submit">{mode === 'login' ? 'Entrar' : 'Criar conta'}</button>{' '}
