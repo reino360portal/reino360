@@ -100,6 +100,13 @@ export default function Home() {
           <p>Conversa gratuita e confidencial com pastores da igreja que você escolher — só ela vê o seu pedido.</p>
           <span className="btn">Pedir aconselhamento</span>
         </Link>
+        <Link className="media-card" href="/livro">
+          <img className="media-livro-capa" src="/livro-a-guerra-que-o-mundo-nao-viu.jpg" alt="Capa do livro A Guerra Que o Mundo Não Viu" width={120} height={180} />
+          <h2>Livro — A Guerra Que o Mundo Não Viu</h2>
+          <p>De W. Lenz, pastor do portal. Uma ferramenta para fortalecer a sua fé e aprofundar a sua intimidade com Deus.</p>
+          <p className="price">R$ 39,90</p>
+          <span className="btn">Comprar o livro</span>
+        </Link>
         <Link className="media-card" href="/noticias">
           <span className="media-icon" aria-hidden="true">📰</span>
           <h2>Notícias</h2>

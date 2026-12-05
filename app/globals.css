@@ -85,6 +85,11 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .pix-box { background: #121a45; border: 1px solid #f5c542; border-radius: 12px; padding: 1.25rem; margin: 1.5rem 0; text-align: center; }
 .pix-box img { background: #fff; padding: 0.5rem; border-radius: 8px; }
 .pix-codigo { word-break: break-all; font-size: 0.8rem; background: #0a0f2e; border: 1px solid #2a3560; border-radius: 8px; padding: 0.75rem; text-align: left; user-select: text; -webkit-user-select: text; cursor: pointer; }
+
+/* Página do livro: capa ao lado dos dados em telas largas. */
+.livro-detalhe { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin: 1rem 0; }
+.livro-capa { border-radius: 8px; border: 1px solid #2a3560; max-width: 100%; height: auto; }
+.media-livro-capa { border-radius: 6px; margin-bottom: 0.5rem; max-width: 120px; height: auto; }
 .live-now { background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
 .live-now h2 { margin: 0 0 0.75rem; color: #fff; }
 .live-dot { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; background: #ff5a5a; margin-right: 0.4em; animation: live-pulse 1.2s infinite; }
