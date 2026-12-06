@@ -1942,4 +1942,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PMVE6ACFh-nkE80/',
     imagem: IMG('5267b128bff6447b81faab1a8926ec3e'),
   },
+  {
+    id: 'biblia-letra-grande-leao-rosa-feminina',
+    nome: 'Bíblia Letra Grande Harpa e Corinhos — Leão Rosa',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95PMWVQXf8h-diDB3/',
+    imagem: IMG('2bc6fe1e8c234775a9985f55f8d79060'),
+  },
 ];
