@@ -1949,4 +1949,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PMWVQXf8h-diDB3/',
     imagem: IMG('2bc6fe1e8c234775a9985f55f8d79060'),
   },
+  {
+    id: 'devocional-oi-deus-sou-eu-de-novo-vol2',
+    nome: 'Oi Deus, Sou Eu De Novo! — Volume 2',
+    categoria: 'Livros',
+    link: 'https://vt.tiktok.com/ZS95PM3Pr9KYV-nraro/',
+    imagem: IMG('ac14b5307dd040efb59fd40d5dd0eb78'),
+  },
+  {
+    id: 'biblia-estudo-cotidiano-da-mulher-nvaa',
+    nome: 'Bíblia de Estudo para o Cotidiano da Mulher — NVAA',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95PMKwR6KnN-cHeFi/',
+    imagem: IMG('97e84ec0ee974cf691a3b1a23f072b4e'),
+  },
 ];
