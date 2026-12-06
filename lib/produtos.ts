@@ -2251,4 +2251,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PkwxVpRTU-iZxBi/',
     imagem: IMG('e80c5fda68d4486ca49787d9b2cb2f80'),
   },
+  {
+    id: 'kit-1000-envelope-seguranca-26x36',
+    nome: 'Kit 1.000 Envelopes de Segurança 26x36 Cinza',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PB8BSXFPk-6ZmWU/',
+    imagem: IMG('ea944b19ea1c4c84a166b9eb4e898936'),
+  },
 ];
