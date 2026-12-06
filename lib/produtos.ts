@@ -2316,4 +2316,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PS2MNPT9E-C5sfk/',
     imagem: IMG('e1e193d3020040dba279459e4c3022d7'),
   },
+  {
+    id: 'retorno-sem-fio-dylan-dsm300-in-ear',
+    nome: 'Retorno Sem Fio Dylan DSM-300 In Ear Duplo UHF',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSA1Y2kNS-wWjWI/',
+    imagem: IMG('9d1ad3a5cfce4f16b6dbcad6d0e9ed6c'),
+  },
 ];
