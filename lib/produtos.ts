@@ -2069,4 +2069,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PhefdP2na-2f4Ne/',
     imagem: IMG('595812be24304a619216eb0b56b12d3e'),
   },
+  {
+    id: 'pulpito-metal-desmontavel-letras-acrilico',
+    nome: 'Púlpito de Metal Desmontável — Letras em Acrílico',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Ph8LthkB6-lxvh9/',
+    imagem: IMG('09c4a2aa473a4a46ab6c34e903e025ac'),
+  },
+  {
+    id: 'pulpito-hillsong-mesa-slim-inox',
+    nome: 'Púlpito Hillsong e Mesa Slim em Aço Inox e Acrílico',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhNBKyXTy-v4mjv/',
+    imagem: IMG('2aad079b9db74d85ac05b43ace6e3cca'),
+  },
 ];
