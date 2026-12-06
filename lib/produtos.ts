@@ -2374,4 +2374,18 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/7f1103c99c5e43fa9454f6193a948b8d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'transmissor-joyo-jw03-guitarra',
+    nome: 'Transmissor Sem Fio Joyo JW-03 — Guitarra e Violão',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSwfnpfmC-cEiXs/',
+    imagem: IMG('62a2549a14da4a5bb19cf127791cb0da'),
+  },
+  {
+    id: 'transmissor-guitarra-baixo-violao-24ghz',
+    nome: 'Transmissor Sem Fio Guitarra, Baixo e Violão 2.4GHz',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSKssNQQR-VxU2X/',
+    imagem: IMG('cf08aacc7d534e82b1989a8d940c9039'),
+  },
 ];
