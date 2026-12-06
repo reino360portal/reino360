@@ -2279,4 +2279,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PBHqAVetL-A3nMR/',
     imagem: IMG('f1fcd4fe9e63425e8e012b493cf8af84'),
   },
+  {
+    id: 'poltrona-decorativa-zaya-giratoria',
+    nome: 'Poltrona Decorativa Zaya Giratória',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PBQGW2fn1-pmI12/',
+    imagem: IMG('6a3b97ee280d486780925a91b1c7b858'),
+  },
 ];
