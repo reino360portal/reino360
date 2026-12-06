@@ -164,6 +164,15 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .mini-player-som { display: flex; justify-content: flex-end; margin-top: 0.5rem; }
 .btn-som-mini { padding: 0.35rem 0.75rem; font-size: 0.85rem; border-radius: 999px; }
 
+/* Rádio e TV online no topo da página inicial (no lugar do devocional):
+   dois cartões lado a lado no computador, empilhados no celular. */
+.radio-tv { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 1.5rem 0; }
+.radio-tv-card { flex: 1 1 320px; min-width: 280px; background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.25rem 1.5rem 1.5rem; }
+.radio-tv-card h2 { margin: 0 0 0.75rem; color: #fff; }
+.radio-tv-card .video-wrap { margin: 0; }
+.radio-tv-card p { margin: 0.25rem 0 1rem; color: #dfe4ff; }
+.radio-tv-som { display: flex; justify-content: flex-end; margin-top: 0.5rem; }
+
 /* Vídeo tutorial na página inicial: os 6 clipes montados em 1 minuto.
    Mesmo padrão visual do mini-player; no celular o vídeo fica em cima
    e o texto embaixo. O vídeo é vertical 9:16, por isso o wrap usa

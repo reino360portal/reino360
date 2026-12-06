@@ -1,15 +1,18 @@
 import Link from 'next/link';
 import LeadForm from '../components/LeadForm';
 import VersiculoDoDia from '../components/VersiculoDoDia';
-import DevocionalCapa from '../components/DevocionalCapa';
 import VersePushSubscribe from '../components/VersePushSubscribe';
 import AoVivoAgora from '../components/AoVivoAgora';
 import CultoDestaque from '../components/CultoDestaque';
 import AnunciosDestaque from '../components/AnunciosDestaque';
 import { InstallAppCard } from '../components/InstallApp';
-import MiniPlayer from '../components/MiniPlayer';
+import RadioTvOnline from '../components/RadioTvOnline';
 import { PLANS } from '../lib/types';
-import { HARPA_VIDEOS, youtubeNocookieEmbedUrl } from '../lib/media';
+import {
+  DEFAULT_YOUTUBE_MUSIC_URL,
+  PREGACAO_DESTAQUE,
+  youtubeNocookieEmbedUrl,
+} from '../lib/media';
 
 // Links invisíveis sobre os 5 ícones pequenos da capa (fileira inferior).
 // Desktop: a capa tem 8 ícones — os 5 primeiros são estes; no celular
@@ -34,13 +37,22 @@ const MODULES = [
 ];
 
 export default function Home() {
-  // Mini-player da TV: o vídeo "1 Hora de Hinos da Harpa Cristã" toca
-  // sozinho, sem som (autoplay com som é bloqueado pelos navegadores) e
-  // em loop. O som é ligado pelo botão "Ouvir com som" do componente
-  // MiniPlayer (API do YouTube via postMessage). jsapi: true é o que
-  // permite esse controle.
-  const harpaTocando = HARPA_VIDEOS[0];
-  const miniPlayerEmbed = youtubeNocookieEmbedUrl(harpaTocando.media_url, {
+  // Rádio e TV online no topo da página inicial (pedido do Waldir em
+  // 2026-12-06, no lugar do Devocional do Dia — o devocional continua
+  // sendo produzido todo dia para o TikTok, só saiu da página inicial).
+  // Os dois players começam sozinhos, sem som (autoplay com som é
+  // bloqueado pelos navegadores) e em loop; o som da rádio liga no
+  // primeiro toque no portal e cada player tem o botão "Ouvir com som"
+  // (controle via API do YouTube por postMessage — jsapi: true).
+  // Rádio: o vídeo "LOUVORES GOSPEL 2026" (1h30 de louvores inteiros),
+  // o mesmo da página /radio. TV: a pregação em destaque da /tv.
+  const radioEmbed = youtubeNocookieEmbedUrl(DEFAULT_YOUTUBE_MUSIC_URL, {
+    autoplay: true,
+    mute: true,
+    loop: true,
+    jsapi: true,
+  });
+  const tvEmbed = youtubeNocookieEmbedUrl(PREGACAO_DESTAQUE.media_url, {
     autoplay: true,
     mute: true,
     loop: true,
@@ -72,7 +84,6 @@ export default function Home() {
             aria-label={l.label}
           />
         ))}
-        <DevocionalCapa />
       </div>
 
       <section className="hero">
@@ -90,9 +101,11 @@ export default function Home() {
         </p>
       </section>
 
-      <CultoDestaque />
+      {radioEmbed && tvEmbed && (
+        <RadioTvOnline radioEmbedUrl={radioEmbed} tvEmbedUrl={tvEmbed} />
+      )}
 
-      {miniPlayerEmbed && <MiniPlayer embedUrl={miniPlayerEmbed} />}
+      <CultoDestaque />
 
       {/* Vídeo tutorial: os 6 clipes de 10 segundos montados em 1 minuto,
           com os apresentadores falando. Arquivo local em public/. */}
