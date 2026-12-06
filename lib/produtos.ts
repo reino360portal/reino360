@@ -2345,4 +2345,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PSHgfv6kg-eeM8C/',
     imagem: IMG('71c86c4b4721471b94ed918c10980cf0'),
   },
+  {
+    id: 'transmissor-sem-fio-a8-guitarra-baixo',
+    nome: 'Transmissor Sem Fio A8 UHF — Guitarra e Baixo',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSgh5tPv9-tP8EY/',
+    imagem: IMG('30583a6e48a646cfa0ee1afa21250f2f'),
+  },
 ];
