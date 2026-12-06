@@ -2409,4 +2409,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PALtr2u6h-e2CV3/',
     imagem: IMG('868e68c1fb0f4ec8b0cbe394c8b9ad07'),
   },
+  {
+    id: 'transmissor-guitarra-violao-sem-fio',
+    nome: 'Transmissor e Receptor Sem Fio — Guitarra e Violão',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PAjSMNUok-WIak6/',
+    imagem: IMG('fa30459ff4ff412dbd8d06a9e9124bc8'),
+  },
+  {
+    id: 'transmissor-dylan-qs03-guitar-p10',
+    nome: 'Transmissor Sem Fio Dylan QS-03 Guitar P10',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PAhBYchgx-QW8zA/',
+    imagem: IMG('5578db2fc80945ce9eae6f4ce114a018'),
+  },
 ];
