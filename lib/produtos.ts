@@ -2258,4 +2258,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PB8BSXFPk-6ZmWU/',
     imagem: IMG('ea944b19ea1c4c84a166b9eb4e898936'),
   },
+  {
+    id: 'sacos-envelope-canguru-13x15-100un',
+    nome: '100 Sacos Envelope Canguru 13x15 — Nota Fiscal',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PBNwNnYgN-aVliN/',
+    imagem: IMG('11d5701f33f24eb681522046ccf50a42'),
+  },
 ];
