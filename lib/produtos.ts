@@ -2244,4 +2244,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Pk3tdfWLX-IrBod/',
     imagem: IMG('bc279e71767241248dd6af1977231dca'),
   },
+  {
+    id: 'envelope-dizimo-10-trigo-100un',
+    nome: 'Envelope Dízimo 10% Trigo — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkwxVpRTU-iZxBi/',
+    imagem: IMG('e80c5fda68d4486ca49787d9b2cb2f80'),
+  },
 ];
