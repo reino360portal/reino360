@@ -2083,4 +2083,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PhNBKyXTy-v4mjv/',
     imagem: IMG('2aad079b9db74d85ac05b43ace6e3cca'),
   },
+  {
+    id: 'pulpito-acrilico-jesus-led-2',
+    nome: 'Púlpito em Acrílico com Gravação Jesus e LED',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhMKTL3q5-cagmy/',
+    imagem: IMG('f138f6591b4f4eb9b29a6861c17b6955'),
+  },
+  {
+    id: 'pulpito-acrilico-8mm-led',
+    nome: 'Púlpito em Acrílico 8mm com Gravação e LED',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhBXw4tBs-jHtUg/',
+    imagem: IMG('d9bc92a87e38456ba48a5e467026728b'),
+  },
 ];
