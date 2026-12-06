@@ -2132,4 +2132,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PhT5UqEQ7-xKcRC/',
     imagem: IMG('149cfab9d124441e9072205297fe5326'),
   },
+  {
+    id: 'porta-chaves-ccb-5-ganchos-mdf',
+    nome: 'Porta-Chaves CCB com 5 Ganchos em MDF',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhwErDVaQ-hxuaq/',
+    imagem: IMG('170f89e946624cd4ad3d04fc1c9f563a'),
+  },
+  {
+    id: 'arca-da-alianca-grande-18cm',
+    nome: 'Arca da Aliança Grande 18cm — Hastes e Tampa Removíveis',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkdLDe5Kg-wefgo/',
+    imagem: IMG('0e7a185685a447ce92e27449999cb35d'),
+  },
 ];
