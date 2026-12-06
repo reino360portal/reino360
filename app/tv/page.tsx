@@ -127,15 +127,17 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
             />
           </div>
         )}
-        <h3>{PREGACAO_DESTAQUE.title}</h3>
+        {/* Botão de som AO LADO do título (pedido do Waldir em
+            2026-12-06): embaixo do texto as pessoas não achavam. */}
+        <div className="destaque-titulo-linha">
+          <h3>{PREGACAO_DESTAQUE.title}</h3>
+          <button type="button" className="btn btn-som-destaque" onClick={alternarSomPregacao}>
+            {pregacaoComSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+          </button>
+        </div>
         <p className="muted">
           Tocando agora, sem som e repetindo sem parar — toque no botão
           &ldquo;Ouvir com som&rdquo; para ouvir.
-        </p>
-        <p>
-          <button type="button" className="btn" onClick={alternarSomPregacao}>
-            {pregacaoComSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
-          </button>
         </p>
         {PREGACAO_DESTAQUE.description && <p>{PREGACAO_DESTAQUE.description}</p>}
       </div>
