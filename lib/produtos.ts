@@ -2104,4 +2104,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PhA1PyvNB-ksbFn/',
     imagem: IMG('39a8b095e3d54ee8a26135f71533d1c4'),
   },
+  {
+    id: 'pulpito-ferro-altar-mesinha-acrilico',
+    nome: 'Púlpito de Ferro Reforçado + Mesinha — Acabamento Acrílico',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhaNHDPca-2hsNN/',
+    imagem: IMG('74d417b847514986b183763650c33118'),
+  },
+  {
+    id: 'gazofilacio-mdf-dizimos-ofertas-35cm',
+    nome: 'Gazofilácio para Dízimos e Ofertas 35cm em MDF',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Ph94PDk75-abNx2/',
+    imagem: IMG('936e28d362cb49d5a031c3ae830d2607'),
+  },
 ];
