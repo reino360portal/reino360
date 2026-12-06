@@ -2573,4 +2573,12 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PUr8Nm8q4-az7Sy/',
     imagem: IMG('e1be4f29cde24eeb8fb10b020e35e736'),
   },
+  {
+    id: 'sistema-microfone-duplo-headset-24g',
+    nome: 'Sistema de Microfone Duplo Headset Sem Fio 2.4G',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PUUNfdhER-1iKRE/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/40a9c71ef96b47059c43f5dfc4efcb97~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
