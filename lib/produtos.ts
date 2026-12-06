@@ -2125,4 +2125,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PhqwRbJx1-oxXXm/',
     imagem: IMG('007154872aaf4c78831ae6e5cf520252'),
   },
+  {
+    id: 'salvas-cabo-madeira-coletas-ofertas',
+    nome: 'Salvas com Cabo de Madeira — Coletas e Ofertas',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhT5UqEQ7-xKcRC/',
+    imagem: IMG('149cfab9d124441e9072205297fe5326'),
+  },
 ];
