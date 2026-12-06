@@ -2686,4 +2686,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PyDLkcN4j-jcMBu/',
     imagem: IMG('6b541d32a30d4d4a9462e4b049a69280'),
   },
+  {
+    id: 'caixa-jbl-partybox-520',
+    nome: 'Caixa JBL PartyBox 520 — 400W Bluetooth IPX4',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyfnLNdPF-bwxGj/',
+    imagem: IMG('a9b17a0ff1844137bb75308e0aaabffd'),
+  },
+  {
+    id: 'caixa-jbl-partybox-on-the-go-2',
+    nome: 'Caixa JBL PartyBox On-The-Go 2 com Microfone',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PymjsX8qe-9Kp6U/',
+    imagem: IMG('32dd916d798e4808b6faf9c2a23d30f4'),
+  },
 ];
