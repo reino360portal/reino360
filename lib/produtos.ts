@@ -2323,4 +2323,12 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PSA1Y2kNS-wWjWI/',
     imagem: IMG('9d1ad3a5cfce4f16b6dbcad6d0e9ed6c'),
   },
+  {
+    id: 'retorno-palco-akg-wp300-in-ear',
+    nome: 'Retorno de Palco Sem Fio AKG WP300 In Ear',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSyRpA8JG-3N86E/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c39d7669719f426f8f2f872ef0b4f363~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
