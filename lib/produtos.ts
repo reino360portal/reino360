@@ -2634,4 +2634,12 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PU3kTedCB-mhEDt/',
     imagem: IMG('03ba47bd2b84455ba6d04c6f2dc440fa'),
   },
+  {
+    id: 'caixa-som-jbl-max15-ativa-350w',
+    nome: 'Caixa de Som Ativa JBL Max 15 — 350W RMS Bluetooth',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyeYTo323-M3xNK/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f7a92242865b4bc79d253464865ff420~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
