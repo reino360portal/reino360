@@ -2388,4 +2388,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PSKssNQQR-VxU2X/',
     imagem: IMG('cf08aacc7d534e82b1989a8d940c9039'),
   },
+  {
+    id: 'transmissor-aroma-aru10-guitarra-uhf',
+    nome: 'Transmissor Sem Fio AROMA ARU-10 UHF — Guitarra e Baixo',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PA1ujchMq-Po1U4/',
+    imagem: IMG('0513998ef1794b4bb36737d1e2d43fe4'),
+  },
+  {
+    id: 'transmissor-joyo-jw03-2',
+    nome: 'Transmissor Sem Fio Joyo JW-03 Wireless 2.4GHz',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PAdCQ2Leb-GEByP/',
+    imagem: IMG('c452fd014ced4283b5f5700e5fc0d788'),
+  },
+  {
+    id: 'transmissor-mvave-guitarra-24g',
+    nome: 'Transmissor Sem Fio M-VAVE — Guitarra 2.4G 30m',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PALtr2u6h-e2CV3/',
+    imagem: IMG('868e68c1fb0f4ec8b0cbe394c8b9ad07'),
+  },
 ];
