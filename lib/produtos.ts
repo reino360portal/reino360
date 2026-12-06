@@ -2188,4 +2188,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PkBo5kcCQ-k3veF/',
     imagem: IMG('1c8514bfd10c49eb9e6dbfcbc30935bd'),
   },
+  {
+    id: 'envelope-dizimo-malaquias-100un',
+    nome: 'Envelope de Dízimo Malaquias — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Pk9TatFjx-FBFJ2/',
+    imagem: IMG('61410e67b5ec48b5a03bd13d06683566'),
+  },
 ];
