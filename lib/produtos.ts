@@ -2272,4 +2272,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PByEuH2mU-gNwDh/',
     imagem: IMG('c6669d3149b244548deb2fb886c6d6b7'),
   },
+  {
+    id: 'cadeira-iso-fixa-igreja-escola',
+    nome: 'Cadeira Iso Fixa — Igreja, Escola e Escritório',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PBHqAVetL-A3nMR/',
+    imagem: IMG('f1fcd4fe9e63425e8e012b493cf8af84'),
+  },
 ];
