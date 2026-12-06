@@ -2627,4 +2627,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PUGxq8YsW-NXjPE/',
     imagem: IMG('971d6d2776db4f0aa10d04f343dfc540'),
   },
+  {
+    id: 'microfone-auricular-cantores-p10',
+    nome: 'Microfone Auricular para Cantores — Conexão P10',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PU3kTedCB-mhEDt/',
+    imagem: IMG('03ba47bd2b84455ba6d04c6f2dc440fa'),
+  },
 ];
