@@ -2566,4 +2566,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PUNpYs1Y2-dMRA0/',
     imagem: IMG('40eb72c28fe048dfa7c984765bac1729'),
   },
+  {
+    id: 'microfone-leson-fx1200-duplo-maleta',
+    nome: 'Microfone Sem Fio Duplo Leson FX1200 UHF com Maleta',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PUr8Nm8q4-az7Sy/',
+    imagem: IMG('e1be4f29cde24eeb8fb10b020e35e736'),
+  },
 ];
