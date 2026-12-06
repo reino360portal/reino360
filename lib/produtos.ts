@@ -2672,4 +2672,18 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/219b085072e64ee79a3251969157267b~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'caixa-jbl-partybox-130-branca',
+    nome: 'Caixa JBL PartyBox 130 — Branca',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyDN81XpC-7EVM9/',
+    imagem: IMG('aa838caf58fb4187a6fcfe90379a6e18'),
+  },
+  {
+    id: 'caixa-jbl-partybox-encore-essential-2',
+    nome: 'Caixa JBL PartyBox Encore Essential 2',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyDLkcN4j-jcMBu/',
+    imagem: IMG('6b541d32a30d4d4a9462e4b049a69280'),
+  },
 ];
