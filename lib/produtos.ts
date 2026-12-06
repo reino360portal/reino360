@@ -2146,4 +2146,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PkdLDe5Kg-wefgo/',
     imagem: IMG('0e7a185685a447ce92e27449999cb35d'),
   },
+  {
+    id: 'kit-candelabro-fe-arca-alianca-10cm',
+    nome: 'Kit Candelabro Fé 16cm + Arca da Aliança 10cm',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkdGC5mTC-JmY5T/',
+    imagem: IMG('3b96ff3740e64dfca134bd482c2f0bf9'),
+  },
+  {
+    id: 'placa-dizimos-ofertas-acrilico-2corintios',
+    nome: 'Placa Dízimos e Ofertas em Acrílico — 2 Coríntios',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkLnRACde-Q7gsi/',
+    imagem: IMG('0bbc2a725cc248ef800a59aa52fd86c4'),
+  },
 ];
