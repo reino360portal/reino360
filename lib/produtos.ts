@@ -2012,4 +2012,19 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PrPTAX5jK-zRB9i/',
     imagem: IMG('bdaa35713e2a491cb8ed9c6ecfaea40e'),
   },
+  {
+    id: 'suporte-teclado-7-niveis-reforcado',
+    nome: 'Suporte para Teclado 7 Níveis Ajustável Reforçado',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PrHowj7Xr-0xuZR/',
+    imagem: IMG('33134f6fca214db5bd366b296f256738'),
+  },
+  {
+    id: 'suporte-teclado-stay-aluminio-2-teclados',
+    nome: 'Suporte Stay Alumínio Slim para 2 Teclados',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Pr9BHDsgE-jmEfC/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e2e8b51cebf3448897dfab9a0574a4d4~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
