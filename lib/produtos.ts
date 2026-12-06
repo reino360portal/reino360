@@ -2764,4 +2764,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PyovvdLqB-jaEXR/',
     imagem: IMG('dabe2c308c4a41e69df6d8388bbcd7d6'),
   },
+  {
+    id: 'caixa-jbl-partybox-stage-320-2',
+    nome: 'Caixa JBL PartyBox Stage 320 Bluetooth — Preta',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95Pf8gKQLUf-YD6mZ/',
+    imagem: IMG('51939a97efeb48029c9715f65fd6e2a3'),
+  },
 ];
