@@ -2714,4 +2714,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PyX8PoBnE-xovmg/',
     imagem: IMG('282c3ed2dff1440db7482c85fb4463a1'),
   },
+  {
+    id: 'caixa-jbl-encore-essential-2-branca',
+    nome: 'Caixa JBL PartyBox Encore Essential 2 — Branca',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PygYCwEfw-ALh4z/',
+    imagem: IMG('690f4c28b151460cbc73c7b4ab98f28d'),
+  },
+  {
+    id: 'caixa-jbl-encore-essential-2-100w',
+    nome: 'Caixa JBL PartyBox Encore Essential 2 — 100W RMS',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PysEo8jR8-s8sm2/',
+    imagem: IMG('82dfc9fb0a1841ba82cfb57e7910afe6'),
+  },
+  {
+    id: 'caixa-jbl-partybox-330-branca',
+    nome: 'Caixa JBL PartyBox 330 — Branca',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyG1CxVdP-rdS3Z/',
+    imagem: IMG('7f1c1e86479940e7a1b162fd092efdbe'),
+  },
 ];
