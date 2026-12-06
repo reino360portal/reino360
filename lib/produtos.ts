@@ -2265,4 +2265,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PBNwNnYgN-aVliN/',
     imagem: IMG('11d5701f33f24eb681522046ccf50a42'),
   },
+  {
+    id: 'conjunto-3-poltronas-pulpito-igreja',
+    nome: 'Conjunto de 3 Poltronas para Púlpito de Igreja',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PByEuH2mU-gNwDh/',
+    imagem: IMG('c6669d3149b244548deb2fb886c6d6b7'),
+  },
 ];
