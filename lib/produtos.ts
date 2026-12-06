@@ -2430,4 +2430,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PABrv7FLR-W5sLQ/',
     imagem: IMG('15b0d69189c44aaaa2b9d72ac24783d3'),
   },
+  {
+    id: 'conversor-microfone-sem-fio-xlr',
+    nome: 'Conversor de Microfone Sem Fio XLR — Transmissor e Receptor',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PAUL2o7hV-acKRM/',
+    imagem: IMG('5d78ffda3dc04c8cbbe522d119b92528'),
+  },
+  {
+    id: 'microfone-sem-fio-duplo-dylan-dw602',
+    nome: 'Microfone Sem Fio Duplo Dylan DW602 Mini UHF',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PA5GQE35D-iUBCE/',
+    imagem: IMG('53a0d2a253a0438d9ec7c1ca41d496ea'),
+  },
 ];
