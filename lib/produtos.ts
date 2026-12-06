@@ -2538,4 +2538,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PDYcc6JPM-OYiAO/',
     imagem: IMG('1e0b7547a0ee46f7947700b82e7cfcc7'),
   },
+  {
+    id: 'kit-sistema-duplo-microfone-uhf',
+    nome: 'Kit Sistema Duplo de Microfone Sem Fio UHF',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PDB4fQ5Ye-xuMi3/',
+    imagem: IMG('ad4d2ffe148a4bbabb6a7f0aa27d9220'),
+  },
+  {
+    id: 'microfone-headset-duplo-ksr-pro',
+    nome: 'Microfone Headset Duplo KSR Pro Sem Fio UHF',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PDPMTReth-CwWpb/',
+    imagem: IMG('08fe9ed445274b1db18d5cefb1bdd183'),
+  },
 ];
