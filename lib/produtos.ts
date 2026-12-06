@@ -2423,4 +2423,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PAhBYchgx-QW8zA/',
     imagem: IMG('5578db2fc80945ce9eae6f4ce114a018'),
   },
+  {
+    id: 'conversor-microfone-sem-fio-vedo-48v',
+    nome: 'Conversor de Microfone Sem Fio VEDO 48V+',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PABrv7FLR-W5sLQ/',
+    imagem: IMG('15b0d69189c44aaaa2b9d72ac24783d3'),
+  },
 ];
