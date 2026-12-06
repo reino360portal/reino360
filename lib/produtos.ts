@@ -2230,4 +2230,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Pkt3eAdde-n7pOQ/',
     imagem: IMG('8d1be85992e448bdbb342d6755431157'),
   },
+  {
+    id: 'envelope-dizimo-leao-malaquias-50un',
+    nome: 'Envelope Dízimo e Oferta Leão Malaquias 3:10 — 50 Un.',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Pktmwytf9-KSVsj/',
+    imagem: IMG('156035a6b1104a5e9f0b238434ac7bac'),
+  },
+  {
+    id: 'envelope-dizimo-anual-leao',
+    nome: 'Envelope Colado Dízimo Anual Leão',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Pk3tdfWLX-IrBod/',
+    imagem: IMG('bc279e71767241248dd6af1977231dca'),
+  },
 ];
