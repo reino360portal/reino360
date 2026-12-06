@@ -2612,4 +2612,19 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e3d9661eea2d4ef397f93aeb557fb273~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'microfone-uhf-2-lapela-headset-60m',
+    nome: 'Microfone UHF 60m — 2 Lapelas Headset Preto',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PUGqAbA47-a590f/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8a197a3b406c467a8e89a726da182443~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'microfone-rockin-ri602m-headset',
+    nome: 'Microfone Rock In RI602M-HH Duplo Headset Sem Fio',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PUGxq8YsW-NXjPE/',
+    imagem: IMG('971d6d2776db4f0aa10d04f343dfc540'),
+  },
 ];
