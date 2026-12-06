@@ -2216,4 +2216,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PkbTqvpHy-R4oNT/',
     imagem: IMG('ba5814baaebd4b61b4e93bf52ecb1be7'),
   },
+  {
+    id: 'envelope-voto-aluguel-100un',
+    nome: 'Envelope Voto do Aluguel — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkbmK2eVR-d6HNA/',
+    imagem: IMG('e9986f566b9f421fa3a131552694b3ed'),
+  },
+  {
+    id: 'envelope-dizimo-anual-100un',
+    nome: 'Envelope de Dízimo Anual + Oferta — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Pkt3eAdde-n7pOQ/',
+    imagem: IMG('8d1be85992e448bdbb342d6755431157'),
+  },
 ];
