@@ -2642,4 +2642,19 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f7a92242865b4bc79d253464865ff420~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'caixa-som-jbl-max15-2',
+    nome: 'Caixa de Som Ativa JBL Max 15 Bluetooth — Preto',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyNooEfRP-tqUM6/',
+    imagem: IMG('4806615fdecd44b8b3a27d13cfee5af0'),
+  },
+  {
+    id: 'caixa-som-jbl-eon710-650w',
+    nome: 'Caixa de Som Ativa JBL EON 710 — 650W RMS',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyFhtFyC1-rAYpY/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/04f5b001539445aa9421907c1612c353~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
