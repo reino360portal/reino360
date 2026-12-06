@@ -2294,4 +2294,19 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b7dffa19a97d4d918a27d3bed2aa5b3e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'kit-2-cadeira-iso-empilhavel',
+    nome: 'Kit 2 Cadeiras Iso Empilháveis 120kg — Igreja e Escola',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PBGGf8yDu-Q7SxU/',
+    imagem: IMG('446b9e5ccc094ac2ad501d731eef5340'),
+  },
+  {
+    id: 'longarina-iso-4-lugares',
+    nome: 'Longarina Iso 4 Lugares — Igreja e Recepção',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PBcutRg9c-YQBLD/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/08969821f95a4e58ae135f3c28765cdc~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
