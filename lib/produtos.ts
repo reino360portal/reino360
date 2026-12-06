@@ -2657,4 +2657,19 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/04f5b001539445aa9421907c1612c353~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'caixa-jbl-partybox-stage-320',
+    nome: 'Caixa JBL PartyBox Stage 320 — 240W com Show de Luzes',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95Py66D7TJo-OXmtA/',
+    imagem: IMG('f07861b66a4847299d0cd4370273ea76'),
+  },
+  {
+    id: 'caixa-jbl-partybox-club-120',
+    nome: 'Caixa JBL PartyBox Club 120',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95Pyhy7GpsE-LOFjZ/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/219b085072e64ee79a3251969157267b~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
