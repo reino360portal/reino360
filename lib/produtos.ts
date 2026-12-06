@@ -2041,4 +2041,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Prp5LQ8UV-dGyJs/',
     imagem: IMG('80cb6431cb57467c917bccb5f8fd7641'),
   },
+  {
+    id: 'suporte-teclado-mixer-tcx2000-duplo-x',
+    nome: 'Suporte para Teclado MIXER TCX-2000 Duplo em X',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PrgL48HLw-bfkgj/',
+    imagem: IMG('9e14937d6d654ff4aa56cb271bc4043e'),
+  },
+  {
+    id: 'suporte-piano-teclado-marina',
+    nome: 'Suporte para Piano e Teclado Musical — Marina',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Prn4ytDse-YzDcI/',
+    imagem: IMG('c75a8f962a1746c6a5546ff6a3014cbd'),
+  },
 ];
