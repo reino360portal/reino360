@@ -2552,4 +2552,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PDPMTReth-CwWpb/',
     imagem: IMG('08fe9ed445274b1db18d5cefb1bdd183'),
   },
+  {
+    id: 'microfone-dylan-udx03-lapela-headset',
+    nome: 'Microfone Sem Fio Dylan UDX-03 — Lapela e Headset',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PDtFa6Nsn-S591d/',
+    imagem: IMG('137483eafcaa46788a487e6b59587531'),
+  },
 ];
