@@ -2481,4 +2481,26 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PAptBA4WC-MO7DP/',
     imagem: IMG('f3b3de62c9004ba28dc746f7ca79a92d'),
   },
+  {
+    id: 'microfone-tklbls-9000xbj-duplo',
+    nome: 'Microfone Sem Fio Duplo TKLBLS 9000XBJ — 200 Metros',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PAGR6xek3-Q42Sh/',
+    imagem: IMG('b3e938eb7484453c96bacbfed65b78ba'),
+  },
+  {
+    id: 'microfone-shure-blx24-pg58',
+    nome: 'Microfone Sem Fio Shure BLX24/PG58 UHF',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PAcRTL9jw-Je87h/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/644fc0ce9b404e06912a951d39d776e6~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'microfone-tsi1200-duplo-digital',
+    nome: 'Microfone Sem Fio Digital Duplo TSI-1200 UHF',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PAcA3uo9P-PW1BP/',
+    imagem: IMG('c5e4f9e027164f899fdddb89f1131578'),
+  },
 ];
