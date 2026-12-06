@@ -2097,4 +2097,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PhBXw4tBs-jHtUg/',
     imagem: IMG('d9bc92a87e38456ba48a5e467026728b'),
   },
+  {
+    id: 'mesa-pulpito-redonda-bistro-eiffel',
+    nome: 'Mesa Púlpito Redonda 52cm Bistrô Eiffel',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhA1PyvNB-ksbFn/',
+    imagem: IMG('39a8b095e3d54ee8a26135f71533d1c4'),
+  },
 ];
