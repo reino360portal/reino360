@@ -2118,4 +2118,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Ph94PDk75-abNx2/',
     imagem: IMG('936e28d362cb49d5a031c3ae830d2607'),
   },
+  {
+    id: 'gazofilacio-luxo-urna-igreja',
+    nome: 'Gazofilácio Luxo para Dízimos e Ofertas — Urna',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhqwRbJx1-oxXXm/',
+    imagem: IMG('007154872aaf4c78831ae6e5cf520252'),
+  },
 ];
