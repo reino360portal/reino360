@@ -2352,4 +2352,26 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PSgh5tPv9-tP8EY/',
     imagem: IMG('30583a6e48a646cfa0ee1afa21250f2f'),
   },
+  {
+    id: 'transmissor-sem-fio-guitarra-24ghz',
+    nome: 'Transmissor Sem Fio para Guitarra 2.4 GHz',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSnB2rAJD-LlXA4/',
+    imagem: IMG('fa724d9d6b284746a6df18388214d09c'),
+  },
+  {
+    id: 'monitor-in-ear-mvave-wp12',
+    nome: 'Monitor In-Ear Sem Fio M-VAVE WP-12 — 2 Receptores',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSv8dDtLh-DSpja/',
+    imagem: IMG('d2ff31dbb9ee4677bf743c39b71fd5e9'),
+  },
+  {
+    id: 'sistema-sem-fio-miwayer-a8-guitarra',
+    nome: 'Sistema Sem Fio Miwayer A8 — Guitarra, Baixo e Violino',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSc9aj6Ta-ci3YG/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/7f1103c99c5e43fa9454f6193a948b8d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
