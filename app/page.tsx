@@ -7,6 +7,7 @@ import CultoDestaque from '../components/CultoDestaque';
 import AnunciosDestaque from '../components/AnunciosDestaque';
 import { InstallAppCard } from '../components/InstallApp';
 import RadioTvOnline from '../components/RadioTvOnline';
+import RadioCapa from '../components/RadioCapa';
 import { PLANS } from '../lib/types';
 import {
   DEFAULT_YOUTUBE_MUSIC_URL,
@@ -37,13 +38,15 @@ const MODULES = [
 ];
 
 export default function Home() {
-  // Rádio e TV online no topo da página inicial (pedido do Waldir em
+  // Rádio e TV online na página inicial (pedido do Waldir em
   // 2026-12-06, no lugar do Devocional do Dia — o devocional continua
   // sendo produzido todo dia para o TikTok, só saiu da página inicial).
-  // Os dois players começam sozinhos, sem som (autoplay com som é
-  // bloqueado pelos navegadores) e em loop; o som da rádio liga no
-  // primeiro toque no portal e cada player tem o botão "Ouvir com som"
-  // (controle via API do YouTube por postMessage — jsapi: true).
+  // A RÁDIO fica num cantinho da capa (onde era o devocional, em 16:9)
+  // e a TV fica num cartão logo abaixo da capa. Os dois players
+  // começam sozinhos, sem som (autoplay com som é bloqueado pelos
+  // navegadores) e em loop; o som da rádio liga no primeiro toque no
+  // portal e cada player tem o botão "Ouvir com som" (controle via
+  // API do YouTube por postMessage — jsapi: true).
   // Rádio: o vídeo "LOUVORES GOSPEL 2026" (1h30 de louvores inteiros),
   // o mesmo da página /radio. TV: a pregação em destaque da /tv.
   const radioEmbed = youtubeNocookieEmbedUrl(DEFAULT_YOUTUBE_MUSIC_URL, {
@@ -84,6 +87,11 @@ export default function Home() {
             aria-label={l.label}
           />
         ))}
+        {/* Rádio Online no cantinho da capa, onde ficava o Devocional
+            do Dia (pedido do Waldir em 2026-12-06): quem abre o portal
+            já vê a rádio na capa, tocando sem som; o som liga no
+            primeiro toque. */}
+        {radioEmbed && <RadioCapa radioEmbedUrl={radioEmbed} />}
       </div>
 
       <section className="hero">
@@ -101,9 +109,7 @@ export default function Home() {
         </p>
       </section>
 
-      {radioEmbed && tvEmbed && (
-        <RadioTvOnline radioEmbedUrl={radioEmbed} tvEmbedUrl={tvEmbed} />
-      )}
+      {tvEmbed && <RadioTvOnline tvEmbedUrl={tvEmbed} />}
 
       <CultoDestaque />
 
