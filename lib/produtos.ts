@@ -2750,4 +2750,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PyTGMrQDy-cB022/',
     imagem: IMG('8d1d61032fe04e58a55cfc7dd9070448'),
   },
+  {
+    id: 'gabinete-retorno-palco-12pol-vazio',
+    nome: 'Gabinete Vazio Retorno de Palco 12 Polegadas 2 Vias',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyEkRabSy-YNM6Y/',
+    imagem: IMG('ba308301ef7f4cdaa59d681b6ad32cb3'),
+  },
+  {
+    id: 'combo-caixa-acustica-profissional-igreja',
+    nome: 'Combo Caixa Acústica Profissional — Igreja e Banda',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyovvdLqB-jaEXR/',
+    imagem: IMG('dabe2c308c4a41e69df6d8388bbcd7d6'),
+  },
 ];
