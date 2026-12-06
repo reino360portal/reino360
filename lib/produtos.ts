@@ -2160,4 +2160,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PkLnRACde-Q7gsi/',
     imagem: IMG('0bbc2a725cc248ef800a59aa52fd86c4'),
   },
+  {
+    id: 'envelope-dizimo-trigo-100un',
+    nome: 'Envelope de Dízimo Trigo — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkYTW7t7p-hiCun/',
+    imagem: IMG('4c017e07cc034b10911139411b22690b'),
+  },
+  {
+    id: 'gazofilacio-mdf-grande-dizimos',
+    nome: 'Gazofilácio de Dízimos e Ofertas em MDF — Grande',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkjSqBA1f-JTUbp/',
+    imagem: IMG('64c3eb07d528450db64b19635c3adf4b'),
+  },
 ];
