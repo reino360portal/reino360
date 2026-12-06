@@ -185,13 +185,13 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .radio-tv { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 1.5rem 0; justify-content: center; }
 /* Selo do contador de presenca: fixo no canto inferior direito,
    em todas as paginas. Bolinha verde pulsando = online agora. */
-.contador-online { position: fixed; right: 12px; bottom: 12px; z-index: 60; display: flex; flex-direction: column; gap: 0.1rem; background: rgba(18, 26, 69, 0.94); border: 1px solid #f5c542; border-radius: 12px; padding: 0.45rem 0.7rem; color: #fff; font-size: 0.78rem; font-weight: 700; line-height: 1.35; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); pointer-events: none; }
-.contador-linha { display: flex; align-items: center; gap: 0.4rem; white-space: nowrap; }
+.contador-online { position: fixed; right: 12px; bottom: 12px; z-index: 60; display: flex; flex-direction: column; gap: 0.05rem; background: rgba(18, 26, 69, 0.94); border: 1px solid #f5c542; border-radius: 10px; padding: 0.26rem 0.45rem; color: #fff; font-size: 0.6rem; font-weight: 700; line-height: 1.35; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); pointer-events: none; }
+.contador-linha { display: flex; align-items: center; gap: 0.3rem; white-space: nowrap; }
 .contador-total { color: #dfe4ff; font-weight: 600; }
-.contador-ponto { width: 9px; height: 9px; border-radius: 50%; background: #2ee66b; flex: none; animation: contador-pulso 1.8s ease-in-out infinite; }
-@keyframes contador-pulso { 0%, 100% { box-shadow: 0 0 0 0 rgba(46, 230, 107, 0.55); } 50% { box-shadow: 0 0 0 6px rgba(46, 230, 107, 0); } }
+.contador-ponto { width: 6px; height: 6px; border-radius: 50%; background: #2ee66b; flex: none; animation: contador-pulso 1.8s ease-in-out infinite; }
+@keyframes contador-pulso { 0%, 100% { box-shadow: 0 0 0 0 rgba(46, 230, 107, 0.55); } 50% { box-shadow: 0 0 0 4px rgba(46, 230, 107, 0); } }
 @media (max-width: 768px) {
-  .contador-online { right: 10px; bottom: 10px; font-size: 0.7rem; padding: 0.38rem 0.6rem; }
+  .contador-online { right: 10px; bottom: 10px; font-size: 0.55rem; padding: 0.22rem 0.4rem; }
 }
 /* Titulo do destaque da TV com o botao de som ao lado (bem visivel). */
 .destaque-titulo-linha { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin: 0.75rem 0 0.25rem; }
