@@ -2005,4 +2005,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PrBuhAFJ3-Y6s9V/',
     imagem: IMG('2650ef3d099449789406f76c259ff73c'),
   },
+  {
+    id: 'teclado-roland-revas-kb330-58',
+    nome: 'Teclado Roland Revas KB 330 5/8',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PrPTAX5jK-zRB9i/',
+    imagem: IMG('bdaa35713e2a491cb8ed9c6ecfaea40e'),
+  },
 ];
