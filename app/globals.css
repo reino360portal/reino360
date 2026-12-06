@@ -40,18 +40,19 @@ footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top
 }
 /* Rádio Online no cantinho da capa (onde ficava o devocional):
    mesmo canto inferior esquerdo, acima da fileira de ícones, em
-   16:9 e bem pequenininha (tamanho perto do que era o devocional —
-   pedido do Waldir: "diminui ele bastante"). Título dourado por
-   cima e botãozinho de som logo abaixo. */
-.radio-capa { position: absolute; left: 3%; bottom: 15%; width: 16%; max-width: 84px; min-width: 64px; z-index: 3; display: flex; flex-direction: column; gap: 0.15rem; }
-.radio-capa-titulo { margin: 0; text-align: center; font-size: 0.56rem; font-weight: 800; color: #f5c542; line-height: 1.1; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9); pointer-events: none; }
+   16:9. Waldir pediu primeiro bem menor e depois voltou atrás:
+   ficou o tamanho original, só um pouquinho mais pra cima
+   (bottom 17%). Título dourado por cima e botãozinho de som
+   logo abaixo. */
+.radio-capa { position: absolute; left: 3%; bottom: 17%; width: 30%; max-width: 176px; min-width: 128px; z-index: 3; display: flex; flex-direction: column; gap: 0.2rem; }
+.radio-capa-titulo { margin: 0; text-align: center; font-size: 0.68rem; font-weight: 800; color: #f5c542; line-height: 1.1; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9); pointer-events: none; }
 .radio-capa-player { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; border: 2px solid #f5c542; background: #000; }
 .radio-capa-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
-.radio-capa-botao { align-self: center; font-size: 0.5rem; font-weight: 700; color: #121a45; background: #f5c542; border: 0; border-radius: 999px; padding: 0.14rem 0.5rem; cursor: pointer; line-height: 1.2; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45); }
+.radio-capa-botao { align-self: center; font-size: 0.58rem; font-weight: 700; color: #121a45; background: #f5c542; border: 0; border-radius: 999px; padding: 0.18rem 0.6rem; cursor: pointer; line-height: 1.2; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45); }
 @media (max-width: 768px) {
-  .radio-capa { left: 3%; bottom: 15%; width: 15%; max-width: 60px; min-width: 52px; }
-  .radio-capa-titulo { font-size: 0.48rem; }
-  .radio-capa-botao { font-size: 0.44rem; padding: 0.1rem 0.4rem; }
+  .radio-capa { left: 3%; bottom: 17%; width: 36%; max-width: 132px; min-width: 108px; }
+  .radio-capa-titulo { font-size: 0.56rem; }
+  .radio-capa-botao { font-size: 0.5rem; padding: 0.14rem 0.5rem; }
 }
 @media (max-width: 768px) {
   /* No celular a capa é um recorte com só os 5 ícones, em 5 colunas de 20%. */
