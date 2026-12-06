@@ -1935,4 +1935,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PMaQ1uEcJ-M4qlj/',
     imagem: IMG('db75fbd287c449c2a6977f703dea09ae'),
   },
+  {
+    id: 'biblia-luxo-harpa-pedraria-nude',
+    nome: 'Bíblia Luxo com Harpa e Pedraria Dourada — Nude',
+    categoria: 'Bíblias',
+    link: 'https://vt.tiktok.com/ZS95PMVE6ACFh-nkE80/',
+    imagem: IMG('5267b128bff6447b81faab1a8926ec3e'),
+  },
 ];
