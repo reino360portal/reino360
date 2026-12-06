@@ -2174,4 +2174,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PkjSqBA1f-JTUbp/',
     imagem: IMG('64c3eb07d528450db64b19635c3adf4b'),
   },
+  {
+    id: 'genuflexorio-madeira-banco-oracao',
+    nome: 'Genuflexório em Madeira — Banco de Oração',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkS66uuks-K05GT/',
+    imagem: IMG('43b3f880fb604a6b9c64acc3b84e475c'),
+  },
+  {
+    id: 'cofre-urna-mdf-pedidos-oracao',
+    nome: 'Cofre Urna em MDF — Pedidos de Oração e Ofertas',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkBo5kcCQ-k3veF/',
+    imagem: IMG('1c8514bfd10c49eb9e6dbfcbc30935bd'),
+  },
 ];
