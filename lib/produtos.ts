@@ -2771,4 +2771,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Pf8gKQLUf-YD6mZ/',
     imagem: IMG('51939a97efeb48029c9715f65fd6e2a3'),
   },
+  {
+    id: 'moto-eletrica-scooter-u2-2026',
+    nome: 'Moto Elétrica Scooter U2 2026',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95aWW6d9W8c-KiPI3/',
+    imagem: IMG('f1269f708fb647fc9364847742d48128'),
+  },
+  {
+    id: 'caixa-som-jbl-boombox-4-preta',
+    nome: 'Caixa de Som JBL Boombox 4 — Preta',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95aWTjCQF3m-pIbBO/',
+    imagem: IMG('f8389473d061491fb2698bdd420aec51'),
+  },
 ];
