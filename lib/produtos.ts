@@ -2309,4 +2309,11 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/08969821f95a4e58ae135f3c28765cdc~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'kit-ring-light-microfone-lapela-tripe',
+    nome: 'Kit Ring Light + Microfone de Lapela + Tripé 2,10m',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PS2MNPT9E-C5sfk/',
+    imagem: IMG('e1e193d3020040dba279459e4c3022d7'),
+  },
 ];
