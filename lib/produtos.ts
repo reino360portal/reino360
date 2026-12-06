@@ -2604,4 +2604,12 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e3d9661eea2d4ef397f93aeb557fb273~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'microfone-headset-duplo-u585-2',
+    nome: 'Microfone Headset Duplo UHF U-585 — Outro Vendedor',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PUVDoc6AY-YHgsA/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e3d9661eea2d4ef397f93aeb557fb273~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
