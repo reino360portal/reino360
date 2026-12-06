@@ -2286,4 +2286,12 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PBQGW2fn1-pmI12/',
     imagem: IMG('6a3b97ee280d486780925a91b1c7b858'),
   },
+  {
+    id: 'cadeira-israel-igrejas-auditorios',
+    nome: 'Cadeira Israel para Igrejas e Auditórios',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PBsnakcKY-A9TLc/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b7dffa19a97d4d918a27d3bed2aa5b3e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
