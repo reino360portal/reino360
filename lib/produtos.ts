@@ -2735,4 +2735,19 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PyG1CxVdP-rdS3Z/',
     imagem: IMG('7f1c1e86479940e7a1b162fd092efdbe'),
   },
+  {
+    id: 'caixa-taramps-t400-4pol',
+    nome: 'Caixa Acústica Taramps 4 Polegadas T 400.4',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyWvpYGW4-z0faP/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e8bd60b991a2421f9e9e30dc932c7dc1~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'caixa-torre-vibe-sound-vs005-1800w',
+    nome: 'Caixa Torre Vibe Sound VS005 — 1800W Bluetooth',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyTGMrQDy-cB022/',
+    imagem: IMG('8d1d61032fe04e58a55cfc7dd9070448'),
+  },
 ];
