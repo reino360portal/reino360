@@ -2027,4 +2027,18 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e2e8b51cebf3448897dfab9a0574a4d4~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'suporte-teclado-x-universal-7-niveis',
+    nome: 'Suporte para Teclado em X Universal — 7 Níveis',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PrXR2UqNk-yst6R/',
+    imagem: IMG('55336cecc89a41e1bc87b654bb6c1653'),
+  },
+  {
+    id: 'suporte-teclado-piano-em-z',
+    nome: 'Suporte de Teclado Piano em Z — Pedestal',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95Prp5LQ8UV-dGyJs/',
+    imagem: IMG('80cb6431cb57467c917bccb5f8fd7641'),
+  },
 ];
