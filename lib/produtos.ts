@@ -2062,4 +2062,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PrTHvofLa-EyY3J/',
     imagem: IMG('a907525cdc9041c8861ccc24556384c4'),
   },
+  {
+    id: 'pulpito-acrilico-led-jesus',
+    nome: 'Púlpito de Acrílico com LED — Gravação de Jesus',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PhefdP2na-2f4Ne/',
+    imagem: IMG('595812be24304a619216eb0b56b12d3e'),
+  },
 ];
