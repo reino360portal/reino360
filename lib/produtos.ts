@@ -2700,4 +2700,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PymjsX8qe-9Kp6U/',
     imagem: IMG('32dd916d798e4808b6faf9c2a23d30f4'),
   },
+  {
+    id: 'caixa-jbl-partybox-encore-2-microfones',
+    nome: 'Caixa JBL PartyBox Encore 2 com 2 Microfones — 100W',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95Pyx5wFMQj-p4b1J/',
+    imagem: IMG('d67ad72d613b4e37801be319f28973b6'),
+  },
+  {
+    id: 'caixa-jbl-partybox-on-the-go-2-plus',
+    nome: 'Caixa JBL PartyBox On-The-Go 2 Plus Bluetooth',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PyX8PoBnE-xovmg/',
+    imagem: IMG('282c3ed2dff1440db7482c85fb4463a1'),
+  },
 ];
