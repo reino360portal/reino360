@@ -4,11 +4,45 @@ import InstallApp from '../components/InstallApp';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://www.reino360.com.br'),
   title: 'Reino360 — Ecossistema Cristão',
   description:
-    'Portal multi-igreja: comunicação, gestão, discipulado, finanças, eventos, atendimento pastoral e IA em um só lugar.',
+    'Portal cristão multi-igreja: TV, rádio e podcast gospel, devocional diário, estudos bíblicos, notícias, aconselhamento pastoral e loja evangélica. Grátis para visitantes; igrejas criam sua página em um só lugar.',
+  keywords: [
+    'igreja',
+    'portal cristão',
+    'devocional diário',
+    'TV gospel',
+    'rádio gospel',
+    'estudos bíblicos',
+    'Bíblias',
+    'produtos evangélicos',
+    'versículo do dia',
+    'Reino360',
+  ],
   manifest: '/manifest.json',
   themeColor: '#121a45',
+  openGraph: {
+    type: 'website',
+    locale: 'pt_BR',
+    url: 'https://www.reino360.com.br',
+    siteName: 'Reino360',
+    title: 'Reino360 — Sua igreja em um só lugar',
+    description:
+      'TV, rádio, podcast, devocional diário, estudos bíblicos e loja evangélica. Tudo grátis para você.',
+    images: ['/icon-512.png'],
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Reino360 — Sua igreja em um só lugar',
+    description:
+      'TV, rádio, podcast, devocional diário, estudos bíblicos e loja evangélica. Tudo grátis para você.',
+    images: ['/icon-512.png'],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
