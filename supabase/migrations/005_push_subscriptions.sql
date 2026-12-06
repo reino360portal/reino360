@@ -51,3 +51,7 @@ security definer
 as $$
   delete from push_subscriptions where endpoint = p_endpoint;
 $$;
+
+-- O endpoint de inscricao grava com a chave publica (anon):
+-- precisa do GRANT da tabela alem da politica RLS.
+grant insert on public.push_subscriptions to anon;

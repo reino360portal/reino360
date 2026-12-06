@@ -33,3 +33,7 @@ create policy "anyone insert counseling" on counseling_requests
 drop policy if exists "owner manage counseling" on counseling_requests;
 create policy "owner manage counseling" on counseling_requests
   for all using (is_my_church(church_id)) with check (is_my_church(church_id));
+
+-- Visitante envia o pedido sem login: precisa do GRANT da tabela
+-- alem da politica RLS (licao do reparo parte 3, 2026-12-06).
+grant insert on public.counseling_requests to anon;
