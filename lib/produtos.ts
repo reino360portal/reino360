@@ -2195,4 +2195,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Pk9TatFjx-FBFJ2/',
     imagem: IMG('61410e67b5ec48b5a03bd13d06683566'),
   },
+  {
+    id: 'envelope-dizimo-presente-100un',
+    nome: 'Envelope de Dízimo Presente — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkxUJnmAP-EvGVP/',
+    imagem: IMG('e78f5b5316be4c209d09c5afd064a461'),
+  },
+  {
+    id: 'envelopes-dizimos-ofertas-100un',
+    nome: 'Envelopes de Dízimos e Ofertas — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkCxBGfH6-ojuiW/',
+    imagem: IMG('0e6abc5cbb93411cb661d87765feb72a'),
+  },
+  {
+    id: 'envelope-primicias-100un',
+    nome: 'Envelope de Primícias — 100 Unidades',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PkbTqvpHy-R4oNT/',
+    imagem: IMG('ba5814baaebd4b61b4e93bf52ecb1be7'),
+  },
 ];
