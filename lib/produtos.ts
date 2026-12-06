@@ -2559,4 +2559,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95PDtFa6Nsn-S591d/',
     imagem: IMG('137483eafcaa46788a487e6b59587531'),
   },
+  {
+    id: 'conversor-vedo-2em1-xlr-24g',
+    nome: 'Conversor de Microfone Sem Fio VEDO 2 em 1 XLR 2.4G',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PUNpYs1Y2-dMRA0/',
+    imagem: IMG('40eb72c28fe048dfa7c984765bac1729'),
+  },
 ];
