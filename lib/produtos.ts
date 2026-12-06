@@ -2331,4 +2331,18 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c39d7669719f426f8f2f872ef0b4f363~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'fone-kz-edc-pro-retorno-palco',
+    nome: 'Fone KZ EDC Pro — Retorno de Palco Profissional',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSu5XUSve-vLTJy/',
+    imagem: IMG('6fcd9d0af725453f902b907244e89b22'),
+  },
+  {
+    id: 'fone-kz-zsn-pro-retorno-palco',
+    nome: 'Fone KZ ZSN Pro — Retorno de Palco',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PSHgfv6kg-eeM8C/',
+    imagem: IMG('71c86c4b4721471b94ed918c10980cf0'),
+  },
 ];
