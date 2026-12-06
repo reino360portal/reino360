@@ -2055,4 +2055,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95Prn4ytDse-YzDcI/',
     imagem: IMG('c75a8f962a1746c6a5546ff6a3014cbd'),
   },
+  {
+    id: 'banco-banqueta-thida-piano-teclado',
+    nome: 'Banco Banqueta Thida para Piano e Teclado',
+    categoria: 'Artigos',
+    link: 'https://vt.tiktok.com/ZS95PrTHvofLa-EyY3J/',
+    imagem: IMG('a907525cdc9041c8861ccc24556384c4'),
+  },
 ];
