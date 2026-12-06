@@ -2581,4 +2581,12 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/40a9c71ef96b47059c43f5dfc4efcb97~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'microfone-cabeca-lapela-2-receptores',
+    nome: 'Microfone de Cabeça e Lapela Sem Fio — 2 Receptores',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95PUU2sksf9-VjFmP/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6d82c58492aa4cb69d499b41dd012112~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
