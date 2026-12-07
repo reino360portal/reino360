@@ -3494,4 +3494,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xSptVFavT-HwEkq/',
     imagem: IMG('7ec9e69bf3234df68c421ebeb9067686'),
   },
+  {
+    id: 'sanfona-foliare-41-teclas-120-baixos',
+    nome: 'Sanfona Foliare para Iniciantes 41 Teclas e 120 Baixos',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSK6qMy38-l5N3z/',
+    imagem: IMG('46b9bad069e14ef68014fff42a67d908'),
+  },
+  {
+    id: 'clarinete-vedo-17-chaves-preto',
+    nome: 'Clarinete Si Bemol 17 Chaves Vedo com Estojo Luxo Preto',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAJmAa22c-LNDp3/',
+    imagem: IMG('835cb58ec5d340c9885fb3c9639a938a'),
+  },
+  {
+    id: 'harpa-crista-grande-preta',
+    nome: 'Harpa Cristã com Música Grande Preta',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAdLXYBbo-mTsJH/',
+    imagem: IMG('6e1c39c58df841a985bba78babec0e24'),
+  },
 ];
