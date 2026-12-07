@@ -10,7 +10,6 @@ import RadioTvOnline from '../components/RadioTvOnline';
 import RadioCapa from '../components/RadioCapa';
 import MenuBlocos from '../components/MenuBlocos';
 import UltimasNoticias from '../components/UltimasNoticias';
-import FaixaParceiros from '../components/FaixaParceiros';
 import { PLANS } from '../lib/types';
 import {
   DEFAULT_YOUTUBE_MUSIC_URL,
@@ -111,11 +110,6 @@ export default function Home() {
           em 2026-12-07: ele não localizava as notícias; agora as 3
           mais recentes aparecem na página principal). */}
       <UltimasNoticias />
-
-      {/* Faixa fina de lojas parceiras (Casa e Utilidades / Lomadee),
-          logo abaixo das notícias (pedido do Waldir em 2026-12-07):
-          banner na página inicial sem mexer na configuração atual. */}
-      <FaixaParceiros />
 
       <section className="hero">
         <h1>Igrejas conectadas. Vidas transformadas.</h1>

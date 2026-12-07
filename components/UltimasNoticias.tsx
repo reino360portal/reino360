@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { listAllPublicNews } from '../lib/churches';
 import { NOTICIAS_PORTAL } from '../lib/noticias-portal';
+import FaixaParceiros from './FaixaParceiros';
 
 // Últimas notícias no início da página principal: as 3 mais recentes
 // (do portal e das igrejas), com link pra notícia completa e pra página
@@ -14,7 +15,11 @@ export default async function UltimasNoticias() {
   return (
     <section aria-label="Últimas notícias" style={{ margin: '2px 0 6px' }}>
       <h2 style={{ margin: '0 0 8px' }}>📰 Últimas Notícias</h2>
-      <div className="grid">
+      {/* Faixa de lojas parceiras logo abaixo do título das notícias
+          (pedido do Waldir em 2026-12-07: no lugar que ele marcou no
+          print — a pessoa vê a faixa, clica ou continua pras notícias). */}
+      <FaixaParceiros />
+      <div className="grid" style={{ marginTop: 8 }}>
         {news.map((n) => (
           <div className="card" key={n.id}>
             <h3>
