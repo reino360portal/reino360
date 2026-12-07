@@ -3017,4 +3017,27 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xhHo8t7gd-5OUr7/',
     imagem: IMG('939ef633a1c84e97a726dc14e74f799d'),
   },
+  {
+    id: 'pedaleira-mooer-ge100',
+    nome: 'Pedaleira Mooer GE100 Multiefeitos com Pedal de Expressão',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhQ1bHwkt-GI8oE/',
+    imagem: IMG('eb3559804f0f45c193de5a3f0932fe3f'),
+  },
+  {
+    id: 'pedaleira-mooer-ge150-verde',
+    nome: 'Pedaleira Mooer GE150 Multiefeitos Verde para Guitarra',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhV9cq8m1-1Mo7q/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/d7f25fb577c44f5d8cbffe2e1d6b31cd~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'pedaleira-mooer-ge150pro',
+    nome: 'Pedaleira Mooer GE150PRO Profissional para Guitarra',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhVy5ypeD-6xkRK/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0cbf96630cf946988fbb476ac0ab03eb~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
