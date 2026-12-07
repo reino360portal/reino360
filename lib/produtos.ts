@@ -3213,4 +3213,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xkKNjc831-G54hP/',
     imagem: IMG('fa82f7f1f04641da825ecf643f3addd9'),
   },
+  {
+    id: 'violao-michael-folk-vmf420',
+    nome: 'Violão Elétrico Michael Folk Freebird VMF420',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkofsxNYH-Cc2uY/',
+    imagem: IMG('47537074ff194148ba79ed3d58ff61ab'),
+  },
+  {
+    id: 'kit-violao-acustico-iniciante-completo',
+    nome: 'Kit Violão Acústico Iniciante com Capa, Afinador e Suporte',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBJQDP6fN-gma5X/',
+    imagem: IMG('73a06568d08747faad9d6fc1d07aae6c'),
+  },
 ];
