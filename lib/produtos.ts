@@ -3648,4 +3648,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xDed1v56j-CmarX/',
     imagem: IMG('705a5c77f2e54bdb8d7009f8a9c2fff8'),
   },
+  {
+    id: 'encordoamento-giannini-acustico-bronze',
+    nome: 'Encordoamento Giannini Acústico Violão Aço Bronze 65/35',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDe898GFK-RjFGY/',
+    imagem: IMG('814f842812204a8296ac0eed36d8ed30'),
+  },
+  {
+    id: 'kit-12-encordoamentos-sg-guitarra',
+    nome: 'Kit 12 Encordoamentos Guitarra SG .011-.049 Níquel',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDLS1w7Yb-Ea2YC/',
+    imagem: IMG('0d7182e9c6214508930b155cc63a3956'),
+  },
+  {
+    id: 'kit-12-encordoamentos-sao-goncalo-010',
+    nome: 'Kit 12 Encordoamentos Guitarra .010 São Gonçalo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDLxNm1nE-NMoU4/',
+    imagem: IMG('e8bf2d131fe2431a972371197731be12'),
+  },
 ];
