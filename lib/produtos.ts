@@ -3368,4 +3368,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xBwrtmp3U-4mtcu/',
     imagem: IMG('8f439c573fc748fbab47ebe7741205cf'),
   },
+  {
+    id: 'violao-strinberg-london-le30c',
+    nome: 'Violão Eletroacústico Strinberg London LE-30C Folk Aço',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBoa5qoho-yYQ5G/',
+    imagem: IMG('6b65ea7885214c99b67945d390fb1eb5'),
+  },
 ];
