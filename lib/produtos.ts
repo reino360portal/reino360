@@ -3466,4 +3466,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xSHR5KDgY-1v2Pw/',
     imagem: IMG('974b5f32d46148b79182a5b069e00e3a'),
   },
+  {
+    id: 'violino-44-estojo-luxo-b',
+    nome: 'Violino 4/4 com Arco de Madeira e Estojo Luxo (outro vendedor)',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSxeUCXWD-db74g/',
+    imagem: IMG('b03af02fc22f4086ada849bd79f60fd3'),
+  },
+  {
+    id: 'violino-artesanal-bipartido-branco',
+    nome: 'Violino Artesanal Fundo Bipartido Branco Inacabado 4/4',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSqB2oa27-nwVY9/',
+    imagem: IMG('ac4f210b34914090a5647e382b3ae8b7'),
+  },
+  {
+    id: 'violino-eletrico-brazolim-auro-lys',
+    nome: 'Violino Elétrico 4/4 Brazolim Auro Lys Amarelo Ajustado',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSqLALyry-sHGwg/',
+    imagem: IMG('38058dfe91bf428ab598c009e3e2689d'),
+  },
 ];
