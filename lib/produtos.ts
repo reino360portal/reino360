@@ -3774,4 +3774,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xD3jS7rXT-bXP4A/',
     imagem: IMG('df8d37cba61247dfb15111b63aefb88d'),
   },
+  {
+    id: 'trompete-eagle-tr504-dourado',
+    nome: 'Trompete Eagle TR504 Sib Dourado com Case',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDK6XhrYp-hJRH0/',
+    imagem: IMG('323b329a090e4e189ba731e6e34792d8'),
+  },
+  {
+    id: 'trompete-pocket-vedo-etr330',
+    nome: 'Trompete Pocket VEDO ETR-330 com Boquilha 7C e Case',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xU19jAX6W-lKuoy/',
+    imagem: IMG('adc831521fcb4f40baeed7bd47c93687'),
+  },
+  {
+    id: 'trompete-pocket-jupiter-jpt416-usado',
+    nome: 'Trompete Pocket Jupiter JPT-416 Sib Original (Usado)',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xUJEoSTwr-8aEMT/',
+    imagem: IMG('757e0066120b40b9a9176ab2e9a05145'),
+  },
 ];
