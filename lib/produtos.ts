@@ -2858,4 +2858,18 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/2ec7e8e4b5cc4c8cb218e61a906ece25~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'kit-kadosh-k300-pedestal-cachimbo',
+    nome: 'Kit Kadosh: Microfone K300 + Pedestal TPS + Cachimbo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrj3qd3V3-DdI1G/',
+    imagem: IMG('9fad7eaaa2e04893b9adbeee76dc69a4'),
+  },
+  {
+    id: 'pedestal-mesa-braco-articulado-microfone',
+    nome: 'Pedestal de Mesa Braço Articulado para Microfone Studio',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrMUyKEsR-kY91R/',
+    imagem: IMG('a0c4a567059a456888f7540c3c62d41d'),
+  },
 ];
