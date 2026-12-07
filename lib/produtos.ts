@@ -3248,4 +3248,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xBLSbyRsG-8j6D7/',
     imagem: IMG('f8d86961342e4476bc66554bce85ea5c'),
   },
+  {
+    id: 'kit-violao-eletroacustico-38-iris',
+    nome: 'Kit Violão Eletroacústico 38" para Iniciantes com Afinador',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBr7h7tJX-nxVNm/',
+    imagem: IMG('5925b3d95c0a41758323647b9879befd'),
+  },
+  {
+    id: 'violao-giannini-gsf1d-ceq',
+    nome: 'Violão Aço Eletroacústico Giannini Performance GSF-1D CEQ',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBhSoAL2M-HDtzA/',
+    imagem: IMG('7d3338b3fa1942d18ca6b1094c74bf6c'),
+  },
+  {
+    id: 'kit-violao-sonn-snv41-cherry-suporte',
+    nome: 'Kit Violão Eletroacústico Sonn SNV41 Cherry + Suporte de Chão',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xB6xgMxnN-Ahx2a/',
+    imagem: IMG('1b1a7c1d8dac46ef97af7688e9ba1ec6'),
+  },
 ];
