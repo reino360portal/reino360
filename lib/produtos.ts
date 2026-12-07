@@ -3224,6 +3224,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira M-VAVE Tank-G para Guitarra',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhs7fVnLm-9SUy5/',
+    precoAntigo: 'R$ 569,00',
+    preco: 'R$ 549,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0d78de4fb2024d7c805dfd0143e14d1e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3232,6 +3234,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira GE1000 Multiefeitos Profissional com Pedal de Expressão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhstWjRoJ-d9C5a/',
+    precoAntigo: 'R$ 5.000,00',
+    preco: 'R$ 4.980,00',
     imagem: IMG('6983dd0cbde2475e9f03b3f1290e0934'),
   },
   {
@@ -3239,6 +3243,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit de Ferragens RMV Hard Tech com Estantes, Pedal e Máquina de Chimbal',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xh71rsdg1-5Dgiq/',
+    precoAntigo: 'R$ 1.974,25',
+    preco: 'R$ 1.954,25',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/eea2f5ed7376482bb3d117d53e7194d7~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3247,6 +3253,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Bluetooth JBL Boombox 3 — Preto',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhEFBeBnX-4xldv/',
+    precoAntigo: 'R$ 1.999,00',
+    preco: 'R$ 1.979,00',
     imagem: IMG('741ce3b39dd942d3ab90f2eca47cfada'),
   },
   {
@@ -3254,6 +3262,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor e Receptor UHF Monitor de Áudio Stage Sync Plus',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkJVTraJy-H6ue1/',
+    precoAntigo: 'R$ 689,00',
+    preco: 'R$ 479,00',
     imagem: IMG('0537df85ac0c436d9081f4e14efeab17'),
   },
   {
@@ -3261,6 +3271,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som JBL Boombox 4 — 210W Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkdc2rngX-eroFt/',
+    precoAntigo: 'R$ 3.199,90',
+    preco: 'R$ 2.976,90',
     imagem: IMG('3e8210522c1b4df4adb69c027c981e50'),
   },
   {
@@ -3268,6 +3280,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Tablet PX9 10,1" 128GB Octa-Core',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xk8DyVSmT-dIWAT/',
+    precoAntigo: 'R$ 1.688,00',
+    preco: 'R$ 617,99',
     imagem: IMG('4110ac0941e6400d9ec52f5d89926804'),
   },
   {
@@ -3275,6 +3289,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Ring Light 10 Polegadas com Tripé 2,10m',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkFKu7vva-maceO/',
+    precoAntigo: 'R$ 80,00',
+    preco: 'R$ 43,69',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b3a0af63456d46539c0b3fd569190220~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3283,6 +3299,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Tablet PX8 10,1" 128GB com Teclado, Mouse e Caneta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xk6eWJnp2-BFvhq/',
+    precoAntigo: 'R$ 1.388,00',
+    preco: 'R$ 631,99',
     imagem: IMG('26956ee3b8664f07b64289653efef549'),
   },
   {
@@ -3290,6 +3308,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Profissional Dinâmico Duplo Mini 030',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkMKNYyfT-p2fc2/',
+    precoAntigo: 'R$ 350,00',
+    preco: 'R$ 149,00',
     imagem: IMG('3bf062d14cce49488c697749947b246b'),
   },
   {
@@ -3297,6 +3317,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Elétrica Sonn Stratocaster Clássica + Cabo P10',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkAFAgxaV-p5w1V/',
+    precoAntigo: 'R$ 1.100,00',
+    preco: 'R$ 570,00',
     imagem: IMG('02f2e3aac483407db6f29f046b0ff84c'),
   },
   {
@@ -3304,6 +3326,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra LP Classic Elétrica Preta MLP-BC6B',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkUtKysKA-9U6CF/',
+    precoAntigo: 'R$ 1.100,00',
+    preco: 'R$ 882,50',
     imagem: IMG('73cd7d5a60f4417a90a47e5cac409d63'),
   },
   {
@@ -3311,6 +3335,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Tagima Sixmart MDSV Elétrica com Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkPQAU4Yp-5EW75/',
+    precoAntigo: 'R$ 1.989,99',
+    preco: 'R$ 1.969,49',
     imagem: IMG('fce18ba698c8457384bf844ee45333f5'),
   },
   {
@@ -3318,6 +3344,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Elétrica Cort X100 OPBC Open Pore Black Cherry',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkaC1RJst-VVD1y/',
+    precoAntigo: 'R$ 2.299,90',
+    preco: 'R$ 2.279,90',
     imagem: IMG('bc1ef9855848444bbfb0e3948219aaee'),
   },
   {
@@ -3325,6 +3353,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Classic Les Paul MXT Cherry Burst MLP-CB6S',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xk9hrYCGM-OizRY/',
+    precoAntigo: 'R$ 1.399,99',
+    preco: 'R$ 1.379,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c4d21f72d0f2473aabf3b23a5d158025~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3333,6 +3363,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Classic Les Paul MXT Preta MLP-BC6B',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xk9h1Bne1-A5FP7/',
+    precoAntigo: 'R$ 1.399,99',
+    preco: 'R$ 1.379,99',
     imagem: IMG('2f8704c6d4a1424f9b3d601eed4b161a'),
   },
   {
@@ -3340,6 +3372,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Guitarra Elétrica Stratocaster Sonn + Suporte de Metal',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkVBPmcrb-VzeAK/',
+    precoAntigo: 'R$ 1.000,00',
+    preco: 'R$ 570,00',
     imagem: IMG('300d834815c94908a11b66f3eab3a9c1'),
   },
   {
@@ -3347,6 +3381,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Ibanez RG Standard RGV250 Jewel Blue',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkqvUNCeW-qaFLZ/',
+    precoAntigo: 'R$ 4.299,90',
+    preco: 'R$ 4.279,90',
     imagem: IMG('8a45d75a3fe544c5a80331d326130287'),
   },
   {
@@ -3354,6 +3390,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Epiphone Les Paul Special Satin E1 Cherry Sunburst',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkgT3UbA6-14dvQ/',
+    precoAntigo: 'R$ 2.750,00',
+    preco: 'R$ 2.730,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/63ec6154a30d44a68247ddbfcbc3625e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3362,6 +3400,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Shelter Les Paul S100W Maple Preta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkpFnNgy2-uakvG/',
+    precoAntigo: 'R$ 2.450,00',
+    preco: 'R$ 2.185,00',
     imagem: IMG('4cb5d50283424440925fa7036eeebd7b'),
   },
   {
@@ -3369,6 +3409,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Queen\'s Vermelha + Amplificador e Acessórios',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkvFWV55u-jOBdB/',
+    precoAntigo: 'R$ 1.350,00',
+    preco: 'R$ 1.330,00',
     imagem: IMG('5dd86943fea84889acbb0d9a4c03748b'),
   },
   {
@@ -3376,6 +3418,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Giannini G-101 NEOFX com Efeitos — Metallic Red',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkTYaRrYQ-euyDk/',
+    precoAntigo: 'R$ 2.000,00',
+    preco: 'R$ 1.119,99',
     imagem: IMG('275a317d25a349f68d21c77e31c43a65'),
   },
   {
@@ -3383,6 +3427,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Stratocaster Tagima Sixmart Vermelha com Efeitos',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkTgWV5WR-Yty2e/',
+    precoAntigo: 'R$ 1.930,00',
+    preco: 'R$ 1.910,00',
     imagem: IMG('636936ed2d5f472dba8f570e44b25ccf'),
   },
   {
@@ -3390,6 +3436,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Crafter Modern Seoul II Sunburst com Bag',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkKNjc831-G54hP/',
+    precoAntigo: 'R$ 5.833,26',
+    preco: 'R$ 5.803,26',
     imagem: IMG('fa82f7f1f04641da825ecf643f3addd9'),
   },
   {
@@ -3397,6 +3445,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Elétrico Michael Folk Freebird VMF420',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xkofsxNYH-Cc2uY/',
+    precoAntigo: 'R$ 1.449,00',
+    preco: 'R$ 1.429,00',
     imagem: IMG('47537074ff194148ba79ed3d58ff61ab'),
   },
   {
@@ -3404,6 +3454,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Acústico Iniciante com Capa, Afinador e Suporte',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBJQDP6fN-gma5X/',
+    precoAntigo: 'R$ 559,90',
+    preco: 'R$ 539,90',
     imagem: IMG('73a06568d08747faad9d6fc1d07aae6c'),
   },
   {
@@ -3411,6 +3463,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Elétrico Sonn 41 + Suporte de Chão Dobrável',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBLC9kgyE-mfGmG/',
+    precoAntigo: 'R$ 1.150,00',
+    preco: 'R$ 820,00',
     imagem: IMG('23c07fafb0c04b238690aa051270d7c3'),
   },
   {
@@ -3418,6 +3472,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Acústico 38" Iniciante 6 Cordas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBFVEEgh3-mDSOz/',
+    precoAntigo: 'R$ 349,99',
+    preco: 'R$ 279,24',
     imagem: IMG('a5c53f8be13e411786d768e2911e6cb7'),
   },
   {
@@ -3425,6 +3481,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Acústico Queen\'s 38" Aço ou Nylon',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBLSbyRsG-8j6D7/',
+    precoAntigo: 'R$ 304,90',
+    preco: 'R$ 199,90',
     imagem: IMG('f8d86961342e4476bc66554bce85ea5c'),
   },
   {
@@ -3432,6 +3490,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Eletroacústico 38" para Iniciantes com Afinador',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBr7h7tJX-nxVNm/',
+    precoAntigo: 'R$ 718,00',
+    preco: 'R$ 379,99',
     imagem: IMG('5925b3d95c0a41758323647b9879befd'),
   },
   {
