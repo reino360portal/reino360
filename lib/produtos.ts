@@ -3816,4 +3816,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xUFUhkBEA-GrFOS/',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0eb507f4e42644f588d76ce783123cee~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'trombone-vara-harmonics-hsl700l',
+    nome: 'Trombone de Vara Harmonics HSL-700L Dourado',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xU22wAeVh-s8qGh/',
+    imagem: IMG('5788f75197a84447bfac393cf685841b'),
+  },
+  {
+    id: 'trombone-pisto-tokai-tp300pg',
+    nome: 'Trombone de Pisto Longo Tokai TP-300PG Prata e Dourado',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xU6sxNRac-wbWgh/',
+    imagem: IMG('6f82027b860b4ed6a3847f389cba9149'),
+  },
+  {
+    id: 'trombone-baixo-michael-novo',
+    nome: 'Trombone Baixo Michael Novo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xUhRfvwpd-ozq7U/',
+    imagem: IMG('77658d41fd09495ab1cbe90b8acd82e6'),
+  },
 ];
