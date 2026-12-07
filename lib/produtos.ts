@@ -3578,4 +3578,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xAu7sEAXp-YiGbf/',
     imagem: IMG('378333c297f142f09df9c99ae90834a8'),
   },
+  {
+    id: 'kit-guitarra-seizi-musashi-gold',
+    nome: 'Kit Guitarra Seizi Fun Musashi Desert Gold Sparkle',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xACBmb3fK-EgOTu/',
+    imagem: IMG('3c0668a3ea2f40f4bf7842af35819d3e'),
+  },
 ];
