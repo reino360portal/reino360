@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import InstallApp from '../components/InstallApp';
 import MenuNav from '../components/MenuNav';
 import ContadorOnline from '../components/ContadorOnline';
 import './globals.css';
@@ -60,9 +59,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="pt-BR">
       <body>
         <header className="site">
-          <div className="topo-instalar">
-            <InstallApp />
-          </div>
           <MenuNav />
         </header>
         <main>{children}</main>

@@ -100,6 +100,11 @@ export default function Home() {
           os blocos do menu em seguida, fininhos. */}
       <MenuBlocos />
 
+      {/* Cartão de instalar o aplicativo logo abaixo do menu
+          (pedido do Waldir em 2026-12-06: o botão de instalar sai
+          de cima e fica embaixo, visível). */}
+      <InstallAppCard />
+
       <section className="hero">
         <h1>Igrejas conectadas. Vidas transformadas.</h1>
         <p className="lead">
@@ -141,8 +146,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-
-      <InstallAppCard />
 
       <AnunciosDestaque />
 
