@@ -3040,4 +3040,19 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0cbf96630cf946988fbb476ac0ab03eb~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'pedaleira-mvave-tank-g',
+    nome: 'Pedaleira M-VAVE Tank-G para Guitarra',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhs7fVnLm-9SUy5/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0d78de4fb2024d7c805dfd0143e14d1e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'pedaleira-ge1000-multiefeitos',
+    nome: 'Pedaleira GE1000 Multiefeitos Profissional com Pedal de Expressão',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhstWjRoJ-d9C5a/',
+    imagem: IMG('6983dd0cbde2475e9f03b3f1290e0934'),
+  },
 ];
