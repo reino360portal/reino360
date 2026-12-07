@@ -3063,4 +3063,18 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/eea2f5ed7376482bb3d117d53e7194d7~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'caixa-som-jbl-boombox-3-preto',
+    nome: 'Caixa de Som Bluetooth JBL Boombox 3 — Preto',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhEFBeBnX-4xldv/',
+    imagem: IMG('741ce3b39dd942d3ab90f2eca47cfada'),
+  },
+  {
+    id: 'transmissor-receptor-uhf-stage-sync-plus',
+    nome: 'Transmissor e Receptor UHF Monitor de Áudio Stage Sync Plus',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkJVTraJy-H6ue1/',
+    imagem: IMG('0537df85ac0c436d9081f4e14efeab17'),
+  },
 ];
