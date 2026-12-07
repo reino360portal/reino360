@@ -3606,4 +3606,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xAs3NTXHW-9vvcY/',
     imagem: IMG('f5e5bc86a3aa46be8038f3d5f43b8276'),
   },
+  {
+    id: 'encordoamento-augustine-classic-red',
+    nome: 'Encordoamento Augustine Classic Red Violão Nylon',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAn7XdNF4-5bthF/',
+    imagem: IMG('d5af68594e1a4ebca48ef957c3df091b'),
+  },
+  {
+    id: 'encordoamento-elixir-011-bronze',
+    nome: 'Encordoamento Elixir 011 Bronze 80/20 para Violão',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAWGwkr1A-ntIg8/',
+    imagem: IMG('df833bbbb7724941ba3704f99fd1451b'),
+  },
+  {
+    id: 'encordoamento-giannini-gespw-011',
+    nome: 'Encordoamento Giannini GESPW .011 Bronze com 2 Palhetas',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xA7ABsvfu-NosmV/',
+    imagem: IMG('664f6b4e1dc84d82a6df2f0606344e8b'),
+  },
 ];
