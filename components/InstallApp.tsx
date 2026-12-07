@@ -209,19 +209,21 @@ export function InstallAppCard() {
 
   return (
     <section className="install-card" aria-label="Instalar o aplicativo Reino360">
-      <img
-        src="/icon-192.png"
-        alt="Ícone do aplicativo Reino360"
-        width={72}
-        height={72}
-      />
+      <div className="install-card-topo">
+        <img
+          src="/icon-192.png"
+          alt="Ícone do aplicativo Reino360"
+          width={54}
+          height={54}
+        />
+        <BotaoInstalar instalar={instalar} instalado={instalado} />
+      </div>
       <div className="install-card-texto">
         <h2>Instale o aplicativo Reino360</h2>
         <p>
           Leve o portal no bolso: TV, rádio, versículo do dia e avisos da
           igreja direto na tela do celular. É grátis.
         </p>
-        <BotaoInstalar instalar={instalar} instalado={instalado} />
       </div>
       {mostrarPassos ? (
         <PainelPassos fechar={() => setMostrarPassos(false)} />
