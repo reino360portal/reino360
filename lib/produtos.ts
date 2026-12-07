@@ -3557,4 +3557,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xADtuejjQ-Mjf0W/',
     imagem: IMG('130dcb74bb504ae2a6e4c19a2916a97b'),
   },
+  {
+    id: 'gaita-cromatica-easttop-t1664',
+    nome: 'Gaita Cromática Easttop T1664 Dó 64 Vozes com Case',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAa4w6YQc-lR8zw/',
+    imagem: IMG('6e22206e798940b595c05a234cbc9c17'),
+  },
+  {
+    id: 'gaita-hering-super-gig-20',
+    nome: 'Gaita Hering Super GIG 20 Diatônica em Dó',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAuRLHRGk-nbV9f/',
+    imagem: IMG('dc5cf0572f764dbba7378fdee5438983'),
+  },
+  {
+    id: 'guitarra-ibanez-satriani-js140m',
+    nome: 'Guitarra Ibanez Joe Satriani JS140M Soda Blue',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAu7sEAXp-YiGbf/',
+    imagem: IMG('378333c297f142f09df9c99ae90834a8'),
+  },
 ];
