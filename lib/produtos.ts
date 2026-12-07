@@ -3269,4 +3269,26 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xB6xgMxnN-Ahx2a/',
     imagem: IMG('1b1a7c1d8dac46ef97af7688e9ba1ec6'),
   },
+  {
+    id: 'violao-tagima-metropolis-bluetooth',
+    nome: 'Violão Tagima Folk Metropolis Bluetooth com Efeito Ambiência',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBUfQMxeN-HAHgr/',
+    imagem: IMG('e5323efcdb7b4116ac4a213c1bd08261'),
+  },
+  {
+    id: 'violao-tagima-vegas-nylon-sapele',
+    nome: 'Violão Tagima Vegas Nylon All Sapele Grand Auditorium',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBf5ejRya-IyuvH/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b767a08eaf764405bd1fd92a53068293~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'kit-violao-completo-capotraste-72pecas',
+    nome: 'Kit Violão Completo com Capotraste Profissional — 72 Peças',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBfuoTn8d-8tJe2/',
+    imagem: IMG('de4ed8c43ba84ea7b584760bd34c1d8e'),
+  },
 ];
