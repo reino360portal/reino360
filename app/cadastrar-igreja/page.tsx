@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
 import { slugify, type ChurchPlan } from '../../lib/types';
-import { PIX_PLANOS, PIX_COMPROVANTE_EMAIL } from '../../lib/pix';
+import { PIX_PLANOS, PIX_COMPROVANTE_EMAIL, PIX_CHAVE } from '../../lib/pix';
 
 // Criar a página da igreja: só para igrejas pagantes (Pro ou Master).
 // O pagamento é via Pix (QR Code + copia e cola) e a liberação do plano é
@@ -61,6 +61,12 @@ function PixPagamento({ plan }: { plan: ChurchPlan }) {
         sel?.removeAllRanges();
         sel?.addRange(range);
       }}>{pix.copiaECola}</p>
+      <p className="muted">
+        <strong>Não conseguiu escanear o QR Code nem colar o código?</strong> Pague
+        pela chave Pix (e-mail) <strong>{PIX_CHAVE}</strong>: no aplicativo do seu
+        banco, toque em Pix &rarr; Pagar com chave, digite a chave e o valor do
+        plano, e escreva o nome da sua igreja na descrição do pagamento.
+      </p>
       <p className="muted">
         Depois de pagar, envie o comprovante para {PIX_COMPROVANTE_EMAIL} com o
         nome da igreja, para liberarmos o painel completo.
