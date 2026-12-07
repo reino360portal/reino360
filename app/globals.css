@@ -174,7 +174,7 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
    página inicial. O prompt nativo nem sempre aparece (WhatsApp, Instagram,
    TikTok, iPhone, aviso dispensado) — por isso o botão abre um painel com
    o passo a passo quando o prompt não está disponível. */
-.install-card { display: flex; flex-direction: column; gap: 0.55rem; background: linear-gradient(180deg, #16235c, #0a1030); border: 3px solid #f5c542; border-radius: 16px; padding: 0.85rem 0.95rem; margin: 1.1rem 0.4rem; box-shadow: 0 0 22px rgba(245, 197, 66, 0.35), 0 8px 24px rgba(0, 0, 0, 0.45); }
+.install-card { display: flex; flex-direction: column; gap: 0.55rem; background: linear-gradient(180deg, #16235c, #0a1030); border: 3px solid #f5c542; border-radius: 16px; padding: 0.85rem 0.95rem; margin: 1.1rem 0.4rem 0.3rem; box-shadow: 0 0 22px rgba(245, 197, 66, 0.35), 0 8px 24px rgba(0, 0, 0, 0.45); }
 .install-linha-topo { display: flex; align-items: center; gap: 0.8rem; }
 .install-card img { width: 84px; height: 84px; border-radius: 18px; border: 2px solid #f5c542; flex-shrink: 0; }
 .install-divisor { width: 2px; align-self: stretch; background: linear-gradient(180deg, rgba(245, 197, 66, 0), #f5c542 25%, #f5c542 75%, rgba(245, 197, 66, 0)); }
@@ -187,7 +187,7 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .install-baixar { display: flex; align-items: center; justify-content: center; gap: 0.7rem; width: 100%; background: linear-gradient(180deg, #22b14b, #0d7a2e); border: 2px solid #f5c542; border-radius: 999px; color: #fff; font-weight: 800; font-size: 1.05rem; padding: 0.65rem 1rem; cursor: pointer; box-shadow: 0 0 14px rgba(245, 197, 66, 0.35); }
 .install-baixar:disabled { cursor: default; }
 .install-baixar-divisor { width: 2px; height: 1.25em; background: rgba(255, 255, 255, 0.65); }
-@media (max-width: 560px) { .install-card { padding: 0.75rem 0.8rem; margin: 1rem 0.35rem; } .install-card img { width: 70px; height: 70px; border-radius: 15px; } .install-card h2 { font-size: 0.92rem; } .install-logo-texto { font-size: 1.5rem; } .install-card .install-desc { font-size: 0.87rem; } .install-baixar { font-size: 0.98rem; padding: 0.6rem 0.8rem; } }
+@media (max-width: 560px) { .install-card { padding: 0.75rem 0.8rem; margin: 1rem 0.35rem 0.25rem; } .install-card img { width: 70px; height: 70px; border-radius: 15px; } .install-card h2 { font-size: 0.92rem; } .install-logo-texto { font-size: 1.5rem; } .install-card .install-desc { font-size: 0.87rem; } .install-baixar { font-size: 0.98rem; padding: 0.6rem 0.8rem; } }
 
 /* Mini-player da TV na página inicial: vídeo tocando (sem som) ao lado
    do texto. No celular o vídeo fica em cima e o texto embaixo. */

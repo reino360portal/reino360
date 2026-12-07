@@ -12,8 +12,8 @@ export default async function UltimasNoticias() {
     .slice(0, 3);
   if (news.length === 0) return null;
   return (
-    <section aria-label="Últimas notícias" style={{ margin: '18px 0 6px' }}>
-      <h2>📰 Últimas Notícias</h2>
+    <section aria-label="Últimas notícias" style={{ margin: '2px 0 6px' }}>
+      <h2 style={{ margin: '0 0 8px' }}>📰 Últimas Notícias</h2>
       <div className="grid">
         {news.map((n) => (
           <div className="card" key={n.id}>
