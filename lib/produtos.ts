@@ -801,6 +801,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 1000 Folhetos Evangélicos para Distribuição',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fGpjmYwyG-AGT27/',
+    preco: 'R$ 29,00',
     imagem: IMG('1ca1bfef645047ffa68b80e433e47df8'),
   },
   {
@@ -808,6 +809,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Folhetos para Evangelização — Kit 100 Unidades (NTLH)',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fGsMxkt4t-rXQ0b/',
+    precoAntigo: 'R$ 29,99',
+    preco: 'R$ 10,99',
     imagem: IMG('6ce0a1127abd45fbb4d94c226b28ea23'),
   },
   {
@@ -815,6 +818,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeira Leão das Nações — Dupla Face',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fG32BnbwA-YTgj6/',
+    precoAntigo: 'R$ 140,00',
+    preco: 'R$ 119,50',
     imagem: IMG('b52e50836afc448a8fac0c63a1c2c29d'),
   },
   {
@@ -822,6 +827,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeira Países do Mundo Missões — 1,50 x 1,00 m',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftep5WQ87-7EDwA/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 69,90',
     imagem: IMG('8d82ad5b4ed94ffa9a51f89721486f9b'),
   },
   {
@@ -829,6 +836,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeirinhas Festa das Nações — 10 Metros, 32 Bandeiras',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fteCesM7G-e5Stf/',
+    precoAntigo: 'R$ 39,99',
+    preco: 'R$ 37,90',
     imagem: IMG('abd30a023bb648ec870070764b55749d'),
   },
   {
@@ -836,6 +845,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeira das Nações',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftFT8S7hg-WZNaX/',
+    precoAntigo: 'R$ 190,00',
+    preco: 'R$ 170,00',
     imagem: IMG('f10e3ccb5840449fa655e9217517d270'),
   },
   {
@@ -843,6 +854,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeira Nações do Mundo — 1,50 x 0,90 m Dupla Face',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftjxoojht-o6TRf/',
+    preco: 'R$ 30,91',
     imagem: IMG('44668f588bc046e1ad99159c8c989f4c'),
   },
   {
@@ -850,6 +862,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeira de Israel — 1,50 x 0,90 m Oxford',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftkjc9eKG-6tIO6/',
+    preco: 'R$ 39,99',
     imagem: IMG('328078c70d674625a12848db1f1fe554'),
   },
   {
@@ -857,6 +870,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeira Israel e Brasil — 1,50 x 1,00 m Missões',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftAhfwLam-iVY1M/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 69,90',
     imagem: IMG('d0bd4aaded3f4e40be1323e4b0aa415d'),
   },
   {
@@ -864,6 +879,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Faixa de Bandeiras 100 Países — 30 Metros',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftfALJMgV-D7ltX/',
+    precoAntigo: 'R$ 129,76',
+    preco: 'R$ 109,76',
     imagem: IMG('4e877fa61aad4340993322a839afe6c2'),
   },
   {
@@ -871,6 +888,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Óleo para Unção Acácia — 500 ml',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftmSypS7Q-ISEGH/',
+    precoAntigo: 'R$ 29,90',
+    preco: 'R$ 28,40',
     imagem: IMG('6ef9a73934b74f83b3b5215ff76b44bb'),
   },
   {
@@ -878,6 +897,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Óleo para Unção Bálsamo — 1 Litro',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftXLoVVrh-qVlAJ/',
+    precoAntigo: 'R$ 52,90',
+    preco: 'R$ 30,26',
     imagem: IMG('7abb9465688b480b90909c5c0e21d909'),
   },
   {
@@ -885,6 +906,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Óleo Micozen para Unhas e Cutículas — 30 ml',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ft4G3G5L1-o1s1O/',
+    precoAntigo: 'R$ 52,90',
+    preco: 'R$ 29,90',
     imagem: IMG('518a792967fe4aadadba677ce31ffbcd'),
   },
   {
@@ -892,6 +915,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Óleo de Unção Mirra — 1 Litro',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftGreMdyW-SGNsE/',
+    precoAntigo: 'R$ 45,00',
+    preco: 'R$ 27,00',
     imagem: IMG('76c499ada59d42909c9a538de6204849'),
   },
   {
@@ -899,6 +924,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 3 Óleos de Unção 500 ml — Mirra, Bálsamo e Acácia',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ft7P3tvkR-IYbpI/',
+    precoAntigo: 'R$ 94,50',
+    preco: 'R$ 74,50',
     imagem: IMG('295bb7a1b505440a8f4c42b8c3d37ad0'),
   },
   {
@@ -906,6 +933,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit com 10 Botijas de Óleo de Unção',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftTnPEyt4-Z0MSs/',
+    preco: 'R$ 12,90',
     imagem: IMG('505362fb558a48338fca6dacb87cda1d'),
   },
   {
@@ -913,6 +941,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Óleo para Unção — 1 Litro',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftTPTwtsP-qa3Uy/',
+    preco: 'R$ 34,90',
     imagem: IMG('ff674ec8b3d34dd4bf651c31a918f057'),
   },
   {
@@ -920,6 +949,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Óleo de Unção Mirra 1 Litro + 200 Botijas de 5 ml',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95ftoyVLg7n-ajeQc/',
+    precoAntigo: 'R$ 89,99',
+    preco: 'R$ 65,49',
     imagem: IMG('5e0e5046b5e64ee0bce23c4c2133e9f1'),
   },
   {
@@ -927,6 +958,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 4 Óleos de Unção 30 ml — Mirra, Nardo, Acácia e Bálsamo',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fneKS2or7-GmvYr/',
+    precoAntigo: 'R$ 24,90',
+    preco: 'R$ 23,66',
     imagem: IMG('874289ba0b9c4bef99b6f6a0561401e7'),
   },
   {
@@ -934,6 +967,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 5 Óleos de Unção 500 ml Variados + Dosador',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fnNmGrb6r-0R1Kw/',
+    precoAntigo: 'R$ 129,90',
+    preco: 'R$ 109,90',
     imagem: IMG('73e5bff2fc5444119bec1802c9cb90bb'),
   },
   {
@@ -941,6 +976,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Óleo do Bom Samaritano Roll-on — 10 ml',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fnjRq525F-jV3yy/',
+    precoAntigo: 'R$ 40,45',
+    preco: 'R$ 24,27',
     imagem: IMG('94754dd5e7884e7b8361ded81a1a3265'),
   },
   {
@@ -955,6 +992,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Menorá Judaica 7 Braços Dourada — 25 cm',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fnf1r8JLH-MYjjf/',
+    precoAntigo: 'R$ 62,90',
+    preco: 'R$ 42,90',
     imagem: IMG('a3c89653c6974074bb15f4541aa1280b'),
   },
   {
@@ -962,6 +1001,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 5 Castiçais de Alumínio Prata para Altar',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fna6J8AWQ-XKiZF/',
+    preco: 'R$ 38,99',
     imagem: IMG('ea582a9eaa5242b4a7419cc04ba250ac'),
   },
   {
@@ -977,6 +1017,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeja de Santa Ceia Alumínio — 56 Cálices',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fngew8syG-U82vT/',
+    precoAntigo: 'R$ 72,70',
+    preco: 'R$ 52,70',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/438a0987e95a45b98e420db06468166f~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -985,6 +1027,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Bandeja Santa Ceia — 34 Cálices + Bandeja de Pão',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fnqTbESjC-YKM6L/',
+    precoAntigo: 'R$ 84,90',
+    preco: 'R$ 64,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/35e0f4987924464d8c73649cb433f7f6~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -993,6 +1037,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeja Santa Ceia Dourada Premium — 56 Cálices',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fntCYH3sT-vXegz/',
+    precoAntigo: 'R$ 160,00',
+    preco: 'R$ 140,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6ab8072f861b4e6aa9115954e3a31091~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1001,6 +1047,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bandeja para Cálices Acrílica — Em Memória de Mim',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fnWaGnU1X-8PAFL/',
+    precoAntigo: 'R$ 149,80',
+    preco: 'R$ 129,80',
     imagem: IMG('a309fe9970cb4b39b12794d1bbd4430e'),
   },
   {
@@ -1008,6 +1056,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Decoração Santa Ceia Completo — Pão, Uvas, Taças e Bandeja',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fnTcYU6LR-cfp8d/',
+    precoAntigo: 'R$ 129,90',
+    preco: 'R$ 109,90',
     imagem: IMG('ca333400d66e469fa57f948352d05fd4'),
   },
   {
