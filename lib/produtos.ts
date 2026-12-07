@@ -3770,6 +3770,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino 4/4 com Arco de Madeira e Estojo Luxo (outro vendedor)',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSxeUCXWD-db74g/',
+    preco: 'R$ 265,10',
     imagem: IMG('b03af02fc22f4086ada849bd79f60fd3'),
   },
   {
@@ -3777,6 +3778,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Artesanal Fundo Bipartido Branco Inacabado 4/4',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSqB2oa27-nwVY9/',
+    precoAntigo: 'R$ 1.087,00',
+    preco: 'R$ 1.067,00',
     imagem: IMG('ac4f210b34914090a5647e382b3ae8b7'),
   },
   {
@@ -3784,6 +3787,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Elétrico 4/4 Brazolim Auro Lys Amarelo Ajustado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSqLALyry-sHGwg/',
+    precoAntigo: 'R$ 3.800,00',
+    preco: 'R$ 3.590,00',
     imagem: IMG('38058dfe91bf428ab598c009e3e2689d'),
   },
   {
@@ -3791,6 +3796,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Orquezz 4/4 Laminado Rajado Z-110B Boxwood',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSptVFavT-HwEkq/',
+    precoAntigo: 'R$ 737,00',
+    preco: 'R$ 680,15',
     imagem: IMG('7ec9e69bf3234df68c421ebeb9067686'),
   },
   {
@@ -3798,6 +3805,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Sanfona Foliare para Iniciantes 41 Teclas e 120 Baixos',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSK6qMy38-l5N3z/',
+    precoAntigo: 'R$ 7.000,00',
+    preco: 'R$ 6.980,00',
     imagem: IMG('46b9bad069e14ef68014fff42a67d908'),
   },
   {
@@ -3805,13 +3814,17 @@ export const PRODUTOS: Produto[] = [
     nome: 'Clarinete Si Bemol 17 Chaves Vedo com Estojo Luxo Preto',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAJmAa22c-LNDp3/',
+    precoAntigo: 'R$ 799,00',
+    preco: 'R$ 779,00',
     imagem: IMG('835cb58ec5d340c9885fb3c9639a938a'),
   },
   {
     id: 'harpa-crista-grande-preta',
     nome: 'Harpa Cristã com Música Grande Preta',
-    categoria: 'Eletrônicos',
+    categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95xAdLXYBbo-mTsJH/',
+    precoAntigo: 'R$ 129,90',
+    preco: 'R$ 82,62',
     imagem: IMG('6e1c39c58df841a985bba78babec0e24'),
   },
   {
@@ -3819,6 +3832,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Saxofone Alto Hofma by Eagle HSA400 com Estojo Luxo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAN5443ey-MlsrU/',
+    precoAntigo: 'R$ 2.890,00',
+    preco: 'R$ 2.870,00',
     imagem: IMG('117c46d774ca44159109c6507f4a79e6'),
   },
   {
@@ -3826,6 +3841,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Saxofone Alto Custom Laqueado Mi Bemol com Case Dourado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xA2CKj8Kn-ZyIKe/',
+    precoAntigo: 'R$ 1.526,00',
+    preco: 'R$ 1.263,50',
     imagem: IMG('c1a1c6628de34a38b7321579935f0e63'),
   },
   {
@@ -3833,6 +3850,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Saxofone Alto Dourado Laqueado Completo com Estojo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAhy4gRRe-5d2Dr/',
+    precoAntigo: 'R$ 2.999,99',
+    preco: 'R$ 1.479,49',
     imagem: IMG('bd2b4440cb404a3d808bd0910caf99a9'),
   },
   {
@@ -3840,6 +3859,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gaita Profissional Dupla Hering Seductora 7980 — 80 Vozes',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xADhdhE7v-CaMAx/',
+    precoAntigo: 'R$ 409,90',
+    preco: 'R$ 389,90',
     imagem: IMG('9440a6459355440ba93498dba887ce88'),
   },
   {
@@ -3847,6 +3868,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gaita de Boca Profissional Hohner Hot Metal',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAUtTFY2u-rXtQs/',
+    precoAntigo: 'R$ 299,99',
+    preco: 'R$ 279,99',
     imagem: IMG('4650ee535ea2476b8689b4bab03f5af4'),
   },
   {
@@ -3854,6 +3877,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gaita Cromática Easttop Performer EMP12 48 Vozes com Case',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xADtuejjQ-Mjf0W/',
+    precoAntigo: 'R$ 1.705,90',
+    preco: 'R$ 1.685,90',
     imagem: IMG('130dcb74bb504ae2a6e4c19a2916a97b'),
   },
   {
@@ -3861,6 +3886,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gaita Cromática Easttop T1664 Dó 64 Vozes com Case',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAa4w6YQc-lR8zw/',
+    precoAntigo: 'R$ 1.035,90',
+    preco: 'R$ 1.015,90',
     imagem: IMG('6e22206e798940b595c05a234cbc9c17'),
   },
   {
@@ -3868,6 +3895,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gaita Hering Super GIG 20 Diatônica em Dó',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAuRLHRGk-nbV9f/',
+    precoAntigo: 'R$ 335,41',
+    preco: 'R$ 305,41',
     imagem: IMG('dc5cf0572f764dbba7378fdee5438983'),
   },
   {
@@ -3875,6 +3904,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Guitarra Ibanez Joe Satriani JS140M Soda Blue',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAu7sEAXp-YiGbf/',
+    precoAntigo: 'R$ 9.999,90',
+    preco: 'R$ 9.979,90',
     imagem: IMG('378333c297f142f09df9c99ae90834a8'),
   },
   {
@@ -3882,6 +3913,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Guitarra Seizi Fun Musashi Desert Gold Sparkle',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xACBmb3fK-EgOTu/',
+    precoAntigo: 'R$ 1.849,90',
+    preco: 'R$ 1.729,90',
     imagem: IMG('3c0668a3ea2f40f4bf7842af35819d3e'),
   },
   {
@@ -3889,6 +3922,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Elixir Nanoweb 010-047 para Violão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAqEEr3EK-ys7gm/',
+    precoAntigo: 'R$ 189,00',
+    preco: 'R$ 169,00',
     imagem: IMG('0e1d29966f214272bb7397e960f506de'),
   },
   {
@@ -3896,6 +3931,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento D\'Addario EZ910-B 011 Violão Aço + Corda Extra',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAXqYpava-PFpQO/',
+    precoAntigo: 'R$ 65,00',
+    preco: 'R$ 35,90',
     imagem: IMG('4393c38a8cc1430598864370700c48df'),
   },
   {
@@ -3903,6 +3940,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Violão Aço .011 Full Pack Groove',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAs3NTXHW-9vvcY/',
+    precoAntigo: 'R$ 34,90',
+    preco: 'R$ 34,40',
     imagem: IMG('f5e5bc86a3aa46be8038f3d5f43b8276'),
   },
   {
@@ -3910,6 +3949,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Augustine Classic Red Violão Nylon',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAn7XdNF4-5bthF/',
+    precoAntigo: 'R$ 173,99',
+    preco: 'R$ 143,79',
     imagem: IMG('d5af68594e1a4ebca48ef957c3df091b'),
   },
   {
@@ -3917,6 +3958,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Elixir 011 Bronze 80/20 para Violão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAWGwkr1A-ntIg8/',
+    precoAntigo: 'R$ 64,90',
+    preco: 'R$ 32,16',
     imagem: IMG('df833bbbb7724941ba3704f99fd1451b'),
   },
   {
@@ -3924,6 +3967,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Giannini GESPW .011 Bronze com 2 Palhetas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xA7ABsvfu-NosmV/',
+    preco: 'R$ 33,90',
     imagem: IMG('664f6b4e1dc84d82a6df2f0606344e8b'),
   },
   {
@@ -3931,6 +3975,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento D\'Addario EZ910-B 011 Original (outro vendedor)',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xATcG2vMf-w9LCb/',
+    precoAntigo: 'R$ 74,98',
+    preco: 'R$ 33,67',
     imagem: IMG('3d853b3e43c74d61bffbaee84a99a252'),
   },
   {
@@ -3938,6 +3984,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento D\'Addario Pro Arte EJ46 Nylon',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xAwrSfobv-wg98m/',
+    precoAntigo: 'R$ 149,00',
+    preco: 'R$ 91,75',
     imagem: IMG('4a56ac61ce664c288358b535f698d61e'),
   },
   {
@@ -3945,6 +3993,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento D\'Addario EJ13-B .011 Bronze + 2 Palhetas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDed1v56j-CmarX/',
+    precoAntigo: 'R$ 83,90',
+    preco: 'R$ 63,90',
     imagem: IMG('705a5c77f2e54bdb8d7009f8a9c2fff8'),
   },
   {
@@ -3952,6 +4002,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Giannini Acústico Violão Aço Bronze 65/35',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDe898GFK-RjFGY/',
+    precoAntigo: 'R$ 40,00',
+    preco: 'R$ 33,44',
     imagem: IMG('814f842812204a8296ac0eed36d8ed30'),
   },
   {
@@ -3959,6 +4011,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 12 Encordoamentos Guitarra SG .011-.049 Níquel',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDLS1w7Yb-Ea2YC/',
+    precoAntigo: 'R$ 491,50',
+    preco: 'R$ 299,48',
     imagem: IMG('0d7182e9c6214508930b155cc63a3956'),
   },
   {
@@ -3966,6 +4020,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 12 Encordoamentos Guitarra .010 São Gonçalo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDLxNm1nE-NMoU4/',
+    precoAntigo: 'R$ 216,46',
+    preco: 'R$ 120,70',
     imagem: IMG('e8bf2d131fe2431a972371197731be12'),
   },
   {
@@ -3973,6 +4029,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Guitarra NIG .009 N63 + 2 Palhetas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xD6U2R3KL-lQx06/',
+    preco: 'R$ 37,00',
     imagem: IMG('ebf6fdde7b404a0c985bc9cc014c9d26'),
   },
   {
