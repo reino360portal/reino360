@@ -3499,6 +3499,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Aço Eletroacústico Giannini Performance GSF-1D CEQ',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBhSoAL2M-HDtzA/',
+    precoAntigo: 'R$ 750,00',
+    preco: 'R$ 659,99',
     imagem: IMG('7d3338b3fa1942d18ca6b1094c74bf6c'),
   },
   {
@@ -3506,6 +3508,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Eletroacústico Sonn SNV41 Cherry + Suporte de Chão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xB6xgMxnN-Ahx2a/',
+    precoAntigo: 'R$ 1.159,00',
+    preco: 'R$ 735,90',
     imagem: IMG('1b1a7c1d8dac46ef97af7688e9ba1ec6'),
   },
   {
@@ -3513,6 +3517,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Tagima Folk Metropolis Bluetooth com Efeito Ambiência',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBUfQMxeN-HAHgr/',
+    precoAntigo: 'R$ 2.699,90',
+    preco: 'R$ 2.679,90',
     imagem: IMG('e5323efcdb7b4116ac4a213c1bd08261'),
   },
   {
@@ -3520,6 +3526,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Tagima Vegas Nylon All Sapele Grand Auditorium',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBf5ejRya-IyuvH/',
+    precoAntigo: 'R$ 1.219,99',
+    preco: 'R$ 1.138,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b767a08eaf764405bd1fd92a53068293~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3528,6 +3536,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Completo com Capotraste Profissional — 72 Peças',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBfuoTn8d-8tJe2/',
+    precoAntigo: 'R$ 89,00',
+    preco: 'R$ 35,00',
     imagem: IMG('de4ed8c43ba84ea7b584760bd34c1d8e'),
   },
   {
@@ -3535,6 +3545,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Takamine GD93CE Folk Elétrico Natural',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBmXeYxVp-gHC7h/',
+    precoAntigo: 'R$ 5.241,00',
+    preco: 'R$ 5.221,00',
     imagem: IMG('0a7c36da7e094d09adb1951bf886737c'),
   },
   {
@@ -3542,6 +3554,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Strinberg SD-201HC Folk Elétrico Natural com Capa',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBum1frEo-x5cty/',
+    precoAntigo: 'R$ 1.789,99',
+    preco: 'R$ 1.769,49',
     imagem: IMG('af1b397d9e8d43c29f283d33b0d9789b'),
   },
   {
@@ -3549,6 +3563,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Nylon Eletroacústico Giannini Roadman GRMN Preto',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBQoN3LA7-4gK0D/',
+    precoAntigo: 'R$ 2.000,00',
+    preco: 'R$ 1.529,99',
     imagem: IMG('721624d5fb404e58bdf914ed71a347d9'),
   },
   {
@@ -3556,6 +3572,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Completo com Capotraste — 72 Peças (outro vendedor)',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBXymB57F-uvJsj/',
+    precoAntigo: 'R$ 999,99',
+    preco: 'R$ 979,99',
     imagem: IMG('4eca26fa434549088b185a61f653cb10'),
   },
   {
@@ -3563,6 +3581,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Completo com Capotraste — 72 Peças (outro vendedor)',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBq2v8nX7-6ddHm/',
+    precoAntigo: 'R$ 199,99',
+    preco: 'R$ 179,99',
     imagem: IMG('eb92cb998bbd4e2392c31052fc722b05'),
   },
   {
@@ -3570,6 +3590,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Completo com Capotraste — 72 Peças (outro vendedor)',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBbotor9c-bwJmU/',
+    precoAntigo: 'R$ 89,00',
+    preco: 'R$ 35,00',
     imagem: IMG('de4ed8c43ba84ea7b584760bd34c1d8e'),
   },
   {
@@ -3577,6 +3599,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Contrabaixo Elétrico Tagima Millenium 5 Cordas Ativo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBGYA9wsJ-CFs8F/',
+    precoAntigo: 'R$ 2.149,00',
+    preco: 'R$ 2.129,00',
     imagem: IMG('241299ed5e8c41f887eca15382e2796f'),
   },
   {
@@ -3584,6 +3608,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Eletroacústico NEXA 38" para Iniciantes Completo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBnFsqRC2-d1qko/',
+    precoAntigo: 'R$ 720,00',
+    preco: 'R$ 407,50',
     imagem: IMG('cc17ee4e76cf40d9abc718914a4cdb0b'),
   },
   {
@@ -3591,6 +3617,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Eletroacústico Folk 41" Cutaway Honeyburst com Capa',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBW463P27-kZ6Zb/',
+    precoAntigo: 'R$ 1.390,90',
+    preco: 'R$ 1.170,40',
     imagem: IMG('a32b847f3cfb4b2db6e535b08929c858'),
   },
   {
@@ -3598,6 +3626,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violão Vogga VCA103N Natural com Capa e Afinador',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBv8jHhkr-0pEMg/',
+    precoAntigo: 'R$ 499,90',
+    preco: 'R$ 479,90',
     imagem: IMG('acadbdfb5e964d60afbb5415b9317a43'),
   },
   {
@@ -3605,6 +3635,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Acústico MXT QAG41 Natural Fosco',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBwrtmp3U-4mtcu/',
+    precoAntigo: 'R$ 650,00',
+    preco: 'R$ 619,50',
     imagem: IMG('8f439c573fc748fbab47ebe7741205cf'),
   },
   {
@@ -3612,6 +3644,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violão Eletroacústico Strinberg London LE-30C Folk Aço',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xBoa5qoho-yYQ5G/',
+    precoAntigo: 'R$ 1.280,00',
+    preco: 'R$ 1.260,00',
     imagem: IMG('6b65ea7885214c99b67945d390fb1eb5'),
   },
   {
@@ -3619,6 +3653,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violino Iniciante com Espaleira e Adesivo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSN4rAJBh-jFBCB/',
+    precoAntigo: 'R$ 867,00',
+    preco: 'R$ 847,00',
     imagem: IMG('1b25f8c5493349b0b8b61d5ce0abf560'),
   },
   {
@@ -3626,6 +3662,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Acústico 4/4 Scarlett SCV F44 Envelhecido',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSLj8Pu5h-sgK44/',
+    precoAntigo: 'R$ 479,00',
+    preco: 'R$ 459,00',
     imagem: IMG('3b857774791541c5a8fee024052222a5'),
   },
   {
@@ -3633,6 +3671,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violino Intermediário com Arco e Corda Semi-Pro',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSYvDWJ6R-bPJFm/',
+    precoAntigo: 'R$ 2.107,00',
+    preco: 'R$ 2.087,00',
     imagem: IMG('2aa2a30d298c468ba91521329184ae6f'),
   },
   {
@@ -3640,6 +3680,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Violino Intermediário com Espaleira e Cordas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xS2wEjCEs-DHdCr/',
+    precoAntigo: 'R$ 1.687,00',
+    preco: 'R$ 1.667,00',
     imagem: IMG('8d614d16375f4dab9d8f90d10a409c1a'),
   },
   {
@@ -3647,6 +3689,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino para Iniciantes Alta Qualidade com Cavalete',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xShLSonYo-oeD2U/',
+    precoAntigo: 'R$ 339,99',
+    preco: 'R$ 270,69',
     imagem: IMG('f89e575967a549a585259e4b1ae749d8'),
   },
   {
@@ -3654,6 +3698,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Alan AL 1410 4/4 com Case, Arco e Breu',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSr7PXV7S-N8RwX/',
+    precoAntigo: 'R$ 307,00',
+    preco: 'R$ 287,00',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e129249f0421475fa0362fd87e67f351~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -3661,6 +3707,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Cópia Amati de Alta Qualidade',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSArqsgky-794xO/',
+    precoAntigo: 'R$ 5.500,00',
+    preco: 'R$ 5.480,00',
     imagem: IMG('458e2cced11243ca9acb32e5a5d4ad3d'),
   },
   {
@@ -3668,6 +3716,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino 4/4 com Arco de Madeira e Estojo Luxo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSUd8a22E-5bXnW/',
+    precoAntigo: 'R$ 395,00',
+    preco: 'R$ 369,00',
     imagem: IMG('fac662f7e2344f149f0790a307d3fe46'),
   },
   {
@@ -3675,6 +3725,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Di Pietro Professionale SVM102 4/4',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSfwPDR1S-OZxjh/',
+    precoAntigo: 'R$ 2.087,30',
+    preco: 'R$ 1.367,90',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8b7352b63e17443dbc47d93511028cd2~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -3682,6 +3734,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Jogo de Cordas Paganini PE980 para Violino — 4 Cordas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSPyhaNhA-WUWgd/',
+    precoAntigo: 'R$ 56,99',
+    preco: 'R$ 36,99',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/5ae477d2113b4067a2ec379fedb47309~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -3689,6 +3743,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Elétrico 4/4 Orquezz Órion Nebula Completo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSu8uDpM6-aWJL7/',
+    precoAntigo: 'R$ 2.437,00',
+    preco: 'R$ 2.295,15',
     imagem: IMG('c16a40899bcd4c21866622070c5de000'),
   },
   {
@@ -3696,6 +3752,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Eagle VK-644 Ajustado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSHr6pEVG-ao7Oj/',
+    precoAntigo: 'R$ 2.805,90',
+    preco: 'R$ 2.785,90',
     imagem: IMG('809bcf79520b43aa8bccc517d5e39944'),
   },
   {
@@ -3703,6 +3761,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Violino Feito à Mão Bipartido 4/4 Z-400P Verniz a Óleo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xSHR5KDgY-1v2Pw/',
+    precoAntigo: 'R$ 3.187,00',
+    preco: 'R$ 3.007,65',
     imagem: IMG('974b5f32d46148b79182a5b069e00e3a'),
   },
   {
