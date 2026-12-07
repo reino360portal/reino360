@@ -3424,4 +3424,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xSArqsgky-794xO/',
     imagem: IMG('458e2cced11243ca9acb32e5a5d4ad3d'),
   },
+  {
+    id: 'violino-44-estojo-luxo',
+    nome: 'Violino 4/4 com Arco de Madeira e Estojo Luxo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSUd8a22E-5bXnW/',
+    imagem: IMG('fac662f7e2344f149f0790a307d3fe46'),
+  },
+  {
+    id: 'violino-di-pietro-svm102',
+    nome: 'Violino Di Pietro Professionale SVM102 4/4',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSfwPDR1S-OZxjh/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8b7352b63e17443dbc47d93511028cd2~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'cordas-paganini-pe980-violino',
+    nome: 'Jogo de Cordas Paganini PE980 para Violino — 4 Cordas',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSPyhaNhA-WUWgd/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/5ae477d2113b4067a2ec379fedb47309~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
