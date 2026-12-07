@@ -2893,4 +2893,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xruFdP8WN-QxURZ/',
     imagem: IMG('a9d020b68a784117846540d0e593224c'),
   },
+  {
+    id: 'estante-partitura-desmontavel-dreamer',
+    nome: 'Estante de Partitura Desmontável Dreamer',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrCxyhdKX-pgLTe/',
+    imagem: IMG('3935162fbca34555ae3b55e8b42899df'),
+  },
+  {
+    id: 'estante-suporte-caixa-bateria-cromada',
+    nome: 'Estante Suporte para Caixa de Bateria Cromada Reforçada',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrVFgnEjY-0g0Mh/',
+    imagem: IMG('9ed8a6b074a2437ab2bfb4b960f257dc'),
+  },
 ];
