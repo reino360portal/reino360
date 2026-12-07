@@ -3627,4 +3627,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xA7ABsvfu-NosmV/',
     imagem: IMG('664f6b4e1dc84d82a6df2f0606344e8b'),
   },
+  {
+    id: 'encordoamento-daddario-ez910b-b',
+    nome: 'Encordoamento D\'Addario EZ910-B 011 Original (outro vendedor)',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xATcG2vMf-w9LCb/',
+    imagem: IMG('3d853b3e43c74d61bffbaee84a99a252'),
+  },
+  {
+    id: 'encordoamento-daddario-proarte-ej46',
+    nome: 'Encordoamento D\'Addario Pro Arte EJ46 Nylon',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAwrSfobv-wg98m/',
+    imagem: IMG('4a56ac61ce664c288358b535f698d61e'),
+  },
+  {
+    id: 'encordoamento-daddario-ej13b-palhetas',
+    nome: 'Encordoamento D\'Addario EJ13-B .011 Bronze + 2 Palhetas',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDed1v56j-CmarX/',
+    imagem: IMG('705a5c77f2e54bdb8d7009f8a9c2fff8'),
+  },
 ];
