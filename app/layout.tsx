@@ -64,22 +64,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             REINO<span>360</span>
           </Link>
           <nav>
-            <Link href="/">Início</Link>
-            <Link href="/igrejas">Igrejas</Link>
-            <Link href="/tv">TV</Link>
-            <Link href="/radio">Rádio</Link>
-            <Link href="/podcast">Podcast</Link>
-            <Link href="/estudos">Estudos</Link>
-            <Link href="/noticias">Notícias</Link>
-            <Link href="/artigos">Artigos</Link>
-            <Link href="/produtos">Produtos</Link>
-            <Link href="/livro">Livro</Link>
-            <Link href="/anuncios">Anúncios</Link>
-            <Link href="/aconselhamento">Aconselhamento</Link>
-            <Link href="/chat">Chat da comunidade</Link>
-            <Link href="/cadastrar-igreja">Criar página da igreja</Link>
-            <Link href="/painel">Painel da igreja</Link>
-            <Link href="/entrar">Entrar</Link>
+            <Link href="/">🏠 Início</Link>
+            <Link href="/igrejas">⛪ Igrejas</Link>
+            <Link href="/tv">📺 TV</Link>
+            <Link href="/radio">📻 Rádio</Link>
+            <Link href="/podcast">🎙️ Podcast</Link>
+            <Link href="/estudos">📖 Estudos</Link>
+            <Link href="/noticias">📰 Notícias</Link>
+            <Link href="/artigos">✍️ Artigos</Link>
+            <Link href="/produtos">🛍️ Produtos</Link>
+            <Link href="/livro">📚 Livro</Link>
+            <Link href="/anuncios">📣 Anúncios</Link>
+            <Link href="/aconselhamento">🤲 Aconselhamento</Link>
+            <Link href="/chat">💬 Chat da comunidade</Link>
+            <Link className="nav-cta" href="/cadastrar-igreja">✨ Criar página da igreja</Link>
+            <Link className="nav-painel" href="/painel">🔑 Painel da igreja</Link>
+            <Link className="nav-entrar" href="/entrar">Entrar</Link>
           </nav>
           <InstallApp />
         </header>
