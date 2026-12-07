@@ -2434,6 +2434,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Teclado Piano em Z — Pedestal',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Prp5LQ8UV-dGyJs/',
+    precoAntigo: 'R$ 169,90',
+    preco: 'R$ 109,90',
     imagem: IMG('80cb6431cb57467c917bccb5f8fd7641'),
   },
   {
@@ -2441,6 +2443,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte para Teclado MIXER TCX-2000 Duplo em X',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrgL48HLw-bfkgj/',
+    precoAntigo: 'R$ 149,90',
+    preco: 'R$ 129,90',
     imagem: IMG('9e14937d6d654ff4aa56cb271bc4043e'),
   },
   {
@@ -2448,6 +2452,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte para Piano e Teclado Musical — Marina',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Prn4ytDse-YzDcI/',
+    precoAntigo: 'R$ 2.574,00',
+    preco: 'R$ 2.554,00',
     imagem: IMG('c75a8f962a1746c6a5546ff6a3014cbd'),
   },
   {
@@ -2455,6 +2461,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Banco Banqueta Thida para Piano e Teclado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrTHvofLa-EyY3J/',
+    precoAntigo: 'R$ 107,44',
+    preco: 'R$ 87,44',
     imagem: IMG('a907525cdc9041c8861ccc24556384c4'),
   },
   {
@@ -2462,6 +2470,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Púlpito de Acrílico com LED — Gravação de Jesus',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhefdP2na-2f4Ne/',
+    precoAntigo: 'R$ 699,00',
+    preco: 'R$ 609,10',
     imagem: IMG('595812be24304a619216eb0b56b12d3e'),
   },
   {
@@ -2469,6 +2479,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Púlpito de Metal Desmontável — Letras em Acrílico',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95Ph8LthkB6-lxvh9/',
+    precoAntigo: 'R$ 380,00',
+    preco: 'R$ 321,50',
     imagem: IMG('09c4a2aa473a4a46ab6c34e903e025ac'),
   },
   {
@@ -2476,6 +2488,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Púlpito Hillsong e Mesa Slim em Aço Inox e Acrílico',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhNBKyXTy-v4mjv/',
+    precoAntigo: 'R$ 1.997,70',
+    preco: 'R$ 1.977,70',
     imagem: IMG('2aad079b9db74d85ac05b43ace6e3cca'),
   },
   {
@@ -2483,6 +2497,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Púlpito em Acrílico com Gravação Jesus e LED',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhMKTL3q5-cagmy/',
+    precoAntigo: 'R$ 2.189,90',
+    preco: 'R$ 2.169,90',
     imagem: IMG('f138f6591b4f4eb9b29a6861c17b6955'),
   },
   {
@@ -2490,6 +2506,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Púlpito em Acrílico 8mm com Gravação e LED',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhBXw4tBs-jHtUg/',
+    precoAntigo: 'R$ 1.549,90',
+    preco: 'R$ 1.529,90',
     imagem: IMG('d9bc92a87e38456ba48a5e467026728b'),
   },
   {
@@ -2497,6 +2515,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa Púlpito Redonda 52cm Bistrô Eiffel',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhA1PyvNB-ksbFn/',
+    precoAntigo: 'R$ 399,49',
+    preco: 'R$ 367,51',
     imagem: IMG('39a8b095e3d54ee8a26135f71533d1c4'),
   },
   {
@@ -2504,6 +2524,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Púlpito de Ferro Reforçado + Mesinha — Acabamento Acrílico',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhaNHDPca-2hsNN/',
+    precoAntigo: 'R$ 480,00',
+    preco: 'R$ 420,00',
     imagem: IMG('74d417b847514986b183763650c33118'),
   },
   {
@@ -2511,6 +2533,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gazofilácio para Dízimos e Ofertas 35cm em MDF',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95Ph94PDk75-abNx2/',
+    precoAntigo: 'R$ 119,00',
+    preco: 'R$ 99,00',
     imagem: IMG('936e28d362cb49d5a031c3ae830d2607'),
   },
   {
@@ -2518,6 +2542,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gazofilácio Luxo para Dízimos e Ofertas — Urna',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhqwRbJx1-oxXXm/',
+    precoAntigo: 'R$ 117,90',
+    preco: 'R$ 97,90',
     imagem: IMG('007154872aaf4c78831ae6e5cf520252'),
   },
   {
@@ -2525,6 +2551,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Salvas com Cabo de Madeira — Coletas e Ofertas',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhT5UqEQ7-xKcRC/',
+    precoAntigo: 'R$ 44,90',
+    preco: 'R$ 26,94',
     imagem: IMG('149cfab9d124441e9072205297fe5326'),
   },
   {
@@ -2532,6 +2560,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Porta-Chaves CCB com 5 Ganchos em MDF',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PhwErDVaQ-hxuaq/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 29,85',
     imagem: IMG('170f89e946624cd4ad3d04fc1c9f563a'),
   },
   {
@@ -2539,6 +2569,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Arca da Aliança Grande 18cm — Hastes e Tampa Removíveis',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkdLDe5Kg-wefgo/',
+    precoAntigo: 'R$ 44,25',
+    preco: 'R$ 26,55',
     imagem: IMG('0e7a185685a447ce92e27449999cb35d'),
   },
   {
@@ -2546,6 +2578,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Candelabro Fé 16cm + Arca da Aliança 10cm',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkdGC5mTC-JmY5T/',
+    precoAntigo: 'R$ 48,50',
+    preco: 'R$ 29,10',
     imagem: IMG('3b96ff3740e64dfca134bd482c2f0bf9'),
   },
   {
@@ -2553,6 +2587,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Placa Dízimos e Ofertas em Acrílico — 2 Coríntios',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkLnRACde-Q7gsi/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 48,49',
     imagem: IMG('0bbc2a725cc248ef800a59aa52fd86c4'),
   },
   {
@@ -2560,6 +2596,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope de Dízimo Trigo — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkYTW7t7p-hiCun/',
+    precoAntigo: 'R$ 64,90',
+    preco: 'R$ 44,90',
     imagem: IMG('4c017e07cc034b10911139411b22690b'),
   },
   {
@@ -2567,6 +2605,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gazofilácio de Dízimos e Ofertas em MDF — Grande',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkjSqBA1f-JTUbp/',
+    precoAntigo: 'R$ 269,90',
+    preco: 'R$ 249,90',
     imagem: IMG('64c3eb07d528450db64b19635c3adf4b'),
   },
   {
@@ -2574,6 +2614,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Genuflexório em Madeira — Banco de Oração',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkS66uuks-K05GT/',
+    precoAntigo: 'R$ 465,25',
+    preco: 'R$ 421,99',
     imagem: IMG('43b3f880fb604a6b9c64acc3b84e475c'),
   },
   {
@@ -2581,6 +2623,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cofre Urna em MDF — Pedidos de Oração e Ofertas',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkBo5kcCQ-k3veF/',
+    preco: 'R$ 20,00',
     imagem: IMG('1c8514bfd10c49eb9e6dbfcbc30935bd'),
   },
   {
@@ -2588,6 +2631,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope de Dízimo Malaquias — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95Pk9TatFjx-FBFJ2/',
+    preco: 'R$ 22,90',
     imagem: IMG('61410e67b5ec48b5a03bd13d06683566'),
   },
   {
@@ -2595,6 +2639,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope de Dízimo Presente — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkxUJnmAP-EvGVP/',
+    preco: 'R$ 22,90',
     imagem: IMG('e78f5b5316be4c209d09c5afd064a461'),
   },
   {
@@ -2602,6 +2647,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelopes de Dízimos e Ofertas — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkCxBGfH6-ojuiW/',
+    preco: 'R$ 19,90',
     imagem: IMG('0e6abc5cbb93411cb661d87765feb72a'),
   },
   {
@@ -2609,6 +2655,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope de Primícias — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkbTqvpHy-R4oNT/',
+    preco: 'R$ 22,90',
     imagem: IMG('ba5814baaebd4b61b4e93bf52ecb1be7'),
   },
   {
@@ -2616,6 +2663,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope Voto do Aluguel — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkbmK2eVR-d6HNA/',
+    preco: 'R$ 22,90',
     imagem: IMG('e9986f566b9f421fa3a131552694b3ed'),
   },
   {
@@ -2623,6 +2671,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope de Dízimo Anual + Oferta — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95Pkt3eAdde-n7pOQ/',
+    preco: 'R$ 22,90',
     imagem: IMG('8d1be85992e448bdbb342d6755431157'),
   },
   {
@@ -2630,6 +2679,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope Dízimo e Oferta Leão Malaquias 3:10 — 50 Un.',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95Pktmwytf9-KSVsj/',
+    precoAntigo: 'R$ 64,90',
+    preco: 'R$ 44,90',
     imagem: IMG('156035a6b1104a5e9f0b238434ac7bac'),
   },
   {
@@ -2637,6 +2688,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope Colado Dízimo Anual Leão',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95Pk3tdfWLX-IrBod/',
+    preco: 'R$ 18,97',
     imagem: IMG('bc279e71767241248dd6af1977231dca'),
   },
   {
