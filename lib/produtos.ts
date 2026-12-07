@@ -536,6 +536,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Regata Oversized Jesus Is King',
     categoria: 'Moda Masculina Evangélica',
     link: 'https://vt.tiktok.com/ZS95fgs7mpnvk-lOuzt/',
+    precoAntigo: 'R$ 59,99',
+    preco: 'R$ 32,99',
     imagem: IMG('25402393446942a99ce36a67eb45deb0'),
   },
   {
@@ -543,6 +545,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Cristo Vive em Mim — Gálatas 2:20',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fgojmXK9C-KTx6T/',
+    precoAntigo: 'R$ 64,90',
+    preco: 'R$ 36,25',
     imagem: IMG('fd6615f05eb04a4fa1b943a3c58b1342'),
   },
   {
@@ -550,6 +554,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional Mulheres com Deus — 365 Dias de Fé',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95fgoXQsb4J-wzg8A/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 18,90',
     imagem: IMG('a1612ef7195b4ababa4b8eeb8c4c148a'),
   },
   {
@@ -557,6 +563,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conjunto Alfaiataria Modesta — Saia Longa e Blusa',
     categoria: 'Moda Feminina Evangélica',
     link: 'https://vt.tiktok.com/ZS95fpMMJ1aTd-NuzYW/',
+    precoAntigo: 'R$ 74,90',
+    preco: 'R$ 54,90',
     imagem: IMG('ee463922591348a2b668dcff6408237c'),
   },
   {
@@ -564,6 +572,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pote da Esperança com Versículos Bíblicos',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fpMTQk3Wq-mo2r5/',
+    precoAntigo: 'R$ 55,00',
+    preco: 'R$ 38,99',
     imagem: IMG('0b057e27ffe547e999d95e83d41304a0'),
   },
   {
@@ -571,6 +581,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 3 T-Shirt Feminina Cristã Fé — 100% Algodão',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fpqECppMc-vfuTs/',
+    precoAntigo: 'R$ 99,00',
+    preco: 'R$ 34,15',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/861cfa29d33d4957b16e560275069c59~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -579,6 +591,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 3 Camisetas Gospel Jesus Yeshua — Tua Graça Me Basta',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fppeEKhJt-gP36V/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 25,94',
     imagem: IMG('48b2cc60c8ac49d7bd0a4bda6b4a1389'),
   },
   {
@@ -586,6 +600,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Feminina Jesus Leão — 100% Algodão',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fpT3tLRa6-MuIsU/',
+    precoAntigo: 'R$ 59,90',
+    preco: 'R$ 26,90',
     imagem: IMG('26ad23e91bad4f2e80552f23a91847b1'),
   },
   {
@@ -593,6 +609,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Devocional Feminino Artesanal — Rotina com Deus em 5 Minutos',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95fpok4cvTL-DTf2u/',
+    precoAntigo: 'R$ 65,97',
+    preco: 'R$ 45,97',
     imagem: IMG('43051032f08748309fdba8c59ac33773'),
   },
   {
@@ -600,6 +618,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 10 Toalhinhas de Rosto com Versículos',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fs1C4vttb-YJYFc/',
+    precoAntigo: 'R$ 95,90',
+    preco: 'R$ 55,90',
     imagem: IMG('bbc76151c6374619b093563f09c3fd27'),
   },
   {
@@ -607,6 +627,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Feminina Eu e Deus — A Gente Dá Conta',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fsRYV8yfn-YS8i4/',
+    precoAntigo: 'R$ 99,99',
+    preco: 'R$ 29,99',
     imagem: IMG('2659fa3cdeb243bba7501d2dda2fa394'),
   },
   {
@@ -614,6 +636,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Decorativo Vaso Palavra Jesus',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fsNntJbUv-kt7yE/',
+    precoAntigo: 'R$ 29,90',
+    preco: 'R$ 11,77',
     imagem: IMG('20a760c28ddf4c2aa499b8b400e04b41'),
   },
   {
@@ -621,6 +645,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caderno Devocional Capa Dura — 160 Páginas',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95fs6SJAKhk-c0akA/',
+    preco: 'R$ 26,90',
     imagem: IMG('aff436ab21a74fb2a103f55a63fd8ff1'),
   },
   {
@@ -628,6 +653,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional 2027 Mulheres — Para Ler e Ouvir (QR Code)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95fsBb3uG5R-7GdlQ/',
+    precoAntigo: 'R$ 49,90',
+    preco: 'R$ 34,90',
     imagem: IMG('9d963d82a80c4763bdd3465402a09fc7'),
   },
   {
@@ -635,6 +662,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 10 Toalhinhas com Versículos — Presente Evangélico',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fsATGn2cR-GRdpu/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 47,42',
     imagem: IMG('fbb2071ef60f41ca81f75dca1e54759c'),
   },
   {
@@ -642,6 +671,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Premium Ele Nos Amou Primeiro — Plus Size',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fsfPQURUn-EPShd/',
+    precoAntigo: 'R$ 29,99',
+    preco: 'R$ 29,49',
     imagem: IMG('b246fd7df49b4cd59d3dce0ec7053799'),
   },
   {
@@ -649,6 +680,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Feminina Jesus — 2 Timóteo 1:7',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fsPgVsa6N-agc1b/',
+    precoAntigo: 'R$ 44,90',
+    preco: 'R$ 26,94',
     imagem: IMG('bb856b060acb43d08ae3357d7262bf97'),
   },
   {
@@ -656,6 +689,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Café com Deus Pai — Porções de Transformação (Ed. 2025)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95fsxVNsCy3-94JSr/',
+    preco: 'R$ 34,99',
     imagem: IMG('b19d5e444f954d8da25e55b1e594046c'),
   },
   {
@@ -663,6 +697,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional Amando a Deus — Mulher Virtuosa Bolso (Caixa 10 un.)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95fsxFTWVVY-D63MQ/',
+    precoAntigo: 'R$ 69,00',
+    preco: 'R$ 36,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f7f1173f5931474b9238768765d7424b~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -671,6 +707,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pulseira História de Jesus — Beads Coloridos',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fsXmYkvL6-ZoEl3/',
+    preco: 'R$ 26,90',
     imagem: IMG('3bb4a7484b8549048270c65d2098837b'),
   },
   {
@@ -678,6 +715,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conjunto Ecobag Cristã — Algodão Cru',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fsn4ERFfe-6CtFx/',
+    precoAntigo: 'R$ 49,99',
+    preco: 'R$ 22,99',
     imagem: IMG('d53712b0826241cfa5a26cff3d99138a'),
   },
   {
@@ -685,6 +724,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caneca O Justo Viverá Pela Fé',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fsEARC5jX-oodrv/',
+    preco: 'R$ 26,90',
     imagem: IMG('cfea9bcfea0b45418622352682e36daa'),
   },
   {
@@ -692,6 +732,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Camiseta Baby Look Leão de Judá — Sou Filha do Rei',
     categoria: 'Camisetas Evangélicas',
     link: 'https://vt.tiktok.com/ZS95fG8N1cLwU-eVRQw/',
+    preco: 'R$ 9,99',
     imagem: IMG('3144ccdc622e44869bb99403f08799bf'),
   },
   {
@@ -699,6 +740,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Box Paulo para Todos + Caderno de Luxo',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95fG2xwEfvJ-mFIHB/',
+    precoAntigo: 'R$ 149,90',
+    preco: 'R$ 101,05',
     imagem: IMG('a3196f3521164be4a01af28285563800'),
   },
   {
@@ -706,6 +749,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Letra Gigante Luxo Preta — Falas de Jesus e Harpa',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95fGr3srU2w-Kv5uf/',
+    preco: 'R$ 23,54',
     imagem: IMG('2c7edbc8e1bc4dfc8a79b3887f1d0d3a'),
   },
   {
@@ -713,6 +757,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 60 Marcadores de Página Leão de Judá',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fGDAWC5Ku-OwWTz/',
+    precoAntigo: 'R$ 29,90',
+    preco: 'R$ 28,41',
     imagem: IMG('166f38e5b7a64ef7b66e5aa1c33a773d'),
   },
   {
@@ -720,6 +766,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixinha de Versículos Bíblicos — Floral com Laço Dourado',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fGA1hwJXV-CPzUN/',
+    preco: 'R$ 25,00',
     imagem: IMG('65e45923b77143be95cc097a720ab666'),
   },
   {
@@ -727,6 +774,8 @@ export const PRODUTOS: Produto[] = [
     nome: '1000 Folhetos para Evangelização — SBB (10 Pacotes)',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fGaCv491g-7G0ZD/',
+    precoAntigo: 'R$ 44,90',
+    preco: 'R$ 26,94',
     imagem: IMG('c2a419f55695466395aceae7a6526dd1'),
   },
   {
@@ -734,6 +783,8 @@ export const PRODUTOS: Produto[] = [
     nome: '5000 Folhetos para Evangelização — SBB (50 Pacotes)',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fGQqHsfYY-XUEU6/',
+    precoAntigo: 'R$ 199,90',
+    preco: 'R$ 179,90',
     imagem: IMG('6355c7efd0c84274a7a1c69826241772'),
   },
   {
@@ -741,6 +792,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 300 Folhetos Evangelísticos — 12 Temas',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fG4Yq72jL-T3LUN/',
+    precoAntigo: 'R$ 240,00',
+    preco: 'R$ 220,00',
     imagem: IMG('6e823d441cf246438f53741ab6b5d123'),
   },
   {
