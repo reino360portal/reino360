@@ -170,7 +170,7 @@ function BotaoInstalar({
   if (instalado) {
     return (
       <button className="btn instalado" type="button" disabled>
-        Aplicativo instalado
+        ✓ Aplicativo instalado
       </button>
     );
   }
@@ -218,12 +218,12 @@ export function InstallAppCard() {
         />
         <BotaoInstalar instalar={instalar} instalado={instalado} />
       </div>
-      <p className="install-selo">O PORTAL NO SEU BOLSO</p>
-      <h2>Instale o aplicativo <span>REINO360</span></h2>
-      <p className="install-desc">
-        TV, rádio, versículo do dia e os avisos da sua igreja, direto na
-        tela do celular. É grátis.
-      </p>
+      <div className="install-centro">
+        <h2>Instale o aplicativo <span>REINO360</span></h2>
+        <p className="install-desc">
+          TV, rádio, versículo do dia e os avisos da sua igreja. É grátis.
+        </p>
+      </div>
       {mostrarPassos ? (
         <PainelPassos fechar={() => setMostrarPassos(false)} />
       ) : null}
