@@ -2669,6 +2669,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Headset Duplo UHF U-585 — Outro Vendedor',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUVDoc6AY-YHgsA/',
+    precoAntigo: 'R$ 828,00',
+    preco: 'R$ 373,50',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e3d9661eea2d4ef397f93aeb557fb273~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2677,6 +2679,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone UHF 60m — 2 Lapelas Headset Preto',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUGqAbA47-a590f/',
+    precoAntigo: 'R$ 671,89',
+    preco: 'R$ 651,89',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8a197a3b406c467a8e89a726da182443~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2685,6 +2689,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Rock In RI602M-HH Duplo Headset Sem Fio',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUGxq8YsW-NXjPE/',
+    precoAntigo: 'R$ 699,00',
+    preco: 'R$ 679,00',
     imagem: IMG('971d6d2776db4f0aa10d04f343dfc540'),
   },
   {
@@ -2692,6 +2698,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Auricular para Cantores — Conexão P10',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PU3kTedCB-mhEDt/',
+    precoAntigo: 'R$ 479,00',
+    preco: 'R$ 459,00',
     imagem: IMG('03ba47bd2b84455ba6d04c6f2dc440fa'),
   },
   {
@@ -2699,6 +2707,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ativa JBL Max 15 — 350W RMS Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyeYTo323-M3xNK/',
+    precoAntigo: 'R$ 3.598,60',
+    preco: 'R$ 3.398,67',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f7a92242865b4bc79d253464865ff420~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2707,6 +2717,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ativa JBL Max 15 Bluetooth — Preto',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyNooEfRP-tqUM6/',
+    precoAntigo: 'R$ 3.699,90',
+    preco: 'R$ 3.399,40',
     imagem: IMG('4806615fdecd44b8b3a27d13cfee5af0'),
   },
   {
@@ -2714,6 +2726,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ativa JBL EON 710 — 650W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyFhtFyC1-rAYpY/',
+    precoAntigo: 'R$ 4.053,00',
+    preco: 'R$ 3.830,35',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/04f5b001539445aa9421907c1612c353~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2722,6 +2736,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox Stage 320 — 240W com Show de Luzes',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Py66D7TJo-OXmtA/',
+    precoAntigo: 'R$ 3.259,00',
+    preco: 'R$ 3.239,00',
     imagem: IMG('f07861b66a4847299d0cd4370273ea76'),
   },
   {
@@ -2729,6 +2745,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox Club 120',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Pyhy7GpsE-LOFjZ/',
+    precoAntigo: 'R$ 2.699,99',
+    preco: 'R$ 2.679,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/219b085072e64ee79a3251969157267b~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2737,6 +2755,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox 130 — Branca',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyDN81XpC-7EVM9/',
+    precoAntigo: 'R$ 2.299,00',
+    preco: 'R$ 2.279,00',
     imagem: IMG('aa838caf58fb4187a6fcfe90379a6e18'),
   },
   {
@@ -2744,6 +2764,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox Encore Essential 2',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyDLkcN4j-jcMBu/',
+    precoAntigo: 'R$ 1.725,00',
+    preco: 'R$ 1.618,75',
     imagem: IMG('6b541d32a30d4d4a9462e4b049a69280'),
   },
   {
@@ -2751,6 +2773,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox 520 — 400W Bluetooth IPX4',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyfnLNdPF-bwxGj/',
+    precoAntigo: 'R$ 6.534,00',
+    preco: 'R$ 5.970,89',
     imagem: IMG('a9b17a0ff1844137bb75308e0aaabffd'),
   },
   {
@@ -2758,6 +2782,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox On-The-Go 2 com Microfone',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PymjsX8qe-9Kp6U/',
+    precoAntigo: 'R$ 3.900,00',
+    preco: 'R$ 1.829,90',
     imagem: IMG('32dd916d798e4808b6faf9c2a23d30f4'),
   },
   {
@@ -2765,6 +2791,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox Encore 2 com 2 Microfones — 100W',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Pyx5wFMQj-p4b1J/',
+    precoAntigo: 'R$ 2.999,90',
+    preco: 'R$ 2.679,40',
     imagem: IMG('d67ad72d613b4e37801be319f28973b6'),
   },
   {
@@ -2772,6 +2800,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox On-The-Go 2 Plus Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyX8PoBnE-xovmg/',
+    precoAntigo: 'R$ 2.199,00',
+    preco: 'R$ 2.179,00',
     imagem: IMG('282c3ed2dff1440db7482c85fb4463a1'),
   },
   {
@@ -2779,6 +2809,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox Encore Essential 2 — Branca',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PygYCwEfw-ALh4z/',
+    precoAntigo: 'R$ 1.699,00',
+    preco: 'R$ 1.679,00',
     imagem: IMG('690f4c28b151460cbc73c7b4ab98f28d'),
   },
   {
@@ -2786,6 +2818,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox Encore Essential 2 — 100W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PysEo8jR8-s8sm2/',
+    precoAntigo: 'R$ 2.468,90',
+    preco: 'R$ 2.079,90',
     imagem: IMG('82dfc9fb0a1841ba82cfb57e7910afe6'),
   },
   {
@@ -2793,6 +2827,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox 330 — Branca',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyG1CxVdP-rdS3Z/',
+    precoAntigo: 'R$ 4.599,00',
+    preco: 'R$ 4.579,00',
     imagem: IMG('7f1c1e86479940e7a1b162fd092efdbe'),
   },
   {
@@ -2800,6 +2836,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa Acústica Taramps 4 Polegadas T 400.4',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyWvpYGW4-z0faP/',
+    precoAntigo: 'R$ 1.279,91',
+    preco: 'R$ 1.259,91',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e8bd60b991a2421f9e9e30dc932c7dc1~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2808,6 +2846,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa Torre Vibe Sound VS005 — 1800W Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyTGMrQDy-cB022/',
+    precoAntigo: 'R$ 1.335,91',
+    preco: 'R$ 1.315,91',
     imagem: IMG('8d1d61032fe04e58a55cfc7dd9070448'),
   },
   {
@@ -2815,6 +2855,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Gabinete Vazio Retorno de Palco 12 Polegadas 2 Vias',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyEkRabSy-YNM6Y/',
+    precoAntigo: 'R$ 295,58',
+    preco: 'R$ 275,58',
     imagem: IMG('ba308301ef7f4cdaa59d681b6ad32cb3'),
   },
   {
@@ -2822,6 +2864,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Combo Caixa Acústica Profissional — Igreja e Banda',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PyovvdLqB-jaEXR/',
+    precoAntigo: 'R$ 729,90',
+    preco: 'R$ 709,90',
     imagem: IMG('dabe2c308c4a41e69df6d8388bbcd7d6'),
   },
   {
@@ -2829,6 +2873,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa JBL PartyBox Stage 320 Bluetooth — Preta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Pf8gKQLUf-YD6mZ/',
+    precoAntigo: 'R$ 4.599,00',
+    preco: 'R$ 3.429,25',
     imagem: IMG('51939a97efeb48029c9715f65fd6e2a3'),
   },
   {
@@ -2836,6 +2882,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Moto Elétrica Scooter U2 2026',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95aWW6d9W8c-KiPI3/',
+    precoAntigo: 'R$ 8.200,00',
+    preco: 'R$ 8.175,00',
     imagem: IMG('f1269f708fb647fc9364847742d48128'),
   },
   {
@@ -2843,6 +2891,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som JBL Boombox 4 — Preta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95aWTjCQF3m-pIbBO/',
+    precoAntigo: 'R$ 2.679,00',
+    preco: 'R$ 2.659,00',
     imagem: IMG('f8389473d061491fb2698bdd420aec51'),
   },
   {
@@ -2850,6 +2900,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedestal Microfone Girafa Ajustável Profissional TPS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xMC3EdPFv-ACmg6/',
+    precoAntigo: 'R$ 110,00',
+    preco: 'R$ 70,02',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/a8214ae861934f5d9510f060b9eb7b8d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2858,6 +2910,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedestal Suporte para Microfone com Trava e Cachimbo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xMgeMX7xT-mNDVX/',
+    precoAntigo: 'R$ 52,99',
+    preco: 'R$ 32,99',
     imagem: IMG('a7244b851a80432f8f0523dfba243720'),
   },
   {
@@ -2865,6 +2919,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedestal Microfone Girafa Tonante TNP1954-1 com Cachimbo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xMsJynQWK-IX8DZ/',
+    precoAntigo: 'R$ 87,90',
+    preco: 'R$ 67,90',
     imagem: IMG('291bf0c84e3445ca84bd733d5821b052'),
   },
   {
@@ -2872,6 +2928,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedestal de Microfone com Cachimbo Kit 2 Unidades Ibox',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xMGjLotmL-1vxR7/',
+    precoAntigo: 'R$ 129,90',
+    preco: 'R$ 109,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/5454e1f51ff8435a9f151a9493b19d88~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2880,6 +2938,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedestal de Microfone com Cachimbo e Suporte de Celular — Super Kit',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xM7f8EgQv-WgLpd/',
+    precoAntigo: 'R$ 100,00',
+    preco: 'R$ 29,99',
     imagem: IMG('03485a37b5eb404d97164170330af3f6'),
   },
   {
