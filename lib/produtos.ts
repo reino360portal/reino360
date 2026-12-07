@@ -2166,6 +2166,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Heróis da Fé — Orlando Boyer (CPAD)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PF1YToguU-qcOEX/',
+    preco: 'R$ 33,79',
     imagem: IMG('62f296ba058a4858bfbdface5e80d968'),
   },
   {
@@ -2173,6 +2174,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Heróis da Fé — Capa Brochura (Orlando Boyer)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PFR5qreEn-7b1YN/',
+    precoAntigo: 'R$ 51,99',
+    preco: 'R$ 31,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f2cd448101ec4c499ce3389c26407c3d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2181,6 +2184,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'A Quarta Dimensão — David Paul Yonggi Cho',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PFrhKPAJb-KmK7C/',
+    precoAntigo: 'R$ 47,99',
+    preco: 'R$ 39,83',
     imagem: IMG('d51d242ddffd4798bdf2d7842f202667'),
   },
   {
@@ -2188,6 +2193,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 2 Livros — A Quarta Dimensão + Voz de Muitas Águas',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PFBB1QUtM-2VWbB/',
+    precoAntigo: 'R$ 80,30',
+    preco: 'R$ 46,65',
     imagem: IMG('944ac3848b094c9a927a0ca70fbcb9ec'),
   },
   {
@@ -2195,6 +2202,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Ele Veio Para Libertar os Cativos — Rebecca Brown',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PFaJgveS9-R0GjI/',
+    precoAntigo: 'R$ 44,90',
+    preco: 'R$ 26,94',
     imagem: IMG('76db31a3b10f46d89095441cb2bb75e5'),
   },
   {
@@ -2202,6 +2211,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Ele Veio Para Libertar os Cativos',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PFmNqE1AS-cPZCk/',
+    precoAntigo: 'R$ 55,76',
+    preco: 'R$ 35,76',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c29d92a7f40842d6a4e847f4a2ae7f17~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2210,6 +2221,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'O Homem Que Orava — Francisco A. McGaw (CPAD)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PFHsghbPW-6INIg/',
+    preco: 'R$ 29,99',
     imagem: IMG('cdfaec5907184be7b968277b31cbf533'),
   },
   {
@@ -2217,6 +2229,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bom Dia, Espírito Santo — Benny Hinn',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PF7UHLPbB-TaSXA/',
+    preco: 'R$ 27,42',
     imagem: IMG('5074bfc894994c7892ae3e7449863185'),
   },
   {
@@ -2224,6 +2237,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bom Dia, Espírito Santo',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PFT3Y3tVm-hV0S9/',
+    precoAntigo: 'R$ 43,80',
+    preco: 'R$ 24,97',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/fccb4fc5a9cf49ae915b741074e65aae~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2232,6 +2247,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Até que Ele Venha — Profecias Bíblicas',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PYdGAN2H7-WW2ea/',
+    preco: 'R$ 30,90',
     imagem: IMG('1a8d1f3ae2d14d1c9ab527ac2d1d5b47'),
   },
   {
@@ -2239,6 +2255,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'A Décima Profecia — James Redfield',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PYFp9Xbmq-LqZEh/',
+    preco: 'R$ 39,99',
     imagem: IMG('f451f8e2da9e4cb3980266881f8be5df'),
   },
   {
@@ -2246,6 +2263,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 2 Caixas de Promessas 6cm — Mensagens Inspiradoras',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PYS8k7wsm-ra0OJ/',
+    preco: 'R$ 35,99',
     imagem: IMG('8bfddf8ffaa2425ab78ea5064ecef997'),
   },
   {
@@ -2253,6 +2271,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Arca da Aliança com Promessas — 160 Versículos',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PYaq2a7Xt-IRjwT/',
+    preco: 'R$ 29,25',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/32a6d1ea5347487c9c27c362c43a0ea4~tplv-o3syd03w52-resize-webp:630:630.webp?dr=15582&t=555f072d&ps=933b5bde&shp=7745054a&shcp=9b759fb9&idc=my&from=2001012042',
   },
@@ -2261,6 +2280,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Hiper Gigante com Harpa e Índice — Preta Luxo',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PMdEeJwYN-Ii5AT/',
+    precoAntigo: 'R$ 78,00',
+    preco: 'R$ 58,00',
     imagem: IMG('1efdc40e1f2b45c5a42f9d39407b4184'),
   },
   {
@@ -2268,6 +2289,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia de Estudo King James Full Color',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PMPVV1yWt-Idq49/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 64,90',
     imagem: IMG('db8226e1279841d3a46ef7dae95a2810'),
   },
   {
@@ -2275,6 +2298,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 5 Bíblias Pretas Hiper Gigante com Harpa e Índice',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PMaQ1uEcJ-M4qlj/',
+    precoAntigo: 'R$ 58,90',
+    preco: 'R$ 28,27',
     imagem: IMG('db75fbd287c449c2a6977f703dea09ae'),
   },
   {
@@ -2282,6 +2307,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Luxo com Harpa e Pedraria Dourada — Nude',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PMVE6ACFh-nkE80/',
+    precoAntigo: 'R$ 73,00',
+    preco: 'R$ 53,00',
     imagem: IMG('5267b128bff6447b81faab1a8926ec3e'),
   },
   {
@@ -2289,6 +2316,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Letra Grande Harpa e Corinhos — Leão Rosa',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PMWVQXf8h-diDB3/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 37,91',
     imagem: IMG('2bc6fe1e8c234775a9985f55f8d79060'),
   },
   {
@@ -2296,6 +2325,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Oi Deus, Sou Eu De Novo! — Volume 2',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PM3Pr9KYV-nraro/',
+    precoAntigo: 'R$ 69,90',
+    preco: 'R$ 46,50',
     imagem: IMG('ac14b5307dd040efb59fd40d5dd0eb78'),
   },
   {
@@ -2303,6 +2334,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia de Estudo para o Cotidiano da Mulher — NVAA',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PMKwR6KnN-cHeFi/',
+    precoAntigo: 'R$ 89,99',
+    preco: 'R$ 46,99',
     imagem: IMG('97e84ec0ee974cf691a3b1a23f072b4e'),
   },
   {
@@ -2310,6 +2343,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Teclado Yamaha PSR E483 com Suporte e Pedal',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrdovLBtq-tlONY/',
+    precoAntigo: 'R$ 3.599,00',
+    preco: 'R$ 3.579,00',
     imagem: IMG('117c731c12db4f468f63d20b0f670bc4'),
   },
   {
@@ -2317,6 +2352,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Teclado Revas by Roland KB-330 61 Teclas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrRLeNDHW-viUpH/',
+    precoAntigo: 'R$ 2.176,80',
+    preco: 'R$ 1.838,85',
     imagem: IMG('42b1216ea68f41728fd512c9bfa70185'),
   },
   {
@@ -2324,6 +2361,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Teclado Pegasus P222 61 Teclas — Ritmos Brasileiros',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrNcLuovY-r7cc6/',
+    precoAntigo: 'R$ 1.899,90',
+    preco: 'R$ 1.879,90',
     imagem: IMG('40e46c81a688497d8e7e4010336a994e'),
   },
   {
@@ -2331,6 +2370,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Teclado Piano Profissional Rosa MXT + Suporte X',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Prjun3HBm-B6156/',
+    precoAntigo: 'R$ 799,00',
+    preco: 'R$ 509,99',
     imagem: IMG('df9b2a044fc54dda9393dfadec8f13ca'),
   },
   {
@@ -2338,6 +2379,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Teclado Yamaha PSR E483 61 Teclas + Kit Bivolt',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Pr6F4GAvD-ldHPd/',
+    precoAntigo: 'R$ 3.399,00',
+    preco: 'R$ 3.379,00',
     imagem: IMG('a7fb5cabd70240e2a19b5622501793af'),
   },
   {
@@ -2345,6 +2388,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Teclado Estudante Custom Sound CST 300 61 Teclas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrBuhAFJ3-Y6s9V/',
+    precoAntigo: 'R$ 519,00',
+    preco: 'R$ 499,00',
     imagem: IMG('2650ef3d099449789406f76c259ff73c'),
   },
   {
@@ -2352,6 +2397,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Teclado Roland Revas KB 330 5/8',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrPTAX5jK-zRB9i/',
+    precoAntigo: 'R$ 1.776,75',
+    preco: 'R$ 1.756,75',
     imagem: IMG('bdaa35713e2a491cb8ed9c6ecfaea40e'),
   },
   {
@@ -2359,6 +2406,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte para Teclado 7 Níveis Ajustável Reforçado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrHowj7Xr-0xuZR/',
+    precoAntigo: 'R$ 149,90',
+    preco: 'R$ 129,40',
     imagem: IMG('33134f6fca214db5bd366b296f256738'),
   },
   {
@@ -2366,6 +2415,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte Stay Alumínio Slim para 2 Teclados',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95Pr9BHDsgE-jmEfC/',
+    precoAntigo: 'R$ 701,90',
+    preco: 'R$ 681,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e2e8b51cebf3448897dfab9a0574a4d4~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2374,6 +2425,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte para Teclado em X Universal — 7 Níveis',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PrXR2UqNk-yst6R/',
+    precoAntigo: 'R$ 289,00',
+    preco: 'R$ 62,60',
     imagem: IMG('55336cecc89a41e1bc87b654bb6c1653'),
   },
   {
