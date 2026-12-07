@@ -1617,6 +1617,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa Amplificada Portátil Musiccube Rainbow H6 120W',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fT8rpCsUK-MDu5c/',
+    precoAntigo: 'R$ 5.456,73',
+    preco: 'R$ 4.344,88',
     imagem: IMG('13b6004d97274025bcf5fde26301ed54'),
   },
   {
@@ -1624,6 +1626,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bateria Acústica Luen Pop Azul — Modelo Reforçado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fT24b3CC2-TrLxI/',
+    precoAntigo: 'R$ 829,90',
+    preco: 'R$ 809,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/7b85ae5ef2a049c6913c51e4cbefed3a~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1632,6 +1636,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Prato de Bateria Crash 16" Pro Fire em Latão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTSA8TYAL-VbGvF/',
+    precoAntigo: 'R$ 173,90',
+    preco: 'R$ 147,68',
     imagem: IMG('2692dc4e582f42a581675ce21207d988'),
   },
   {
@@ -1639,6 +1645,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bateria Eletrônica Vedo Completa — Kit Iniciantes',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fThgkGgLj-0L2I0/',
+    precoAntigo: 'R$ 1.999,00',
+    preco: 'R$ 1.084,88',
     imagem: IMG('f744c61e6fc9460d95982f85528e2559'),
   },
   {
@@ -1646,6 +1654,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 3 Pratos de Bateria Dreamer Brass + Bag',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fThu1Duh7-PBH7Q/',
+    precoAntigo: 'R$ 280,00',
+    preco: 'R$ 260,00',
     imagem: IMG('8d8d250bb5a54446ae814117a9876990'),
   },
   {
@@ -1653,6 +1663,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Pratos de Bateria Orion Solo Pro10 — Hi-hat, Crash e Ride 20"',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTa25jtEG-pylB2/',
+    precoAntigo: 'R$ 3.489,99',
+    preco: 'R$ 3.469,49',
     imagem: IMG('99ebade5f2fb48919a8659acae4f5947'),
   },
   {
@@ -1660,6 +1672,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Pratos Sabian SBR Performance Set 14/16/20',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTHCryWx1-pMA4V/',
+    precoAntigo: 'R$ 1.906,99',
+    preco: 'R$ 1.886,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/711cc8a64a744ff389c24088f9fbea9b~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1668,6 +1682,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Prato Zeus Evolution Pro Splash 12"',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTCyS3xdb-bMJot/',
+    precoAntigo: 'R$ 299,00',
+    preco: 'R$ 279,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/dbad917db8b3426ebb395f0c76da6ce5~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1676,6 +1692,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bateria Eletrônica AMW ED6X Pro — Pads Mesh',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTCbLLGQB-WtQh0/',
+    precoAntigo: 'R$ 5.349,00',
+    preco: 'R$ 4.901,08',
     imagem: IMG('7fb67081e5ad42329d471e2710e0339d'),
   },
   {
@@ -1683,6 +1701,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Prato Hammer Trial 16" Crush Trash Ozone',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTVr6rDEf-IFGKh/',
+    precoAntigo: 'R$ 688,50',
+    preco: 'R$ 668,50',
     imagem: IMG('7005e0e854e449218b61465473541f32'),
   },
   {
@@ -1690,6 +1710,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Digital Soundcraft Ui24R — 24 Canais',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTn7kYFFB-H0y9c/',
+    precoAntigo: 'R$ 7.899,00',
+    preco: 'R$ 5.193,34',
     imagem: IMG('3c2597a1c9354b2d862a324c98373f7f'),
   },
   {
@@ -1697,6 +1719,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som AMW AX24 — 24 Canais com Efeitos DSP',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fT79gqsAb-ng3ZO/',
+    precoAntigo: 'R$ 4.699,00',
+    preco: 'R$ 4.303,08',
     imagem: IMG('8af7fa315b6849559d7484b7b3daabf0'),
   },
   {
@@ -1704,6 +1728,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Digital Duonn Axios — 24 Canais',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTnArevdB-3CPkU/',
+    precoAntigo: 'R$ 5.999,99',
+    preco: 'R$ 5.979,49',
     imagem: IMG('d037aec4292844f0a18f2ef8a6d91549'),
   },
   {
@@ -1711,6 +1737,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Digital Soundcraft Ui12 com Wi-Fi',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fw1BBpRGC-cd0yY/',
+    precoAntigo: 'R$ 3.799,00',
+    preco: 'R$ 3.779,00',
     imagem: IMG('b05b03204cb342afae848b67c60a2876'),
   },
   {
@@ -1718,6 +1746,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Mixer 16 Canais Phantom 48V com Efeitos',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwe3qakvX-BYS3s/',
+    precoAntigo: 'R$ 2.044,90',
+    preco: 'R$ 2.024,90',
     imagem: IMG('8d6bc654f1c34928b300a27484bccc7d'),
   },
   {
@@ -1725,6 +1755,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Taramps T0804 Player FX — 8 Canais',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fw8kBn3VV-aA6Gp/',
+    precoAntigo: 'R$ 1.250,00',
+    preco: 'R$ 879,00',
     imagem: IMG('a966e144959d4297a83e03ed6ede2a45'),
   },
   {
@@ -1732,6 +1764,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som New Baxs KL4FX/KL6FX — 4 ou 6 Canais',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwF9Twohm-7tV1P/',
+    precoAntigo: 'R$ 291,00',
+    preco: 'R$ 271,00',
     imagem: IMG('db47fd0cd5b54adaac6944aa52ab6dec'),
   },
   {
@@ -1739,6 +1773,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Vedo VDA212L — 12 Canais Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fw2frYvNt-dAj4F/',
+    precoAntigo: 'R$ 788,00',
+    preco: 'R$ 678,00',
     imagem: IMG('aba31020a5b24182a92b399777d503a8'),
   },
   {
@@ -1746,6 +1782,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Teyun A6 — 6 Canais Bluetooth com Efeitos',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwrKVQGQv-Pdr2f/',
+    precoAntigo: 'R$ 659,00',
+    preco: 'R$ 246,76',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/768866326d13448e9b927b867c25201a~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1754,6 +1792,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Briwax 16 Canais GF-6192 Balanceada',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fw6a8mEWg-743Hb/',
+    precoAntigo: 'R$ 1.088,00',
+    preco: 'R$ 1.068,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8a2da03a7c174dec89bdece09ae9e09e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1762,6 +1802,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Teyun A8 — 8 Canais com Gravação Multipista',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwk1dCCPQ-MfVre/',
+    precoAntigo: 'R$ 566,00',
+    preco: 'R$ 358,27',
     imagem: IMG('51dbb5ea8cc740e188dfba8e2cdaa021'),
   },
   {
@@ -1769,6 +1811,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Gochanmi MJ12 Rack — 12 Canais DSP',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwfbAaoN2-7IXXN/',
+    precoAntigo: 'R$ 2.241,00',
+    preco: 'R$ 1.659,00',
     imagem: IMG('bfc443f991434b06a1d05332089b0ef2'),
   },
   {
@@ -1776,6 +1820,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Amplificador Frahm Slim 3800 HDMI Bluetooth — 240W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fw9Vosfyg-Lf06F/',
+    precoAntigo: 'R$ 1.621,00',
+    preco: 'R$ 1.479,00',
     imagem: IMG('6478f3ac209b496e97c508b5432ff9b7'),
   },
   {
@@ -1783,6 +1829,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Potência Amplificador 300W 4 Ohms Profissional',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fw4PnK8nt-tb857/',
+    precoAntigo: 'R$ 1.035,63',
+    preco: 'R$ 851,49',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/ece6cca67689445cabca4431f6898422~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1791,6 +1839,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Super Amplificador 1200W Bluetooth 2 Canais Karaokê',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwgqY9a97-Wu6NU/',
+    precoAntigo: 'R$ 399,90',
+    preco: 'R$ 379,90',
     imagem: IMG('9c73a6dd803d4aa68461ef826f80ef0f'),
   },
   {
@@ -1798,6 +1848,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Amplificador de Potência Sunbuck 2000W Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwbH79dYP-mA39B/',
+    precoAntigo: 'R$ 800,00',
+    preco: 'R$ 349,23',
     imagem: IMG('bffaa52ad365477584186e7c8841a10e'),
   },
   {
@@ -1805,6 +1857,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Amplificador de Fone Vedo HA8000 V2 — 8 Canais',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwsdJxDBu-MLDJ8/',
+    precoAntigo: 'R$ 999,00',
+    preco: 'R$ 578,50',
     imagem: IMG('463f3dcbb9ba49d5bd56515afacf02cb'),
   },
   {
@@ -1812,6 +1866,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Amplificador de Potência Mark Audio MK1200 — 200W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwcyB7htb-RmHx3/',
+    precoAntigo: 'R$ 1.901,90',
+    preco: 'R$ 1.881,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4fa137dc36b84462a4555831a80dea56~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1820,6 +1876,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Amplificador de Potência Theodor PA6000 — 600W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fwEyVLnwC-ZxzNc/',
+    precoAntigo: 'R$ 1.514,64',
+    preco: 'R$ 1.494,64',
     imagem: IMG('3b3a52ef62ff438db23a1d64fdbff28c'),
   },
   {
@@ -1827,6 +1885,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Equalizador de Áudio TKLBLS 31 Bandas Estéreo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fKJLwynNw-01wz2/',
+    precoAntigo: 'R$ 680,00',
+    preco: 'R$ 527,00',
     imagem: IMG('3d89c09fd5ad44d1838c8e05e0be66b9'),
   },
   {
