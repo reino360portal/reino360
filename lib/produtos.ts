@@ -3445,4 +3445,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xSPyhaNhA-WUWgd/',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/5ae477d2113b4067a2ec379fedb47309~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'violino-eletrico-orquezz-orion-nebula',
+    nome: 'Violino Elétrico 4/4 Orquezz Órion Nebula Completo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSu8uDpM6-aWJL7/',
+    imagem: IMG('c16a40899bcd4c21866622070c5de000'),
+  },
+  {
+    id: 'violino-eagle-vk644-ajustado',
+    nome: 'Violino Eagle VK-644 Ajustado',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSHr6pEVG-ao7Oj/',
+    imagem: IMG('809bcf79520b43aa8bccc517d5e39944'),
+  },
+  {
+    id: 'violino-feito-a-mao-z400p',
+    nome: 'Violino Feito à Mão Bipartido 4/4 Z-400P Verniz a Óleo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSHR5KDgY-1v2Pw/',
+    imagem: IMG('974b5f32d46148b79182a5b069e00e3a'),
+  },
 ];
