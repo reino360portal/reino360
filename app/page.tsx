@@ -9,6 +9,7 @@ import { InstallAppCard } from '../components/InstallApp';
 import RadioTvOnline from '../components/RadioTvOnline';
 import RadioCapa from '../components/RadioCapa';
 import MenuBlocos from '../components/MenuBlocos';
+import UltimasNoticias from '../components/UltimasNoticias';
 import { PLANS } from '../lib/types';
 import {
   DEFAULT_YOUTUBE_MUSIC_URL,
@@ -104,6 +105,11 @@ export default function Home() {
           (pedido do Waldir em 2026-12-06: o botão de instalar sai
           de cima e fica embaixo, visível). */}
       <InstallAppCard />
+
+      {/* Últimas notícias logo no início do portal (pedido do Waldir
+          em 2026-12-07: ele não localizava as notícias; agora as 3
+          mais recentes aparecem na página principal). */}
+      <UltimasNoticias />
 
       <section className="hero">
         <h1>Igrejas conectadas. Vidas transformadas.</h1>
