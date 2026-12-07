@@ -3697,4 +3697,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xDhro2SWy-N3kYk/',
     imagem: IMG('8f6c9825bcfb444b8ab6e41d47b39ef8'),
   },
+  {
+    id: 'cordas-solez-slab10-violao',
+    nome: 'Jogo de Cordas Solez Brass 80/20 Violão SLAB10',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDARvyrur-EbUQa/',
+    imagem: IMG('526c3777791d43649bfdc6f4aa3a34c7'),
+  },
+  {
+    id: 'cordas-daddario-exl120b-guitarra',
+    nome: 'Cordas Guitarra D\'Addario XL EXL120-B .009-.042 + Extra',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDyow8Mwp-AMxrD/',
+    imagem: IMG('5036b32ecf1c4fdf9b2bb7f39d326172'),
+  },
 ];
