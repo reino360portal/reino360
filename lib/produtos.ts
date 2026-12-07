@@ -2822,4 +2822,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xM7f8EgQv-WgLpd/',
     imagem: IMG('03485a37b5eb404d97164170330af3f6'),
   },
+  {
+    id: 'suporte-ferro-8-microfones-descanso',
+    nome: 'Suporte de Ferro para 8 Microfones — Descanso',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xMTEJgTK6-bRf7L/',
+    imagem: IMG('8c11661d94644b609c78a871ae32e1c9'),
+  },
+  {
+    id: 'pedestal-microfone-celular-chao-tripe',
+    nome: 'Pedestal de Microfone e Celular de Chão com Tripé',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xr15aEPS1-lWeJS/',
+    imagem: IMG('9d717fb2502f4ebea4671f842dc37910'),
+  },
+  {
+    id: 'suporte-ask-m6-arara-6-microfones',
+    nome: 'Suporte Ask M6 Arara Descanso para 6 Microfones',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xreUCqLdL-8B0fX/',
+    imagem: IMG('86223f029e3c492a97ca9f06b79effbe'),
+  },
 ];
