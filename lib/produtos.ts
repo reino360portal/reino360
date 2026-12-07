@@ -3134,4 +3134,26 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xkPQAU4Yp-5EW75/',
     imagem: IMG('fce18ba698c8457384bf844ee45333f5'),
   },
+  {
+    id: 'guitarra-cort-x100-opbc',
+    nome: 'Guitarra Elétrica Cort X100 OPBC Open Pore Black Cherry',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkaC1RJst-VVD1y/',
+    imagem: IMG('bc1ef9855848444bbfb0e3948219aaee'),
+  },
+  {
+    id: 'guitarra-lespaul-mxt-cherry-mlpcb6s',
+    nome: 'Guitarra Classic Les Paul MXT Cherry Burst MLP-CB6S',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xk9hrYCGM-OizRY/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c4d21f72d0f2473aabf3b23a5d158025~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'guitarra-lespaul-mxt-preta-mlpbc6b-b',
+    nome: 'Guitarra Classic Les Paul MXT Preta MLP-BC6B',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xk9h1Bne1-A5FP7/',
+    imagem: IMG('2f8704c6d4a1424f9b3d601eed4b161a'),
+  },
 ];
