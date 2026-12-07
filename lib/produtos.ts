@@ -1065,6 +1065,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Santa Ceia Completo — Cálice com Suco + Pão (48 un.)',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWeqJoyeW-rR6cu/',
+    precoAntigo: 'R$ 84,40',
+    preco: 'R$ 64,40',
     imagem: IMG('17b4eb198d414928a553a587df694f53'),
   },
   {
@@ -1072,6 +1074,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 150 Cálices para Ceia — Suco de Uva e Pão 10 ml',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWLA4Mhnq-KoleI/',
+    precoAntigo: 'R$ 119,90',
+    preco: 'R$ 99,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/eb992079f1f5425ab1d59382b6861e8e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1080,6 +1084,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cálice Pronto para Santa Ceia Completo',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWY1wfB7C-OMV8V/',
+    precoAntigo: 'R$ 44,99',
+    preco: 'R$ 26,99',
     imagem: IMG('d87557da96f540e392e33c734e8475f7'),
   },
   {
@@ -1087,6 +1093,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cálice de Vinho para Santa Ceia — 1.000 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWh5us2Yg-6ufcr/',
+    precoAntigo: 'R$ 142,90',
+    preco: 'R$ 122,90',
     imagem: IMG('03e6a508e19d4975b6da8d0f6213d070'),
   },
   {
@@ -1094,6 +1102,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Cálice de Santa Ceia Personalizado — 48 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWfW6LhDX-cwDiC/',
+    precoAntigo: 'R$ 59,99',
+    preco: 'R$ 39,99',
     imagem: IMG('3e58d875afb44e74b86103833db140db'),
   },
   {
@@ -1101,6 +1111,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cálice para Santa Ceia Descartável Vazio — 10 ml',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWteR5uYT-qBkZW/',
+    precoAntigo: 'R$ 105,00',
+    preco: 'R$ 85,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9b752049e17f413d8f64cefeb3b5c1b2~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1109,6 +1121,8 @@ export const PRODUTOS: Produto[] = [
     nome: '4 Toalhas Jacquard Douradas Ceia do Senhor — 2 m',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fW3PkNsBx-yNJHa/',
+    precoAntigo: 'R$ 119,00',
+    preco: 'R$ 99,00',
     imagem: IMG('c3cf3f170e364c12bbe68e406f623721'),
   },
   {
@@ -1116,6 +1130,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Toalha Ceia do Senhor Jacquard Bordô — 2 m',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWwHXdfc5-zywES/',
+    precoAntigo: 'R$ 74,00',
+    preco: 'R$ 54,00',
     imagem: IMG('76e4cf43e4fc4d9580dc7e4c4043ec2c'),
   },
   {
@@ -1123,6 +1139,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Toalha Ceia do Senhor Jacquard Vinho Estampa Dourada — 2 m',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fWo1qsFNT-LbubQ/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 69,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/ab3acdbd455540cf9dfde29ba4c3674e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1131,6 +1149,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Toalha Ceia do Senhor Sublimada',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95f7dBUjrby-en4bV/',
+    precoAntigo: 'R$ 64,00',
+    preco: 'R$ 44,00',
     imagem: IMG('8e5ad2d1cf6f4f11a75dfa37ad965e8d'),
   },
   {
@@ -1138,6 +1158,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Toalhas Santa Ceia 4 Peças Folhagem — 2 m',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95f7Yxpn2GF-dI0s8/',
+    precoAntigo: 'R$ 95,00',
+    preco: 'R$ 75,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/a435d7bb74734a4a8b0c7e183dc78650~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1146,6 +1168,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Livro 101 Primeiros Desenhos — Galinha Pintadinha',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7rthUvJf-QYKx6/',
+    precoAntigo: 'R$ 19,90',
+    preco: 'R$ 18,90',
     imagem: IMG('39a19328a1564129abc8f1d07be7cb6e'),
   },
   {
@@ -1153,6 +1177,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Livro Desenho para Meninos — Mais de 100 Desenhos',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7ySkUgK1-SFson/',
+    preco: 'R$ 12,00',
     imagem: IMG('c588bce442124644b627c8f063eedf60'),
   },
   {
@@ -1160,6 +1185,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Desenhos para Colorir Infantil — Folhas Soltas',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7fgas146-lOsbX/',
+    precoAntigo: 'R$ 19,99',
+    preco: 'R$ 9,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/a4857a3cd12b4c70a826b9b60f19243f~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1168,6 +1195,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Desenhos Bíblicos para Colorir — Folhas A4 (EBD)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f74PhgUMx-0tyl8/',
+    precoAntigo: 'R$ 19,90',
+    preco: 'R$ 17,96',
     imagem: IMG('04f49a15ba18409ab8b7948d23343855'),
   },
   {
@@ -1175,6 +1204,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia para Colorir Infantil — 100 Histórias',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7VuV96dj-J2FcV/',
+    precoAntigo: 'R$ 29,89',
+    preco: 'R$ 27,89',
     imagem: IMG('bb220d65d5754394896c33e9a298e7a4'),
   },
   {
@@ -1182,6 +1213,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 40 Livrinhos de Colorir Jesus — Bíblico Evangélico',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7gDSKAsm-sCYg9/',
+    preco: 'R$ 34,70',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/a4f2858f704e4c55bddf90af8059fb0a~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1190,6 +1222,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 2 Livros de Colorir com Jesus — 100 Páginas A5',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7sTbEFvH-dhFMQ/',
+    precoAntigo: 'R$ 41,98',
+    preco: 'R$ 25,19',
     imagem: IMG('92eb7b76b18843bf8f44ba476f5186b4'),
   },
   {
@@ -1197,6 +1231,7 @@ export const PRODUTOS: Produto[] = [
     nome: '100 Desenhos + 100 Atividades Bíblicas para Colorir (EBD)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7tWfshCu-v7CxK/',
+    preco: 'R$ 28,90',
     imagem: IMG('5114762b947e4fbfb274cf905a2f4e93'),
   },
   {
@@ -1204,6 +1239,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Livro para Colorir Cristão — 50 Desenhos',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95f7vMduFdR-nkbdM/',
+    precoAntigo: 'R$ 25,90',
+    preco: 'R$ 18,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e31ee6f97cf540809d7cb43dfea0e5d3~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1212,6 +1249,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Lousa Quadro 90x60 com Tripé + 12 Canetas e Apagador',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fveQX7Dwn-2EXRw/',
+    precoAntigo: 'R$ 197,90',
+    preco: 'R$ 168,00',
     imagem: IMG('96adcf8a74614d6d9c144f610f85b565'),
   },
   {
@@ -1219,6 +1258,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Quadro Branco 90x60 com Tripé de Madeira',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95fvLFB8k1s-FEgav/',
+    precoAntigo: 'R$ 169,90',
+    preco: 'R$ 149,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/649a0c94d68b488786317d36701f645d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1227,6 +1268,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Par de Caixas de Som Acústicas Frahm PS200 Brancas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvhdB3fAm-1zI3t/',
+    precoAntigo: 'R$ 497,00',
+    preco: 'R$ 309,00',
     imagem: IMG('ee494fdc4b074135824959dbfa3bb522'),
   },
   {
@@ -1234,6 +1277,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som de Embutir Frahm Eclipse 100W',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvSD3ALwK-PNUr6/',
+    precoAntigo: 'R$ 753,90',
+    preco: 'R$ 733,90',
     imagem: IMG('da980d18874c41ab9abfc02eac387ebc'),
   },
   {
@@ -1241,6 +1286,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ativa Saga 300W Profissional para Igreja',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvUA2BaYh-FEsTO/',
+    precoAntigo: 'R$ 999,26',
+    preco: 'R$ 979,26',
     imagem: IMG('55c2b22aeb6a4f50b94e94a1d2869439'),
   },
   {
@@ -1248,6 +1295,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Nuoma 500W com 2 Microfones Sem Fio',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fv5PC43Kf-laPeu/',
+    precoAntigo: 'R$ 4.500,00',
+    preco: 'R$ 4.300,00',
     imagem: IMG('ed14ac653fbe42eabdc86542fb146d53'),
   },
   {
@@ -1255,6 +1304,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 2 Caixas Acústicas 540W Passivas para Igreja',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fv5ErcYkp-N0emK/',
+    precoAntigo: 'R$ 909,90',
+    preco: 'R$ 889,90',
     imagem: IMG('80663934fac642299d4fddcbee925596'),
   },
   {
@@ -1262,6 +1313,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa Profissional 600W Woofer 15 Polegadas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvCxauYV9-BMZRX/',
+    precoAntigo: 'R$ 1.039,32',
+    preco: 'R$ 1.019,32',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/d60eed37880c4b6bb5ea8793ed0fbdad~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1270,6 +1323,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Amplificada TRX10 Bluetooth/USB/FM',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvqproPoD-qOibJ/',
+    precoAntigo: 'R$ 899,26',
+    preco: 'R$ 879,26',
     imagem: IMG('db8fb335d30d4ba2876d030339dfab5f'),
   },
   {
@@ -1277,6 +1332,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Som Profissional Taramps 600W com Subwoofer 12"',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvqxrW6tg-rX8wa/',
+    precoAntigo: 'R$ 4.263,90',
+    preco: 'R$ 3.601,32',
     imagem: IMG('31bd4515b1564fc8bbaedc0f9d33002e'),
   },
   {
