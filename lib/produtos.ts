@@ -2987,4 +2987,12 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xhY79SdYT-FlrjN/',
     imagem: IMG('68e9dee8ba394f0382e8055fd48b1fde'),
   },
+  {
+    id: 'suporte-triplo-tonante-violao-guitarra',
+    nome: 'Suporte Triplo Tonante para Violão, Guitarra e Baixo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhjDMw5V8-ciKl1/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0aababa2e8424c4899832fdf2b403898~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
