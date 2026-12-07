@@ -2785,4 +2785,41 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95aWTjCQF3m-pIbBO/',
     imagem: IMG('f8389473d061491fb2698bdd420aec51'),
   },
+  {
+    id: 'pedestal-microfone-girafa-tps',
+    nome: 'Pedestal Microfone Girafa Ajustável Profissional TPS',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xMC3EdPFv-ACmg6/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/a8214ae861934f5d9510f060b9eb7b8d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'pedestal-suporte-microfone-trava-cachimbo',
+    nome: 'Pedestal Suporte para Microfone com Trava e Cachimbo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xMgeMX7xT-mNDVX/',
+    imagem: IMG('a7244b851a80432f8f0523dfba243720'),
+  },
+  {
+    id: 'pedestal-microfone-girafa-tonante-tnp1954',
+    nome: 'Pedestal Microfone Girafa Tonante TNP1954-1 com Cachimbo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xMsJynQWK-IX8DZ/',
+    imagem: IMG('291bf0c84e3445ca84bd733d5821b052'),
+  },
+  {
+    id: 'pedestal-microfone-cachimbo-kit-2-ibox',
+    nome: 'Pedestal de Microfone com Cachimbo Kit 2 Unidades Ibox',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xMGjLotmL-1vxR7/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/5454e1f51ff8435a9f151a9493b19d88~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'pedestal-microfone-cachimbo-suporte-celular',
+    nome: 'Pedestal de Microfone com Cachimbo e Suporte de Celular — Super Kit',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xM7f8EgQv-WgLpd/',
+    imagem: IMG('03485a37b5eb404d97164170330af3f6'),
+  },
 ];
