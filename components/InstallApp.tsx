@@ -219,11 +219,17 @@ export function InstallAppCard() {
         <BotaoInstalar instalar={instalar} instalado={instalado} />
       </div>
       <div className="install-card-texto">
-        <h2>Instale o aplicativo Reino360</h2>
+        <p className="install-selo">O PORTAL NO SEU BOLSO</p>
+        <h2>Instale o aplicativo <span>REINO360</span></h2>
         <p>
-          Leve o portal no bolso: TV, rádio, versículo do dia e avisos da
-          igreja direto na tela do celular. É grátis.
+          TV, rádio, versículo do dia e os avisos da sua igreja, direto na
+          tela do celular. É grátis.
         </p>
+        <div className="install-pills">
+          <span>✓ TV e rádio ao vivo</span>
+          <span>✓ Versículo do dia</span>
+          <span>✓ Avisos da igreja</span>
+        </div>
       </div>
       {mostrarPassos ? (
         <PainelPassos fechar={() => setMostrarPassos(false)} />
