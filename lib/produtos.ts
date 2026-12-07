@@ -9,7 +9,8 @@ export type CategoriaProduto =
   | 'Livros'
   | 'Bíblias'
   | 'Eletrônicos'
-  | 'Artigos';
+  | 'Artigos'
+  | 'Casa e Utilidades';
 
 export interface Produto {
   id: string;
@@ -29,6 +30,7 @@ export const CATEGORIAS: CategoriaProduto[] = [
   'Bíblias',
   'Eletrônicos',
   'Artigos',
+  'Casa e Utilidades',
 ];
 
 const IMG = (id: string) =>
