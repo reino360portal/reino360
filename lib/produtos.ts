@@ -3375,4 +3375,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xBoa5qoho-yYQ5G/',
     imagem: IMG('6b65ea7885214c99b67945d390fb1eb5'),
   },
+  {
+    id: 'kit-violino-iniciante-espaleira',
+    nome: 'Kit Violino Iniciante com Espaleira e Adesivo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSN4rAJBh-jFBCB/',
+    imagem: IMG('1b25f8c5493349b0b8b61d5ce0abf560'),
+  },
+  {
+    id: 'violino-scarlett-scv-f44-envelhecido',
+    nome: 'Violino Acústico 4/4 Scarlett SCV F44 Envelhecido',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSLj8Pu5h-sgK44/',
+    imagem: IMG('3b857774791541c5a8fee024052222a5'),
+  },
+  {
+    id: 'kit-violino-intermediario-semipro',
+    nome: 'Kit Violino Intermediário com Arco e Corda Semi-Pro',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSYvDWJ6R-bPJFm/',
+    imagem: IMG('2aa2a30d298c468ba91521329184ae6f'),
+  },
 ];
