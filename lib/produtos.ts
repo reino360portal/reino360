@@ -2843,4 +2843,19 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xreUCqLdL-8B0fX/',
     imagem: IMG('86223f029e3c492a97ca9f06b79effbe'),
   },
+  {
+    id: 'suporte-microfone-ulanzi-zj05',
+    nome: 'Suporte de Microfone Ajustável Ulanzi ZJ05 Pedestal',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrdVvUKLf-M5TYl/',
+    imagem: IMG('88ad081dde23429895fcbb11a8a809b2'),
+  },
+  {
+    id: 'suporte-tablet-pedestal-microfone-360',
+    nome: 'Suporte de Tablet para Pedestal de Microfone — Rotação 360°',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrNM2R3mQ-tEUcv/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/2ec7e8e4b5cc4c8cb218e61a906ece25~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
