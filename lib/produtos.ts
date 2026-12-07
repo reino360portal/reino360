@@ -2929,4 +2929,34 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xrg1GLDbW-P5Man/',
     imagem: IMG('80ca58fb59b74dc98410ffc0898d881f'),
   },
+  {
+    id: 'estante-partitura-pedestal-tripe',
+    nome: 'Estante de Partitura Pedestal Musical Dobrável com Tripé',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrWMXCxq4-e0Rps/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/7a570367c0a3484fbba4b773b966c0c1~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'suporte-triplo-berto-guitarra-violao',
+    nome: 'Suporte Triplo Bertô para Guitarra, Violão e Baixo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrvuDDEG1-XW9if/',
+    imagem: IMG('4a2e01a76b89443aae2c12c3abc8d7ef'),
+  },
+  {
+    id: 'suporte-chao-mixer-sc3000-3-instrumentos',
+    nome: 'Suporte de Chão MIXER SC-3000 para 3 Instrumentos',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xr3DmbH9s-LI5Nx/',
+    imagem: IMG('9d5a57ad488942ea8d1b4916c8d4f860'),
+  },
+  {
+    id: 'suporte-5-instrumentos-berto-sc55',
+    nome: 'Suporte para 5 Instrumentos Bertô SC-55 Portátil',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrTGBdvEy-njyql/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/19957ecd20884bbb8f3c92a2a59e9297~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
