@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Analytics } from '@vercel/analytics/next';
 import MenuNav from '../components/MenuNav';
 import ContadorOnline from '../components/ContadorOnline';
 import './globals.css';
@@ -65,8 +66,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site">
           <p>Reino360 — Unindo igrejas e famílias através do amor de Cristo.</p>
           <p className="muted">Visitante é grátis. A igreja paga para criar sua página no portal.</p>
+          <p className="muted">
+            <a href="/termos">Termos de Uso</a> · <a href="/privacidade">Política de Privacidade</a>
+          </p>
         </footer>
         <ContadorOnline />
+        <Analytics />
       </body>
     </html>
   );

@@ -22,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/anuncios', priority: 0.5, freq: 'monthly' },
     { path: '/cadastrar-igreja', priority: 0.8, freq: 'monthly' },
     { path: '/entrar', priority: 0.4, freq: 'monthly' },
+    { path: '/termos', priority: 0.3, freq: 'monthly' },
+    { path: '/privacidade', priority: 0.3, freq: 'monthly' },
   ];
   return routes.map((r) => ({
     url: `${BASE}${r.path}`,
