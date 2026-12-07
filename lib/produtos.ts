@@ -3077,4 +3077,33 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xkJVTraJy-H6ue1/',
     imagem: IMG('0537df85ac0c436d9081f4e14efeab17'),
   },
+  {
+    id: 'caixa-som-jbl-boombox-4-210w',
+    nome: 'Caixa de Som JBL Boombox 4 — 210W Bluetooth',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkdc2rngX-eroFt/',
+    imagem: IMG('3e8210522c1b4df4adb69c027c981e50'),
+  },
+  {
+    id: 'tablet-px9-101-128gb',
+    nome: 'Tablet PX9 10,1" 128GB Octa-Core',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xk8DyVSmT-dIWAT/',
+    imagem: IMG('4110ac0941e6400d9ec52f5d89926804'),
+  },
+  {
+    id: 'ring-light-10-trip-210',
+    nome: 'Ring Light 10 Polegadas com Tripé 2,10m',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkFKu7vva-maceO/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b3a0af63456d46539c0b3fd569190220~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'tablet-px8-101-128gb-kit',
+    nome: 'Tablet PX8 10,1" 128GB com Teclado, Mouse e Caneta',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xk6eWJnp2-BFvhq/',
+    imagem: IMG('26956ee3b8664f07b64289653efef549'),
+  },
 ];
