@@ -3291,4 +3291,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xBfuoTn8d-8tJe2/',
     imagem: IMG('de4ed8c43ba84ea7b584760bd34c1d8e'),
   },
+  {
+    id: 'violao-takamine-gd93ce-natural',
+    nome: 'Violão Takamine GD93CE Folk Elétrico Natural',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBmXeYxVp-gHC7h/',
+    imagem: IMG('0a7c36da7e094d09adb1951bf886737c'),
+  },
+  {
+    id: 'violao-strinberg-sd201hc-capa',
+    nome: 'Violão Strinberg SD-201HC Folk Elétrico Natural com Capa',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBum1frEo-x5cty/',
+    imagem: IMG('af1b397d9e8d43c29f283d33b0d9789b'),
+  },
+  {
+    id: 'violao-giannini-roadman-grmn-preto',
+    nome: 'Violão Nylon Eletroacústico Giannini Roadman GRMN Preto',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBQoN3LA7-4gK0D/',
+    imagem: IMG('721624d5fb404e58bdf914ed71a347d9'),
+  },
 ];
