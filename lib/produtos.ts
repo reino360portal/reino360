@@ -2947,6 +2947,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Ferro para 8 Microfones — Descanso',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xMTEJgTK6-bRf7L/',
+    precoAntigo: 'R$ 100,00',
+    preco: 'R$ 40,00',
     imagem: IMG('8c11661d94644b609c78a871ae32e1c9'),
   },
   {
@@ -2954,6 +2956,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedestal de Microfone e Celular de Chão com Tripé',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xr15aEPS1-lWeJS/',
+    precoAntigo: 'R$ 75,99',
+    preco: 'R$ 55,99',
     imagem: IMG('9d717fb2502f4ebea4671f842dc37910'),
   },
   {
@@ -2961,6 +2965,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte Ask M6 Arara Descanso para 6 Microfones',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xreUCqLdL-8B0fX/',
+    precoAntigo: 'R$ 129,99',
+    preco: 'R$ 109,49',
     imagem: IMG('86223f029e3c492a97ca9f06b79effbe'),
   },
   {
@@ -2968,6 +2974,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Microfone Ajustável Ulanzi ZJ05 Pedestal',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrdVvUKLf-M5TYl/',
+    precoAntigo: 'R$ 417,79',
+    preco: 'R$ 397,79',
     imagem: IMG('88ad081dde23429895fcbb11a8a809b2'),
   },
   {
@@ -2975,6 +2983,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Tablet para Pedestal de Microfone — Rotação 360°',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrNM2R3mQ-tEUcv/',
+    precoAntigo: 'R$ 79,90',
+    preco: 'R$ 59,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/2ec7e8e4b5cc4c8cb218e61a906ece25~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2983,6 +2993,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Kadosh: Microfone K300 + Pedestal TPS + Cachimbo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrj3qd3V3-DdI1G/',
+    precoAntigo: 'R$ 189,99',
+    preco: 'R$ 169,99',
     imagem: IMG('9fad7eaaa2e04893b9adbeee76dc69a4'),
   },
   {
@@ -2990,6 +3002,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedestal de Mesa Braço Articulado para Microfone Studio',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrMUyKEsR-kY91R/',
+    precoAntigo: 'R$ 90,00',
+    preco: 'R$ 70,00',
     imagem: IMG('a0c4a567059a456888f7540c3c62d41d'),
   },
   {
@@ -2997,6 +3011,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mini Pedestal Arcano AR-14S Tripé de Mesa para Microfone',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrBwmNy7k-wsDTV/',
+    preco: 'R$ 12,99',
     imagem: IMG('8146c1efe22043a59c6f5e1ae278b0bc'),
   },
   {
@@ -3004,6 +3019,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte para Notebook, Projetor e Mesa de Som — 96 cm Ajustável',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrPPQC3xY-d5Qry/',
+    precoAntigo: 'R$ 80,00',
+    preco: 'R$ 60,00',
     imagem: IMG('80b5f16b65c1472cacdc1a38c556ab02'),
   },
   {
@@ -3011,6 +3028,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Celular para Pedestal de Microfone',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xruFdP8WN-QxURZ/',
+    precoAntigo: 'R$ 35,00',
+    preco: 'R$ 24,94',
     imagem: IMG('a9d020b68a784117846540d0e593224c'),
   },
   {
@@ -3018,6 +3037,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Estante de Partitura Desmontável Dreamer',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrCxyhdKX-pgLTe/',
+    precoAntigo: 'R$ 99,00',
+    preco: 'R$ 79,00',
     imagem: IMG('3935162fbca34555ae3b55e8b42899df'),
   },
   {
@@ -3025,6 +3046,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Estante Suporte para Caixa de Bateria Cromada Reforçada',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrVFgnEjY-0g0Mh/',
+    precoAntigo: 'R$ 400,00',
+    preco: 'R$ 194,99',
     imagem: IMG('9ed8a6b074a2437ab2bfb4b960f257dc'),
   },
   {
@@ -3032,6 +3055,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Chão para Guitarra, Violão e Baixo Dobrável',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrVoDrnw8-T0S7M/',
+    precoAntigo: 'R$ 42,50',
+    preco: 'R$ 25,50',
     imagem: IMG('d356abcec6174ce89c3857b4ddc42ba9'),
   },
   {
@@ -3039,6 +3064,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Chão Tubular com Trava para Violão, Guitarra e Baixo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrsAgW1m8-tTOjM/',
+    precoAntigo: 'R$ 49,99',
+    preco: 'R$ 29,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/ca1ca294670443a8af286a0fc30c3376~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3047,6 +3074,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Chão Bertô para Violão, Guitarra e Baixo — Aço Preto',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrg1GLDbW-P5Man/',
+    precoAntigo: 'R$ 92,16',
+    preco: 'R$ 39,90',
     imagem: IMG('80ca58fb59b74dc98410ffc0898d881f'),
   },
   {
@@ -3054,6 +3083,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Estante de Partitura Pedestal Musical Dobrável com Tripé',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrWMXCxq4-e0Rps/',
+    precoAntigo: 'R$ 65,00',
+    preco: 'R$ 29,94',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/7a570367c0a3484fbba4b773b966c0c1~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3062,6 +3093,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte Triplo Bertô para Guitarra, Violão e Baixo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrvuDDEG1-XW9if/',
+    precoAntigo: 'R$ 197,00',
+    preco: 'R$ 99,82',
     imagem: IMG('4a2e01a76b89443aae2c12c3abc8d7ef'),
   },
   {
@@ -3069,6 +3102,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Chão MIXER SC-3000 para 3 Instrumentos',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xr3DmbH9s-LI5Nx/',
+    precoAntigo: 'R$ 139,90',
+    preco: 'R$ 119,90',
     imagem: IMG('9d5a57ad488942ea8d1b4916c8d4f860'),
   },
   {
@@ -3076,6 +3111,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte para 5 Instrumentos Bertô SC-55 Portátil',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xrTGBdvEy-njyql/',
+    precoAntigo: 'R$ 280,00',
+    preco: 'R$ 177,69',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/19957ecd20884bbb8f3c92a2a59e9297~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3084,6 +3121,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Estante de Partitura e Tablet Pedestal Sm009lt',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xroea6AUS-0R0SP/',
+    precoAntigo: 'R$ 69,00',
+    preco: 'R$ 49,00',
     imagem: IMG('1f606ceddc2e4cbab07b6c49c0ff47f1'),
   },
   {
@@ -3091,6 +3130,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira Boss GX-100 Multiefeitos para Guitarra e Baixo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhegT7Epj-AAzN5/',
+    precoAntigo: 'R$ 6.197,99',
+    preco: 'R$ 6.177,99',
     imagem: IMG('aca81852ddb34309a1dbfcf1245be2cf'),
   },
   {
@@ -3098,6 +3139,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte de Chão Universal para Violão, Guitarra e Baixo com Trava',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xh8m6cvXD-xw5E9/',
+    precoAntigo: 'R$ 57,02',
+    preco: 'R$ 34,20',
     imagem: IMG('2f41db34bc8544f282167897b978f1e6'),
   },
   {
@@ -3105,6 +3148,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Musical: Pedal Sustain Universal + Estante de Partitura',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhY79SdYT-FlrjN/',
+    precoAntigo: 'R$ 109,90',
+    preco: 'R$ 84,40',
     imagem: IMG('68e9dee8ba394f0382e8055fd48b1fde'),
   },
   {
@@ -3112,6 +3157,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Suporte Triplo Tonante para Violão, Guitarra e Baixo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhjDMw5V8-ciKl1/',
+    precoAntigo: 'R$ 169,90',
+    preco: 'R$ 149,40',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0aababa2e8424c4899832fdf2b403898~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3120,6 +3167,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira Multiefeitos M-VAVE MK-300 com Bateria Interna',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhf7rQpFF-tCzw0/',
+    precoAntigo: 'R$ 1.299,00',
+    preco: 'R$ 817,00',
     imagem: IMG('ddd629a783f448f2bc41c943ba1f1755'),
   },
   {
@@ -3127,6 +3176,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira para Guitarra BOSS GX-1',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xh5rqb9Ab-jbr8i/',
+    precoAntigo: 'R$ 2.599,00',
+    preco: 'R$ 2.569,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/69bbde3ef5eb486f891fb6ea9edaa065~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3135,6 +3186,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira M-VAVE TANK PRO Multi-Efeitos com Bateria',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhHo8t7gd-5OUr7/',
+    precoAntigo: 'R$ 899,00',
+    preco: 'R$ 567,58',
     imagem: IMG('939ef633a1c84e97a726dc14e74f799d'),
   },
   {
@@ -3142,6 +3195,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira Mooer GE100 Multiefeitos com Pedal de Expressão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhQ1bHwkt-GI8oE/',
+    precoAntigo: 'R$ 1.189,99',
+    preco: 'R$ 1.169,49',
     imagem: IMG('eb3559804f0f45c193de5a3f0932fe3f'),
   },
   {
@@ -3149,6 +3204,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira Mooer GE150 Multiefeitos Verde para Guitarra',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhV9cq8m1-1Mo7q/',
+    precoAntigo: 'R$ 1.799,99',
+    preco: 'R$ 1.689,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/d7f25fb577c44f5d8cbffe2e1d6b31cd~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -3157,6 +3214,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pedaleira Mooer GE150PRO Profissional para Guitarra',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xhVy5ypeD-6xkRK/',
+    precoAntigo: 'R$ 1.963,50',
+    preco: 'R$ 1.845,32',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0cbf96630cf946988fbb476ac0ab03eb~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
