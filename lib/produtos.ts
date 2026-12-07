@@ -2395,6 +2395,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio AROMA ARU-10 UHF — Guitarra e Baixo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PA1ujchMq-Po1U4/',
+    precoAntigo: 'R$ 399,00',
+    preco: 'R$ 164,09',
     imagem: IMG('0513998ef1794b4bb36737d1e2d43fe4'),
   },
   {
@@ -2402,6 +2404,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio Joyo JW-03 Wireless 2.4GHz',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAdCQ2Leb-GEByP/',
+    precoAntigo: 'R$ 265,99',
+    preco: 'R$ 229,99',
     imagem: IMG('c452fd014ced4283b5f5700e5fc0d788'),
   },
   {
@@ -2409,6 +2413,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio M-VAVE — Guitarra 2.4G 30m',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PALtr2u6h-e2CV3/',
+    precoAntigo: 'R$ 299,00',
+    preco: 'R$ 264,05',
     imagem: IMG('868e68c1fb0f4ec8b0cbe394c8b9ad07'),
   },
   {
@@ -2416,6 +2422,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor e Receptor Sem Fio — Guitarra e Violão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAjSMNUok-WIak6/',
+    precoAntigo: 'R$ 699,00',
+    preco: 'R$ 169,00',
     imagem: IMG('fa30459ff4ff412dbd8d06a9e9124bc8'),
   },
   {
@@ -2423,6 +2431,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio Dylan QS-03 Guitar P10',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAhBYchgx-QW8zA/',
+    precoAntigo: 'R$ 1.119,00',
+    preco: 'R$ 1.099,00',
     imagem: IMG('5578db2fc80945ce9eae6f4ce114a018'),
   },
   {
@@ -2430,6 +2440,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conversor de Microfone Sem Fio VEDO 48V+',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PABrv7FLR-W5sLQ/',
+    precoAntigo: 'R$ 88,00',
+    preco: 'R$ 68,00',
     imagem: IMG('15b0d69189c44aaaa2b9d72ac24783d3'),
   },
   {
@@ -2437,6 +2449,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conversor de Microfone Sem Fio XLR — Transmissor e Receptor',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAUL2o7hV-acKRM/',
+    precoAntigo: 'R$ 130,00',
+    preco: 'R$ 110,00',
     imagem: IMG('5d78ffda3dc04c8cbbe522d119b92528'),
   },
   {
@@ -2444,6 +2458,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Duplo Dylan DW602 Mini UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PA5GQE35D-iUBCE/',
+    precoAntigo: 'R$ 604,18',
+    preco: 'R$ 463,34',
     imagem: IMG('53a0d2a253a0438d9ec7c1ca41d496ea'),
   },
   {
@@ -2451,6 +2467,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Shure EW135G4 Duplo Sem Fio — Branco',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAmWsYhev-LSRXD/',
+    precoAntigo: 'R$ 999,00',
+    preco: 'R$ 979,00',
     imagem: IMG('edeeeac9aafd430f9a092939c98ed825'),
   },
   {
@@ -2458,6 +2476,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Digital Duplo TSI-1500 UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAxYTd9bC-HtlBo/',
+    precoAntigo: 'R$ 1.150,26',
+    preco: 'R$ 1.130,26',
     imagem: IMG('335dc681a1ef44c4b99de62b6f77f4ca'),
   },
   {
@@ -2465,6 +2485,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Duplo TSI BR-8000 UHF Quad Diversity',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAVW2gxEa-FKofL/',
+    precoAntigo: 'R$ 1.499,26',
+    preco: 'R$ 1.479,26',
     imagem: IMG('98a481ce066845aba586cda5efb87e79'),
   },
   {
@@ -2472,6 +2494,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Duplo UHF Dylan QS-5 Profissional',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAp8DFWRS-27Noe/',
+    precoAntigo: 'R$ 2.199,90',
+    preco: 'R$ 2.179,90',
     imagem: IMG('94ee1d0188514d4d8108d9b017f46ca0'),
   },
   {
@@ -2479,6 +2503,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Shure QLXD4 Sem Fio Beta 58A — Preto',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAptBA4WC-MO7DP/',
+    precoAntigo: 'R$ 1.099,00',
+    preco: 'R$ 1.079,00',
     imagem: IMG('f3b3de62c9004ba28dc746f7ca79a92d'),
   },
   {
@@ -2486,6 +2512,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Duplo TKLBLS 9000XBJ — 200 Metros',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAGR6xek3-Q42Sh/',
+    precoAntigo: 'R$ 900,00',
+    preco: 'R$ 730,00',
     imagem: IMG('b3e938eb7484453c96bacbfed65b78ba'),
   },
   {
@@ -2493,6 +2521,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Shure BLX24/PG58 UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAcRTL9jw-Je87h/',
+    precoAntigo: 'R$ 3.933,63',
+    preco: 'R$ 3.913,63',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/644fc0ce9b404e06912a951d39d776e6~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2501,6 +2531,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Digital Duplo TSI-1200 UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAcA3uo9P-PW1BP/',
+    precoAntigo: 'R$ 599,26',
+    preco: 'R$ 579,26',
     imagem: IMG('c5e4f9e027164f899fdddb89f1131578'),
   },
   {
@@ -2508,6 +2540,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Talkback Kadosh K622M Duplo Sem Fio UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PAEoGDJ7L-G6njX/',
+    precoAntigo: 'R$ 3.389,99',
+    preco: 'R$ 3.369,99',
     imagem: IMG('261379b33a7a49c3bff290e458f5f3d1'),
   },
   {
@@ -2515,6 +2549,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Dylan DW-602 MAX Cardioide',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PD1LrbT56-ELcs1/',
+    precoAntigo: 'R$ 399,26',
+    preco: 'R$ 379,26',
     imagem: IMG('cd3c5e8619f2451f89ea7eab255da184'),
   },
   {
@@ -2522,6 +2558,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Lyco UH08-MM UHF 96 Canais',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PDeX96sNN-8yUdl/',
+    precoAntigo: 'R$ 449,27',
+    preco: 'R$ 429,27',
     imagem: IMG('c2cf34a72cf9453bb70a9b7033ed9f9f'),
   },
   {
@@ -2529,6 +2567,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Dylan QS-5 Duplo UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PD8BJ9AmV-CtIis/',
+    precoAntigo: 'R$ 1.459,00',
+    preco: 'R$ 1.439,00',
     imagem: IMG('828f4e29bb0d47bab5418b4d5bedb74a'),
   },
   {
@@ -2536,6 +2576,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 2 Microfones Sem Fio UHF com Receptor P10',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PDYcc6JPM-OYiAO/',
+    precoAntigo: 'R$ 177,99',
+    preco: 'R$ 82,96',
     imagem: IMG('1e0b7547a0ee46f7947700b82e7cfcc7'),
   },
   {
@@ -2543,6 +2585,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Sistema Duplo de Microfone Sem Fio UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PDB4fQ5Ye-xuMi3/',
+    precoAntigo: 'R$ 149,90',
+    preco: 'R$ 61,90',
     imagem: IMG('ad4d2ffe148a4bbabb6a7f0aa27d9220'),
   },
   {
@@ -2550,6 +2594,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Headset Duplo KSR Pro Sem Fio UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PDPMTReth-CwWpb/',
+    precoAntigo: 'R$ 689,00',
+    preco: 'R$ 565,65',
     imagem: IMG('08fe9ed445274b1db18d5cefb1bdd183'),
   },
   {
@@ -2557,6 +2603,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Dylan UDX-03 — Lapela e Headset',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PDtFa6Nsn-S591d/',
+    precoAntigo: 'R$ 399,00',
+    preco: 'R$ 379,00',
     imagem: IMG('137483eafcaa46788a487e6b59587531'),
   },
   {
@@ -2564,6 +2612,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conversor de Microfone Sem Fio VEDO 2 em 1 XLR 2.4G',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUNpYs1Y2-dMRA0/',
+    precoAntigo: 'R$ 192,00',
+    preco: 'R$ 76,00',
     imagem: IMG('40eb72c28fe048dfa7c984765bac1729'),
   },
   {
@@ -2571,6 +2621,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Sem Fio Duplo Leson FX1200 UHF com Maleta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUr8Nm8q4-az7Sy/',
+    precoAntigo: 'R$ 899,90',
+    preco: 'R$ 459,90',
     imagem: IMG('e1be4f29cde24eeb8fb10b020e35e736'),
   },
   {
@@ -2578,6 +2630,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Sistema de Microfone Duplo Headset Sem Fio 2.4G',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUUNfdhER-1iKRE/',
+    precoAntigo: 'R$ 290,00',
+    preco: 'R$ 104,50',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/40a9c71ef96b47059c43f5dfc4efcb97~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2586,6 +2640,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone de Cabeça e Lapela Sem Fio — 2 Receptores',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUU2sksf9-VjFmP/',
+    precoAntigo: 'R$ 108,99',
+    preco: 'R$ 77,54',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6d82c58492aa4cb69d499b41dd012112~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2594,6 +2650,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Lapela e Headset 2 em 1 UHF — Receptor USB-C',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUmnskcrS-pOT5y/',
+    precoAntigo: 'R$ 299,00',
+    preco: 'R$ 207,01',
     imagem: IMG('e0de3098fa2b44bc8beaacb953e7f8fa'),
   },
   {
@@ -2601,6 +2659,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Microfone Headset Duplo UHF Profissional U-585',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PUXW7C1XQ-fLuVG/',
+    precoAntigo: 'R$ 399,00',
+    preco: 'R$ 372,50',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e3d9661eea2d4ef397f93aeb557fb273~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
