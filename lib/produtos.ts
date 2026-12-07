@@ -3396,4 +3396,32 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xSYvDWJ6R-bPJFm/',
     imagem: IMG('2aa2a30d298c468ba91521329184ae6f'),
   },
+  {
+    id: 'kit-violino-intermediario-espaleira-cordas',
+    nome: 'Kit Violino Intermediário com Espaleira e Cordas',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xS2wEjCEs-DHdCr/',
+    imagem: IMG('8d614d16375f4dab9d8f90d10a409c1a'),
+  },
+  {
+    id: 'violino-iniciantes-alta-qualidade',
+    nome: 'Violino para Iniciantes Alta Qualidade com Cavalete',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xShLSonYo-oeD2U/',
+    imagem: IMG('f89e575967a549a585259e4b1ae749d8'),
+  },
+  {
+    id: 'violino-alan-al1410-case',
+    nome: 'Violino Alan AL 1410 4/4 com Case, Arco e Breu',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSr7PXV7S-N8RwX/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e129249f0421475fa0362fd87e67f351~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'violino-copia-amati-alta-qualidade',
+    nome: 'Violino Cópia Amati de Alta Qualidade',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSArqsgky-794xO/',
+    imagem: IMG('458e2cced11243ca9acb32e5a5d4ad3d'),
+  },
 ];
