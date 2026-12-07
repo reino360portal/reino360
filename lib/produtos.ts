@@ -3795,4 +3795,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xUJEoSTwr-8aEMT/',
     imagem: IMG('757e0066120b40b9a9176ab2e9a05145'),
   },
+  {
+    id: 'trombone-vara-harlem-novo',
+    nome: 'Trombone de Vara Harlem Novo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xU8K24W2y-2YEz7/',
+    imagem: IMG('42455958e52548b3861eba878c2a6add'),
+  },
+  {
+    id: 'trombone-vara-ny-calibre-largo',
+    nome: 'Trombone de Vara NY New York Calibre Largo Novo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xULBW5TdY-Shzyy/',
+    imagem: IMG('f514663774754cd4988c950212aad630'),
+  },
+  {
+    id: 'trombone-pisto-tb200p-new-york',
+    nome: 'Trombone de Pisto TB 200P Dourado com Case New York',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xUFUhkBEA-GrFOS/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0eb507f4e42644f588d76ce783123cee~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
