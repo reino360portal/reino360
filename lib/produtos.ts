@@ -3055,4 +3055,12 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xhstWjRoJ-d9C5a/',
     imagem: IMG('6983dd0cbde2475e9f03b3f1290e0934'),
   },
+  {
+    id: 'kit-ferragens-rmv-hard-tech',
+    nome: 'Kit de Ferragens RMV Hard Tech com Estantes, Pedal e Máquina de Chimbal',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xh71rsdg1-5Dgiq/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/eea2f5ed7376482bb3d117d53e7194d7~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
