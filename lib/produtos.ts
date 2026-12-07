@@ -1894,6 +1894,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som VS2PRO VM10 Analógica',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fKdvUeXGW-hAXqK/',
+    precoAntigo: 'R$ 1.999,00',
+    preco: 'R$ 1.379,30',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/3fc80de783eb419792c217fa515187cb~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1902,6 +1904,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Mesa de Som Amplificada New Baxs MC80 — 1200W x2',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fKYoQvjE7-PSmdN/',
+    precoAntigo: 'R$ 1.599,00',
+    preco: 'R$ 1.579,00',
     imagem: IMG('a22f33ba05a94c0eb1e30cea8f9b22a6'),
   },
   {
@@ -1909,6 +1913,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Equalizador Gráfico Lexsen LQ3102 — 31 Bandas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fKYf5SFh7-ZXYmZ/',
+    precoAntigo: 'R$ 969,99',
+    preco: 'R$ 949,99',
     imagem: IMG('96982f8da94e4e0aa071d04620185152'),
   },
   {
@@ -1916,6 +1922,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pré-Equalizador Artec EDGE para Violão Nylon',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fKYPKDpN2-wMujm/',
+    precoAntigo: 'R$ 562,32',
+    preco: 'R$ 542,32',
     imagem: IMG('31d3901ba3f841f492debc340ac33c56'),
   },
   {
@@ -1923,6 +1931,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Processador de Áudio Taramps Pro 2.8 Crossover',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fKkp2t8Xo-42r8h/',
+    precoAntigo: 'R$ 799,26',
+    preco: 'R$ 779,26',
     imagem: IMG('7da08de6280c4b4bbd41bc3dfb970d26'),
   },
   {
@@ -1930,6 +1940,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Equalizador Gráfico New Baxs 215/231/2231 — 2 Canais',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fKAgbvSoB-17fiV/',
+    precoAntigo: 'R$ 299,00',
+    preco: 'R$ 279,00',
     imagem: IMG('a808e00064b4400abe719ce551f13d0d'),
   },
   {
@@ -1937,6 +1949,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cadeira de Escritório Presidente Mesh Ergonômica',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95P8bPeALq9-8v5mI/',
+    precoAntigo: 'R$ 509,90',
+    preco: 'R$ 299,90',
     imagem: IMG('6ec768bc84be4d52b6e00f3b4775077c'),
   },
   {
@@ -1944,6 +1958,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cantor Cristão — 581 Hinos com Pautas Musicais',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95P8c2n8ncj-9pbw3/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 35,91',
     imagem: IMG('978ebfa1cb0f489a9daa06ab32f2fd08'),
   },
   {
@@ -1951,6 +1967,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cantor Cristão — 581 Hinos com Pautas (Rosa)',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95P8Ty3aFPU-MK5UI/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 35,91',
     imagem: IMG('86bb301da8204ecd9872371460838c5e'),
   },
   {
@@ -1958,6 +1976,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Harpa Cristã Personalizada Letra Grande — 693 Hinos',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PLeMYqbL6-CG8iI/',
+    precoAntigo: 'R$ 41,90',
+    preco: 'R$ 25,14',
     imagem: IMG('c1b6c0b7318744df85d12b644963bf0d'),
   },
   {
@@ -1965,6 +1985,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Binário CCB — Bíblia Sagrada + Hinário',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PL8JX1GDU-GLHpb/',
+    precoAntigo: 'R$ 269,90',
+    preco: 'R$ 249,90',
     imagem: IMG('6ed1356499f749bca269333122b36645'),
   },
   {
@@ -1972,6 +1994,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive Só Hinos Evangélicos 16GB',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PLYBWhXDW-0nfqx/',
+    precoAntigo: 'R$ 59,90',
+    preco: 'R$ 39,90',
     imagem: IMG('8e7ce44b98ca459caba8d6497e72378b'),
   },
   {
@@ -1979,6 +2003,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Harpa Cristã Pequena — 640 Hinos',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PL2NLxEsg-GM9zl/',
+    preco: 'R$ 14,99',
     imagem: IMG('614cfba846f34c2a905f3c6a92a2ce11'),
   },
   {
@@ -1986,6 +2011,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Letra Hiper Gigante Luxo com Harpa — Pink',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PLh4VuVoj-7ceJc/',
+    precoAntigo: 'R$ 64,00',
+    preco: 'R$ 37,10',
     imagem: IMG('43f4c721b113418498e4cd20848d1266'),
   },
   {
@@ -1993,6 +2020,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 30 Harpas Cristã — 640 Hinos Letra Grande',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PLACkkQvS-XC5AD/',
+    precoAntigo: 'R$ 390,00',
+    preco: 'R$ 331,00',
     imagem: IMG('ecfdff8491684342a0c1415672408dd6'),
   },
   {
@@ -2000,6 +2029,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional Mulheres 2027 — Viviane Martinello',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PL5B6F7GJ-8woXx/',
+    precoAntigo: 'R$ 80,95',
+    preco: 'R$ 47,19',
     imagem: IMG('c31a02438cb14692baa9f63633789ea8'),
   },
   {
@@ -2007,6 +2038,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive Gospel — 110 Clipes MP4',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PLf7oCrr4-z5zxN/',
+    precoAntigo: 'R$ 41,00',
+    preco: 'R$ 35,10',
     imagem: IMG('c122983371c1489281f1136310a4a762'),
   },
   {
@@ -2014,6 +2047,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Devocional Oi Deus, Sou Eu De Novo! 2027 — Deive Leonardo',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PLCtb2y7h-tnWBd/',
+    precoAntigo: 'R$ 71,90',
+    preco: 'R$ 49,90',
     imagem: IMG('e5350688c0e348d59b80627ee7787501'),
   },
   {
@@ -2021,6 +2056,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Harpa Cristã 774 Cânticos Letra Grande — Capa Leão',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PLq42uk3L-mBvQM/',
+    precoAntigo: 'R$ 59,00',
+    preco: 'R$ 34,91',
     imagem: IMG('0a2febb3dab04a58b358495f0ce12560'),
   },
   {
@@ -2028,6 +2065,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive Gospel +1700 Músicas — Sucessos 2026',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PLw67Nxyb-LSWp0/',
+    precoAntigo: 'R$ 45,90',
+    preco: 'R$ 27,54',
     imagem: IMG('8a459dd4a5d44584a7eafaabd2c0c693'),
   },
   {
@@ -2035,6 +2074,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive Gospel 2.000 Músicas MP3 — +40 Cantores',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PLooMkqda-RXQ7N/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 39,90',
     imagem: IMG('f2d3bac6ef8f41d183f793e4f0fe5d6a'),
   },
   {
@@ -2042,6 +2083,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive Gospel +1.200 Vídeos 32GB',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PNesn2Dqc-AgMAq/',
+    precoAntigo: 'R$ 149,90',
+    preco: 'R$ 49,90',
     imagem: IMG('4f9d8a792a904ff3bc5b832e30753ca4'),
   },
   {
@@ -2049,6 +2092,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive — Bíblia Narrada por Cid Moreira',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PN8K9mBSj-xaFjZ/',
+    precoAntigo: 'R$ 59,99',
+    preco: 'R$ 39,99',
     imagem: IMG('dc7c6dda436940cda94cb84496a6d5c3'),
   },
   {
@@ -2056,6 +2101,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive 16GB — 2.500 Músicas Gospel e Louvores',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PNMXEFTCY-Gt2VV/',
+    precoAntigo: 'R$ 89,90',
+    preco: 'R$ 37,06',
     imagem: IMG('96278ad967c848d28a7562254a06772b'),
   },
   {
@@ -2063,6 +2110,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive 16GB — +2.000 Músicas Gospel e Louvores',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PNktEGmAe-ZHaoi/',
+    precoAntigo: 'R$ 39,90',
+    preco: 'R$ 37,91',
     imagem: IMG('399529c15d6f4ec0b80be6c8409b5680'),
   },
   {
@@ -2070,6 +2119,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pen Drive — Bíblia Narrada em Áudio',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PN9qFN4FU-3jjRS/',
+    precoAntigo: 'R$ 50,00',
+    preco: 'R$ 30,00',
     imagem: IMG('1ef477e2c5894651b594f7a0ae42d9f0'),
   },
   {
@@ -2077,6 +2128,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 40 Mini Devocional Mulher de Deus',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PNVPvwqpW-BJYU7/',
+    precoAntigo: 'R$ 259,99',
+    preco: 'R$ 216,99',
     imagem: IMG('971c2555abd54deab589dbf539dbbf22'),
   },
   {
@@ -2084,6 +2137,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Sabonete Evangélico Jesus — Campanha',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PNqR2J1WC-DkVsq/',
+    preco: 'R$ 29,99',
     imagem: IMG('7560f48cfe7142a084b5d30db81fa1aa'),
   },
   {
@@ -2091,6 +2145,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Pescadores de Crianças — Charles H. Spurgeon',
     categoria: 'Livros',
     link: 'https://vt.tiktok.com/ZS95PNtnGaqvU-orCgM/',
+    precoAntigo: 'R$ 35,90',
+    preco: 'R$ 28,72',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/abc4fc3dea4147c2865ec37380506c8d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2099,6 +2155,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bíblia Hiper Gigante com Harpa — Ouro Velho',
     categoria: 'Bíblias',
     link: 'https://vt.tiktok.com/ZS95PNcchGqT2-wLiEK/',
+    precoAntigo: 'R$ 78,00',
+    preco: 'R$ 58,00',
     imagem: IMG('1aed464e937f487a9319d831b4faf1f7'),
   },
   {
