@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { CATEGORIAS, PRODUTOS, type CategoriaProduto } from '../../lib/produtos';
+import { LOJAS_PARCEIRAS } from '../../lib/parceiros';
 
 function normalizar(texto: string) {
   return texto
@@ -20,6 +21,12 @@ export default function Produtos() {
   const produtos = buscando
     ? PRODUTOS.filter((p) => normalizar(p.nome).includes(normalizar(termo)))
     : PRODUTOS.filter((p) => p.categoria === categoria);
+
+  // Lojas parceiras (Lomadee) aparecem na aba Casa e Utilidades:
+  // comprando pelos links delas, o visitante ajuda o portal sem
+  // pagar nada a mais por isso (pedido do Waldir em 2026-12-07).
+  const parceirosVisiveis =
+    !buscando && categoria === 'Casa e Utilidades' && LOJAS_PARCEIRAS.length > 0;
 
   return (
     <>
@@ -75,6 +82,34 @@ export default function Produtos() {
         <h2>{categoria}</h2>
       )}
 
+      {parceirosVisiveis && (
+        <>
+          <p className="muted">
+            Lojas parceiras do portal: comprando pelos links abaixo, você
+            ajuda o Reino360 sem pagar nada a mais por isso.
+          </p>
+          <div className="products-grid">
+            {LOJAS_PARCEIRAS.map((loja) => (
+              <article className="product-card partner-card" key={loja.id}>
+                <div className="partner-badge" aria-hidden="true">
+                  🏠
+                </div>
+                <h3>{loja.nome}</h3>
+                <p className="partner-desc">{loja.descricao}</p>
+                <a
+                  className="btn"
+                  href={loja.link}
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                >
+                  {loja.rotuloBotao}
+                </a>
+              </article>
+            ))}
+          </div>
+        </>
+      )}
+
       {produtos.length === 0 ? (
         buscando ? (
           <p className="notice">
@@ -82,7 +117,7 @@ export default function Produtos() {
             palavra, como Bíblia, óleo, camiseta ou bandeja — ou toque numa
             categoria acima.
           </p>
-        ) : (
+        ) : parceirosVisiveis ? null : (
           <p className="notice">Em breve: produtos desta categoria chegarão aqui.</p>
         )
       ) : (

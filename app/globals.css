@@ -128,6 +128,17 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .product-price { margin: 0 0 0.75rem; font-size: 1.05rem; color: #f5c542; }
 .product-price-old { color: #c9c9c9; font-size: 0.9rem; text-decoration: line-through; }
 .product-card .btn { text-align: center; }
+/* Faixa fina de lojas parceiras na página inicial (Casa e Utilidades) */
+.faixa-parceira { display: flex; align-items: center; gap: 0.75rem; background: #121a45; border: 1px solid #f5c542; border-radius: 12px; padding: 0.55rem 1rem; margin: 8px 0 2px; }
+.faixa-parceira-icone { font-size: 1.3rem; line-height: 1; }
+.faixa-parceira-texto { flex: 1; margin: 0; font-size: 0.95rem; }
+.faixa-parceira-texto strong { color: #f5c542; }
+.faixa-parceira-btn { white-space: nowrap; text-align: center; }
+@media (max-width: 560px) { .faixa-parceira { padding: 0.5rem 0.75rem; gap: 0.5rem; } .faixa-parceira-texto { font-size: 0.85rem; } }
+/* Cartões de lojas parceiras na aba Casa e Utilidades */
+.partner-badge { font-size: 2.2rem; text-align: center; padding: 0.75rem 0 0; }
+.partner-card h3 { flex: none; text-align: center; }
+.partner-desc { margin: 0 0 0.75rem; flex: 1; text-align: center; }
 .pix-box { background: #121a45; border: 1px solid #f5c542; border-radius: 12px; padding: 1.25rem; margin: 1.5rem 0; text-align: center; }
 .pix-box img { background: #fff; padding: 0.5rem; border-radius: 8px; }
 .pix-codigo { word-break: break-all; font-size: 0.8rem; background: #0a0f2e; border: 1px solid #2a3560; border-radius: 8px; padding: 0.75rem; text-align: left; user-select: text; -webkit-user-select: text; cursor: pointer; }
