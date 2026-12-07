@@ -2872,4 +2872,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xrMUyKEsR-kY91R/',
     imagem: IMG('a0c4a567059a456888f7540c3c62d41d'),
   },
+  {
+    id: 'mini-pedestal-arcano-ar14s-tripe-mesa',
+    nome: 'Mini Pedestal Arcano AR-14S Tripé de Mesa para Microfone',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrBwmNy7k-wsDTV/',
+    imagem: IMG('8146c1efe22043a59c6f5e1ae278b0bc'),
+  },
 ];
