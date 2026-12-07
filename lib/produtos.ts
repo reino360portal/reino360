@@ -3227,4 +3227,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xBJQDP6fN-gma5X/',
     imagem: IMG('73a06568d08747faad9d6fc1d07aae6c'),
   },
+  {
+    id: 'kit-violao-eletrico-sonn-41-suporte',
+    nome: 'Kit Violão Elétrico Sonn 41 + Suporte de Chão Dobrável',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBLC9kgyE-mfGmG/',
+    imagem: IMG('23c07fafb0c04b238690aa051270d7c3'),
+  },
+  {
+    id: 'violao-acustico-38-iniciante',
+    nome: 'Violão Acústico 38" Iniciante 6 Cordas',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBFVEEgh3-mDSOz/',
+    imagem: IMG('a5c53f8be13e411786d768e2911e6cb7'),
+  },
+  {
+    id: 'violao-queens-38-aco-nylon',
+    nome: 'Violão Acústico Queen\'s 38" Aço ou Nylon',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBLSbyRsG-8j6D7/',
+    imagem: IMG('f8d86961342e4476bc66554bce85ea5c'),
+  },
 ];
