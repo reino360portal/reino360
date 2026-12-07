@@ -68,22 +68,23 @@ export default function ContadorOnline() {
     })();
   }, []);
 
-  if (online === null && total === null) return null;
-
+  // O selo aparece SEMPRE (desde o primeiro instante), mesmo enquanto
+  // os números ainda estão carregando — antes ele só surgia depois
+  // que a presença conectava, e o Waldir não o encontrava na tela.
   return (
     <div className="contador-online" aria-label="Pessoas no portal">
-      {online !== null && (
-        <span className="contador-linha">
-          <span className="contador-ponto" aria-hidden="true" />
-          {online} {online === 1 ? 'pessoa online' : 'pessoas online'} agora
-        </span>
-      )}
-      {total !== null && (
-        <span className="contador-linha contador-total">
-          👥 {total.toLocaleString('pt-BR')}{' '}
-          {total === 1 ? 'acesso' : 'acessos'} ao portal
-        </span>
-      )}
+      <span className="contador-linha">
+        <span className="contador-ponto" aria-hidden="true" />
+        {online !== null
+          ? `${online} ${online === 1 ? 'pessoa online' : 'pessoas online'} agora`
+          : 'pessoas online agora'}
+      </span>
+      <span className="contador-linha contador-total">
+        👥{' '}
+        {total !== null
+          ? `${total.toLocaleString('pt-BR')} ${total === 1 ? 'acesso' : 'acessos'} ao portal`
+          : 'acessos ao portal'}
+      </span>
     </div>
   );
 }

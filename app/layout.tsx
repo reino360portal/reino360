@@ -60,13 +60,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="pt-BR">
       <body>
         <header className="site">
+          <div className="topo-instalar">
+            <InstallApp />
+          </div>
           <MenuNav />
         </header>
         <main>{children}</main>
         <footer className="site">
-          <div className="footer-install">
-            <InstallApp />
-          </div>
           <p>Reino360 — Unindo igrejas e famílias através do amor de Cristo.</p>
           <p className="muted">Visitante é grátis. A igreja paga para criar sua página no portal.</p>
         </footer>

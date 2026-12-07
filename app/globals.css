@@ -2,11 +2,11 @@
 body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: #0a0f2e; color: #f5f1e6; line-height: 1.6; }
 a { color: #f5c542; }
 header.site { display: block; }
+.topo-instalar { display: flex; justify-content: flex-end; padding: 0.45rem 0.9rem 0.35rem; background: #0a1030; }
 header.site .menu-blocos-wrap { background: linear-gradient(135deg, #0a1030 0%, #16205c 55%, #0a1030 100%); border-bottom: 3px solid #f5c542; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45); padding: 0.8rem 1.2rem 0.95rem; }
-.footer-install { display: flex; justify-content: center; margin-bottom: 1.1rem; }
 .menu-blocos-wrap { padding: 0.7rem 0.2rem 0.1rem; }
 nav.menu-blocos { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; }
-nav.menu-blocos a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; text-align: center; color: #eef1ff; text-decoration: none; font-weight: 600; font-size: 0.8rem; line-height: 1.12; background: linear-gradient(180deg, rgba(38, 56, 130, 0.55), rgba(10, 16, 48, 0.9)); border: 1px solid rgba(96, 144, 255, 0.5); border-radius: 12px; padding: 0.38rem 0.25rem; box-shadow: 0 0 10px rgba(64, 110, 255, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.12); transition: all 0.15s ease; aspect-ratio: 16 / 7; width: 100%; }
+nav.menu-blocos a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; text-align: center; color: #eef1ff; text-decoration: none; font-weight: 600; font-size: 0.8rem; line-height: 1.12; background: linear-gradient(180deg, rgba(38, 56, 130, 0.55), rgba(10, 16, 48, 0.9)); border: 1px solid rgba(96, 144, 255, 0.5); border-radius: 12px; padding: 0.38rem 0.25rem; box-shadow: 0 0 10px rgba(64, 110, 255, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.12); transition: all 0.15s ease; aspect-ratio: 16 / 6; width: 100%; }
 nav.menu-blocos a .nav-ico { font-size: 1.3rem; line-height: 1; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5)); }
 nav.menu-blocos a:hover { border-color: #f5c542; color: #ffd964; transform: translateY(-2px); box-shadow: 0 4px 14px rgba(245, 197, 66, 0.3); }
 nav.menu-blocos a.nav-cta { background: linear-gradient(180deg, #ffd964, #d99a16); color: #121a45; border-color: #ffe9a8; font-weight: 800; }
@@ -193,7 +193,7 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .radio-tv { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 1.5rem 0; justify-content: center; }
 /* Selo do contador de presenca: fixo no canto inferior direito,
    em todas as paginas. Bolinha verde pulsando = online agora. */
-.contador-online { position: fixed; right: 12px; bottom: 12px; z-index: 60; display: flex; flex-direction: column; gap: 0.05rem; background: rgba(18, 26, 69, 0.94); border: 1px solid #f5c542; border-radius: 10px; padding: 0.26rem 0.45rem; color: #fff; font-size: 0.6rem; font-weight: 700; line-height: 1.35; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); pointer-events: none; }
+.contador-online { position: fixed; right: 12px; bottom: 12px; z-index: 9999; display: flex; flex-direction: column; gap: 0.05rem; background: rgba(18, 26, 69, 0.94); border: 1px solid #f5c542; border-radius: 10px; padding: 0.26rem 0.45rem; color: #fff; font-size: 0.6rem; font-weight: 700; line-height: 1.35; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4); pointer-events: none; }
 .contador-linha { display: flex; align-items: center; gap: 0.3rem; white-space: nowrap; }
 .contador-total { color: #dfe4ff; font-weight: 600; }
 .contador-ponto { width: 6px; height: 6px; border-radius: 50%; background: #2ee66b; flex: none; animation: contador-pulso 1.8s ease-in-out infinite; }
