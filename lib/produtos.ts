@@ -3585,4 +3585,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xACBmb3fK-EgOTu/',
     imagem: IMG('3c0668a3ea2f40f4bf7842af35819d3e'),
   },
+  {
+    id: 'encordoamento-elixir-nanoweb-010-047',
+    nome: 'Encordoamento Elixir Nanoweb 010-047 para Violão',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAqEEr3EK-ys7gm/',
+    imagem: IMG('0e1d29966f214272bb7397e960f506de'),
+  },
+  {
+    id: 'encordoamento-daddario-ez910b',
+    nome: 'Encordoamento D\'Addario EZ910-B 011 Violão Aço + Corda Extra',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAXqYpava-PFpQO/',
+    imagem: IMG('4393c38a8cc1430598864370700c48df'),
+  },
+  {
+    id: 'encordoamento-groove-full-pack-011',
+    nome: 'Encordoamento Violão Aço .011 Full Pack Groove',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAs3NTXHW-9vvcY/',
+    imagem: IMG('f5e5bc86a3aa46be8038f3d5f43b8276'),
+  },
 ];
