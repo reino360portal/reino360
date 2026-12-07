@@ -3192,4 +3192,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xkvFWV55u-jOBdB/',
     imagem: IMG('5dd86943fea84889acbb0d9a4c03748b'),
   },
+  {
+    id: 'guitarra-giannini-g101-neofx-vermelha',
+    nome: 'Guitarra Giannini G-101 NEOFX com Efeitos — Metallic Red',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkTYaRrYQ-euyDk/',
+    imagem: IMG('275a317d25a349f68d21c77e31c43a65'),
+  },
+  {
+    id: 'guitarra-tagima-sixmart-vermelha-efeitos',
+    nome: 'Guitarra Stratocaster Tagima Sixmart Vermelha com Efeitos',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkTgWV5WR-Yty2e/',
+    imagem: IMG('636936ed2d5f472dba8f570e44b25ccf'),
+  },
+  {
+    id: 'guitarra-crafter-seoul-ii-sunburst',
+    nome: 'Guitarra Crafter Modern Seoul II Sunburst com Bag',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkKNjc831-G54hP/',
+    imagem: IMG('fa82f7f1f04641da825ecf643f3addd9'),
+  },
 ];
