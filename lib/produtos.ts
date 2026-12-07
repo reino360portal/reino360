@@ -2907,4 +2907,26 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xrVFgnEjY-0g0Mh/',
     imagem: IMG('9ed8a6b074a2437ab2bfb4b960f257dc'),
   },
+  {
+    id: 'suporte-chao-guitarra-violao-baixo-dobravel',
+    nome: 'Suporte de Chão para Guitarra, Violão e Baixo Dobrável',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrVoDrnw8-T0S7M/',
+    imagem: IMG('d356abcec6174ce89c3857b4ddc42ba9'),
+  },
+  {
+    id: 'suporte-chao-violao-guitarra-tubular-trava',
+    nome: 'Suporte de Chão Tubular com Trava para Violão, Guitarra e Baixo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrsAgW1m8-tTOjM/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/ca1ca294670443a8af286a0fc30c3376~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'suporte-chao-berto-violao-guitarra-aco',
+    nome: 'Suporte de Chão Bertô para Violão, Guitarra e Baixo — Aço Preto',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrg1GLDbW-P5Man/',
+    imagem: IMG('80ca58fb59b74dc98410ffc0898d881f'),
+  },
 ];
