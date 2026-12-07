@@ -2973,4 +2973,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xhegT7Epj-AAzN5/',
     imagem: IMG('aca81852ddb34309a1dbfcf1245be2cf'),
   },
+  {
+    id: 'suporte-chao-violao-guitarra-universal-trava',
+    nome: 'Suporte de Chão Universal para Violão, Guitarra e Baixo com Trava',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xh8m6cvXD-xw5E9/',
+    imagem: IMG('2f41db34bc8544f282167897b978f1e6'),
+  },
+  {
+    id: 'kit-pedal-sustain-estante-partitura',
+    nome: 'Kit Musical: Pedal Sustain Universal + Estante de Partitura',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhY79SdYT-FlrjN/',
+    imagem: IMG('68e9dee8ba394f0382e8055fd48b1fde'),
+  },
 ];
