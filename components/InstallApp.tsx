@@ -209,18 +209,20 @@ export function InstallAppCard() {
 
   return (
     <section className="install-card" aria-label="Instalar o aplicativo Reino360">
-      <div className="install-card-topo">
-        <img
-          src="/icon-192.png"
-          alt="Ícone do aplicativo Reino360"
-          width={54}
-          height={54}
-        />
-        <BotaoInstalar instalar={instalar} instalado={instalado} />
-      </div>
+      <img
+        src="/icon-192.png"
+        alt="Ícone do aplicativo Reino360"
+        width={76}
+        height={76}
+      />
       <div className="install-card-texto">
-        <p className="install-selo">O PORTAL NO SEU BOLSO</p>
-        <h2>Instale o aplicativo <span>REINO360</span></h2>
+        <div className="install-linha1">
+          <div className="install-titulos">
+            <p className="install-selo">O PORTAL NO SEU BOLSO</p>
+            <h2>Instale o aplicativo <span>REINO360</span></h2>
+          </div>
+          <BotaoInstalar instalar={instalar} instalado={instalado} />
+        </div>
         <p>
           TV, rádio, versículo do dia e os avisos da sua igreja, direto na
           tela do celular. É grátis.

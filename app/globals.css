@@ -7,14 +7,17 @@ header.site .menu-blocos-wrap { background: linear-gradient(135deg, #0a1030 0%, 
 .menu-blocos-wrap { padding: 0.7rem 0.2rem 0.1rem; }
 nav.menu-blocos { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 1fr; gap: 0.5rem; }
 nav.menu-blocos a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.05rem; text-align: center; color: #eef1ff; text-decoration: none; font-weight: 600; font-size: 0.78rem; line-height: 1.12; background: linear-gradient(180deg, rgba(38, 56, 130, 0.55), rgba(10, 16, 48, 0.9)); border: 1px solid rgba(96, 144, 255, 0.5); border-radius: 12px; padding: 0.24rem 0.25rem; box-shadow: 0 0 10px rgba(64, 110, 255, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.12); transition: all 0.15s ease; height: 100%; }
-nav.menu-blocos a .nav-ico { font-size: 0.9rem; line-height: 1; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5)); }
+nav.menu-blocos a .nav-ico { line-height: 0; color: #f5c542; }
+nav.menu-blocos a .nav-ico svg { width: 20px; height: 20px; }
+nav.menu-blocos a.nav-cta .nav-ico { color: #121a45; }
+nav.menu-blocos a.nav-entrar .nav-ico { color: #8fb8ff; }
 nav.menu-blocos a:hover { border-color: #f5c542; color: #ffd964; transform: translateY(-2px); box-shadow: 0 4px 14px rgba(245, 197, 66, 0.3); }
 nav.menu-blocos a.nav-cta { background: linear-gradient(180deg, #ffd964, #d99a16); color: #121a45; border-color: #ffe9a8; font-weight: 800; }
 nav.menu-blocos a.nav-cta:hover { color: #121a45; box-shadow: 0 4px 16px rgba(245, 197, 66, 0.55); }
 nav.menu-blocos a.nav-painel { border-color: #f5c542; color: #ffd964; background: linear-gradient(180deg, rgba(120, 88, 10, 0.45), rgba(10, 16, 48, 0.9)); }
 nav.menu-blocos a.nav-entrar { border-color: rgba(255, 255, 255, 0.55); }
 @media (max-width: 900px) { nav.menu-blocos { grid-template-columns: repeat(4, 1fr); } }
-@media (max-width: 560px) { nav.menu-blocos { grid-template-columns: repeat(4, 1fr); gap: 0.4rem; } nav.menu-blocos a { font-size: 0.62rem; padding: 0.1rem 0.1rem; border-radius: 10px; } nav.menu-blocos a .nav-ico { font-size: 0.68rem; } header.site .menu-blocos-wrap { padding: 0.7rem 0.9rem 0.8rem; } .menu-blocos-wrap { padding: 0.6rem 0.1rem 0; } }
+@media (max-width: 560px) { nav.menu-blocos { grid-template-columns: repeat(4, 1fr); gap: 0.4rem; } nav.menu-blocos a { font-size: 0.62rem; padding: 0.1rem 0.1rem; border-radius: 10px; } nav.menu-blocos a .nav-ico svg { width: 17px; height: 17px; } header.site .menu-blocos-wrap { padding: 0.7rem 0.9rem 0.8rem; } .menu-blocos-wrap { padding: 0.6rem 0.1rem 0; } }
 main { max-width: 1080px; margin: 0 auto; padding: 1.5rem; }
 footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top: 1px solid #26306b; }
 .hero-cover { width: 100%; height: auto; object-fit: cover; border-radius: 12px; display: block; }
@@ -171,16 +174,17 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
    página inicial. O prompt nativo nem sempre aparece (WhatsApp, Instagram,
    TikTok, iPhone, aviso dispensado) — por isso o botão abre um painel com
    o passo a passo quando o prompt não está disponível. */
-.install-card { display: flex; flex-direction: column; gap: 0.5rem; background: linear-gradient(180deg, #182460, #0b1136); border: 2px solid #f5c542; border-radius: 12px; padding: 0.85rem 0.9rem; margin: 1.5rem 0.25rem; box-shadow: 0 6px 22px rgba(0, 0, 0, 0.4); }
-.install-card-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
-.install-card img { width: 48px; height: 48px; border-radius: 12px; flex-shrink: 0; }
+.install-card { display: flex; flex-direction: row; align-items: flex-start; gap: 0.9rem; background: linear-gradient(180deg, #182460, #0b1136); border: 2px solid #f5c542; border-radius: 12px; padding: 0.85rem 0.95rem; margin: 1.5rem 0.25rem; box-shadow: 0 6px 22px rgba(0, 0, 0, 0.4); }
+.install-card img { width: 76px; height: 76px; border-radius: 16px; flex-shrink: 0; }
+.install-linha1 { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.8rem; }
 .install-card .install-selo { color: #f5c542; font-weight: 800; font-size: 0.66rem; letter-spacing: 0.24em; margin: 0 0 0.25rem; }
-.install-card h2 { margin: 0; color: #fff; font-size: 1.05rem; line-height: 1.25; }
+.install-card h2 { margin: 0; color: #fff; font-size: 1.02rem; line-height: 1.25; }
 .install-card h2 span { color: #f5c542; }
-.install-card p { margin: 0.15rem 0 0; color: #dfe4ff; font-size: 0.88rem; }
+.install-card p { margin: 0.35rem 0 0; color: #dfe4ff; font-size: 0.88rem; }
 .install-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.55rem; }
 .install-pills span { border: 1px solid rgba(245, 197, 66, 0.65); background: rgba(255, 255, 255, 0.06); color: #ffd964; font-weight: 700; font-size: 0.68rem; border-radius: 999px; padding: 0.22rem 0.55rem; white-space: nowrap; }
-.install-card .btn { background: linear-gradient(180deg, #ffd964, #d99a16); color: #121a45; border: 1px solid #ffe9a8; font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em; font-size: 0.82rem; padding: 0.55rem 1rem; }
+.install-card .btn { background: linear-gradient(180deg, #ffd964, #d99a16); color: #121a45; border: 1px solid #ffe9a8; font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em; font-size: 0.8rem; padding: 0.55rem 0.95rem; white-space: nowrap; }
+@media (max-width: 560px) { .install-card img { width: 62px; height: 62px; border-radius: 14px; } .install-card h2 { font-size: 0.97rem; } .install-card .btn { font-size: 0.72rem; padding: 0.5rem 0.75rem; } }
 .install-card .btn.instalado { background: #1d3a24; color: #8fe3a8; border-color: #2e7d32; text-transform: none; letter-spacing: normal; }
 .install-card-texto { flex: 1; min-width: 0; }
 
