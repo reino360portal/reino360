@@ -3156,4 +3156,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xk9h1Bne1-A5FP7/',
     imagem: IMG('2f8704c6d4a1424f9b3d601eed4b161a'),
   },
+  {
+    id: 'kit-guitarra-sonn-stratocaster-suporte',
+    nome: 'Kit Guitarra Elétrica Stratocaster Sonn + Suporte de Metal',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkVBPmcrb-VzeAK/',
+    imagem: IMG('300d834815c94908a11b66f3eab3a9c1'),
+  },
+  {
+    id: 'guitarra-ibanez-rgv250-jewel-blue',
+    nome: 'Guitarra Ibanez RG Standard RGV250 Jewel Blue',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkqvUNCeW-qaFLZ/',
+    imagem: IMG('8a45d75a3fe544c5a80331d326130287'),
+  },
 ];
