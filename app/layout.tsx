@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import InstallApp from '../components/InstallApp';
 import MenuNav from '../components/MenuNav';
 import ContadorOnline from '../components/ContadorOnline';
@@ -61,16 +60,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="pt-BR">
       <body>
         <header className="site">
-          <div className="header-top">
-            <Link className="logo" href="/">
-              REINO<span>360</span>
-            </Link>
-            <InstallApp />
-          </div>
           <MenuNav />
         </header>
         <main>{children}</main>
         <footer className="site">
+          <div className="footer-install">
+            <InstallApp />
+          </div>
           <p>Reino360 — Unindo igrejas e famílias através do amor de Cristo.</p>
           <p className="muted">Visitante é grátis. A igreja paga para criar sua página no portal.</p>
         </footer>
