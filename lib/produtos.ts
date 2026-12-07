@@ -3536,4 +3536,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xAhy4gRRe-5d2Dr/',
     imagem: IMG('bd2b4440cb404a3d808bd0910caf99a9'),
   },
+  {
+    id: 'gaita-hering-seductora-7980-dupla',
+    nome: 'Gaita Profissional Dupla Hering Seductora 7980 — 80 Vozes',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xADhdhE7v-CaMAx/',
+    imagem: IMG('9440a6459355440ba93498dba887ce88'),
+  },
+  {
+    id: 'gaita-hohner-hot-metal',
+    nome: 'Gaita de Boca Profissional Hohner Hot Metal',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAUtTFY2u-rXtQs/',
+    imagem: IMG('4650ee535ea2476b8689b4bab03f5af4'),
+  },
+  {
+    id: 'gaita-cromatica-easttop-emp12',
+    nome: 'Gaita Cromática Easttop Performer EMP12 48 Vozes com Case',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xADtuejjQ-Mjf0W/',
+    imagem: IMG('130dcb74bb504ae2a6e4c19a2916a97b'),
+  },
 ];
