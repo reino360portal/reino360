@@ -3760,4 +3760,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xDGXHGXf2-ydaWt/',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4c4ec6fa3e4e4839a3f780067b36e2b1~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'trompete-hs-musical-1048',
+    nome: 'Trompete HS Musical 1048 Sib Profissional',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDnnJLH1K-zs1sR/',
+    imagem: IMG('1cc50aa48fa5446987bfb498c946a17b'),
+  },
+  {
+    id: 'trompete-cornet-dasons-laqueado',
+    nome: 'Trompete Cornet Dasons Laqueado',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xD3jS7rXT-bXP4A/',
+    imagem: IMG('df8d37cba61247dfb15111b63aefb88d'),
+  },
 ];
