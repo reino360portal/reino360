@@ -8,6 +8,7 @@ import AnunciosDestaque from '../components/AnunciosDestaque';
 import { InstallAppCard } from '../components/InstallApp';
 import RadioTvOnline from '../components/RadioTvOnline';
 import RadioCapa from '../components/RadioCapa';
+import MenuBlocos from '../components/MenuBlocos';
 import { PLANS } from '../lib/types';
 import {
   DEFAULT_YOUTUBE_MUSIC_URL,
@@ -93,6 +94,11 @@ export default function Home() {
             primeiro toque. */}
         {radioEmbed && <RadioCapa radioEmbedUrl={radioEmbed} />}
       </div>
+
+      {/* Menu em blocos logo abaixo da capa (pedido do Waldir em
+          2026-12-06): quem abre o portal vê a capa na hora e encontra
+          os blocos do menu em seguida, fininhos. */}
+      <MenuBlocos />
 
       <section className="hero">
         <h1>Igrejas conectadas. Vidas transformadas.</h1>
