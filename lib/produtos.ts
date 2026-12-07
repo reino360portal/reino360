@@ -3718,4 +3718,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xDPUcC77b-QuShL/',
     imagem: IMG('16b27d6423a1453585d5788545adcf37'),
   },
+  {
+    id: 'trompete-hofma-htr50-dourado',
+    nome: 'Trompete Hofma by Eagle HTR50 Dourado com Case',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDH9D92AF-cmYKZ/',
+    imagem: IMG('f6668cfa59ad46d5be27abb59e36624b'),
+  },
+  {
+    id: 'trompete-bb-estudante-boquilha-7c',
+    nome: 'Trompete Bb Latão para Estudantes com Boquilha 7C e Estojo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDX8fJVuW-ntXYD/',
+    imagem: IMG('97dcf83610e64fe2a6a67991e926edb5'),
+  },
+  {
+    id: 'kit-trompete-tp200-estante',
+    nome: 'Kit Trompete TP 200 New York + Estante de Partitura',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xD4TpsxVH-QtZPc/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/1f70129c1f3e46429ca1bc1dfb0c7be8~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
