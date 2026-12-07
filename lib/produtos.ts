@@ -2696,6 +2696,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Envelope Dízimo 10% Trigo — 100 Unidades',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PkwxVpRTU-iZxBi/',
+    preco: 'R$ 16,50',
     imagem: IMG('e80c5fda68d4486ca49787d9b2cb2f80'),
   },
   {
@@ -2703,6 +2704,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 1.000 Envelopes de Segurança 26x36 Cinza',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PB8BSXFPk-6ZmWU/',
+    precoAntigo: 'R$ 96,00',
+    preco: 'R$ 51,04',
     imagem: IMG('ea944b19ea1c4c84a166b9eb4e898936'),
   },
   {
@@ -2710,6 +2713,7 @@ export const PRODUTOS: Produto[] = [
     nome: '100 Sacos Envelope Canguru 13x15 — Nota Fiscal',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PBNwNnYgN-aVliN/',
+    preco: 'R$ 39,90',
     imagem: IMG('11d5701f33f24eb681522046ccf50a42'),
   },
   {
@@ -2717,6 +2721,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Conjunto de 3 Poltronas para Púlpito de Igreja',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PByEuH2mU-gNwDh/',
+    precoAntigo: 'R$ 1.600,00',
+    preco: 'R$ 1.580,00',
     imagem: IMG('c6669d3149b244548deb2fb886c6d6b7'),
   },
   {
@@ -2724,6 +2730,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cadeira Iso Fixa — Igreja, Escola e Escritório',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PBHqAVetL-A3nMR/',
+    precoAntigo: 'R$ 109,98',
+    preco: 'R$ 89,98',
     imagem: IMG('f1fcd4fe9e63425e8e012b493cf8af84'),
   },
   {
@@ -2731,6 +2739,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Poltrona Decorativa Zaya Giratória',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PBQGW2fn1-pmI12/',
+    precoAntigo: 'R$ 706,90',
+    preco: 'R$ 686,90',
     imagem: IMG('6a3b97ee280d486780925a91b1c7b858'),
   },
   {
@@ -2738,6 +2748,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cadeira Israel para Igrejas e Auditórios',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PBsnakcKY-A9TLc/',
+    precoAntigo: 'R$ 291,80',
+    preco: 'R$ 248,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b7dffa19a97d4d918a27d3bed2aa5b3e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2746,6 +2758,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 2 Cadeiras Iso Empilháveis 120kg — Igreja e Escola',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PBGGf8yDu-Q7SxU/',
+    precoAntigo: 'R$ 229,90',
+    preco: 'R$ 209,90',
     imagem: IMG('446b9e5ccc094ac2ad501d731eef5340'),
   },
   {
@@ -2753,6 +2767,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Longarina Iso 4 Lugares — Igreja e Recepção',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95PBcutRg9c-YQBLD/',
+    precoAntigo: 'R$ 698,75',
+    preco: 'R$ 678,75',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/08969821f95a4e58ae135f3c28765cdc~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2761,6 +2777,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Ring Light + Microfone de Lapela + Tripé 2,10m',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PS2MNPT9E-C5sfk/',
+    precoAntigo: 'R$ 183,63',
+    preco: 'R$ 110,83',
     imagem: IMG('e1e193d3020040dba279459e4c3022d7'),
   },
   {
@@ -2768,6 +2786,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Retorno Sem Fio Dylan DSM-300 In Ear Duplo UHF',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSA1Y2kNS-wWjWI/',
+    precoAntigo: 'R$ 1.844,68',
+    preco: 'R$ 1.824,68',
     imagem: IMG('9d1ad3a5cfce4f16b6dbcad6d0e9ed6c'),
   },
   {
@@ -2775,6 +2795,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Retorno de Palco Sem Fio AKG WP300 In Ear',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSyRpA8JG-3N86E/',
+    precoAntigo: 'R$ 1.809,99',
+    preco: 'R$ 1.789,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c39d7669719f426f8f2f872ef0b4f363~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2783,6 +2805,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Fone KZ EDC Pro — Retorno de Palco Profissional',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSu5XUSve-vLTJy/',
+    precoAntigo: 'R$ 59,90',
+    preco: 'R$ 39,90',
     imagem: IMG('6fcd9d0af725453f902b907244e89b22'),
   },
   {
@@ -2790,6 +2814,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Fone KZ ZSN Pro — Retorno de Palco',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSHgfv6kg-eeM8C/',
+    precoAntigo: 'R$ 204,00',
+    preco: 'R$ 184,00',
     imagem: IMG('71c86c4b4721471b94ed918c10980cf0'),
   },
   {
@@ -2797,6 +2823,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio A8 UHF — Guitarra e Baixo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSgh5tPv9-tP8EY/',
+    precoAntigo: 'R$ 99,00',
+    preco: 'R$ 77,51',
     imagem: IMG('30583a6e48a646cfa0ee1afa21250f2f'),
   },
   {
@@ -2804,6 +2832,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio para Guitarra 2.4 GHz',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSnB2rAJD-LlXA4/',
+    precoAntigo: 'R$ 600,00',
+    preco: 'R$ 256,00',
     imagem: IMG('fa724d9d6b284746a6df18388214d09c'),
   },
   {
@@ -2811,6 +2841,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Monitor In-Ear Sem Fio M-VAVE WP-12 — 2 Receptores',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSv8dDtLh-DSpja/',
+    precoAntigo: 'R$ 260,00',
+    preco: 'R$ 144,00',
     imagem: IMG('d2ff31dbb9ee4677bf743c39b71fd5e9'),
   },
   {
@@ -2818,6 +2850,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Sistema Sem Fio Miwayer A8 — Guitarra, Baixo e Violino',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSc9aj6Ta-ci3YG/',
+    precoAntigo: 'R$ 199,00',
+    preco: 'R$ 37,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/7f1103c99c5e43fa9454f6193a948b8d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
@@ -2826,6 +2860,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio Joyo JW-03 — Guitarra e Violão',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSwfnpfmC-cEiXs/',
+    precoAntigo: 'R$ 500,00',
+    preco: 'R$ 215,99',
     imagem: IMG('62a2549a14da4a5bb19cf127791cb0da'),
   },
   {
@@ -2833,6 +2869,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Transmissor Sem Fio Guitarra, Baixo e Violão 2.4GHz',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95PSKssNQQR-VxU2X/',
+    precoAntigo: 'R$ 199,00',
+    preco: 'R$ 109,00',
     imagem: IMG('cf08aacc7d534e82b1989a8d940c9039'),
   },
   {
