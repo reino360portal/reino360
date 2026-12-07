@@ -3487,4 +3487,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xSqLALyry-sHGwg/',
     imagem: IMG('38058dfe91bf428ab598c009e3e2689d'),
   },
+  {
+    id: 'violino-orquezz-z110b-boxwood',
+    nome: 'Violino Orquezz 4/4 Laminado Rajado Z-110B Boxwood',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xSptVFavT-HwEkq/',
+    imagem: IMG('7ec9e69bf3234df68c421ebeb9067686'),
+  },
 ];
