@@ -3529,4 +3529,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xA2CKj8Kn-ZyIKe/',
     imagem: IMG('c1a1c6628de34a38b7321579935f0e63'),
   },
+  {
+    id: 'kit-saxofone-alto-dourado-completo',
+    nome: 'Kit Saxofone Alto Dourado Laqueado Completo com Estojo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAhy4gRRe-5d2Dr/',
+    imagem: IMG('bd2b4440cb404a3d808bd0910caf99a9'),
+  },
 ];
