@@ -1,16 +1,20 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getPublicNewsById } from '../../../lib/churches';
+import { getNoticiaPortal } from '../../../lib/noticias-portal';
 
-// Detalhe da notícia: mostra o texto completo na própria página e, se a
-// igreja informou um link de fonte, o botão "Ler na fonte".
+// Detalhe da notícia: mostra o texto completo na própria página. Vale
+// tanto pras notícias do portal (lib/noticias-portal) quanto pras das
+// igrejas (banco). Se houver link de fonte, mostra o botão "Ler na fonte";
+// notícia do portal mostra o nome da fonte.
 export default async function NoticiaPage({
   params,
 }: {
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const item = await getPublicNewsById(id);
+  const doPortal = getNoticiaPortal(id);
+  const item = doPortal ?? (await getPublicNewsById(id));
   if (!item) notFound();
   return (
     <>
@@ -41,6 +45,9 @@ export default async function NoticiaPage({
             Ler na fonte
           </a>
         </p>
+      )}
+      {doPortal?.source_name && (
+        <p className="muted">Fonte: {doPortal.source_name}</p>
       )}
     </>
   );
