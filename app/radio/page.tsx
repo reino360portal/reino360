@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import MediaPlayer from '../../components/MediaPlayer';
 import {
   DEFAULT_SPOTIFY_PLAYLIST_TITLE,
@@ -11,6 +11,7 @@ import {
   loadMediaItems,
   spotifyEmbedUrl,
   youtubeMusicEmbedUrl,
+  youtubeNocookieEmbedUrl,
 } from '../../lib/media';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
@@ -21,6 +22,27 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const [channel, setChannel] = useState<MediaChannel | null>(null);
   const [audios, setAudios] = useState<MediaItem[]>([]);
   const [churchName, setChurchName] = useState('');
+  const [comSom, setComSom] = useState(false);
+  const playerRef = useRef<HTMLIFrameElement>(null);
+
+  // Botão "Ouvir com som" do player principal: controla o som do
+  // embed do YouTube pela API do player (postMessage).
+  function alternarSom() {
+    const iframe = playerRef.current;
+    if (!iframe?.contentWindow) return;
+    const func = comSom ? 'mute' : 'unMute';
+    iframe.contentWindow.postMessage(
+      JSON.stringify({ event: 'command', func, args: [] }),
+      '*',
+    );
+    if (!comSom) {
+      iframe.contentWindow.postMessage(
+        JSON.stringify({ event: 'command', func: 'setVolume', args: [100] }),
+        '*',
+      );
+    }
+    setComSom(!comSom);
+  }
 
   useEffect(() => {
     (async () => {
@@ -49,6 +71,16 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const youtubeMusicUrl = youtubeMusicEmbedUrl(
     channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
   );
+  // Player principal da rádio (topo da página): quando NÃO há
+  // transmissão ao vivo de uma igreja, a rádio do portal fica NO AR
+  // com os louvores do YouTube tocando sozinhos (sem som; o botão
+  // "Ouvir com som" liga o áudio) — nada de "fora do ar", que era a
+  // primeira coisa que o visitante via (queixa do Waldir, 2026-12-06).
+  const radioAoVivoUrl = youtubeNocookieEmbedUrl(
+    channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
+    { autoplay: true, mute: true, loop: true, jsapi: true },
+  );
+  const igrejaAoVivo = Boolean(channel?.is_live && channel.live_url);
   // Playlist de louvor do Spotify: a da igreja, se configurada no painel;
   // senão, a playlist de exemplo do portal.
   const isDefaultSpotify = !channel?.spotify_playlist_url;
@@ -69,13 +101,46 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
       <p>Louvores, devocionais e programas ao vivo e gravados, direto no portal.</p>
 
       <h2>
-        {channel?.is_live ? <span className="live-badge">● NO AR</span> : 'Rádio ao vivo'}{' '}
-        {channel?.title ? `— ${channel.title}` : ''}
+        {igrejaAoVivo ? (
+          <>
+            <span className="live-badge">● NO AR</span>{' '}
+            {channel?.title ? `— ${channel.title}` : ''}
+          </>
+        ) : (
+          <>
+            <span className="live-badge">● NO AR</span> — Louvores tocando agora
+          </>
+        )}
       </h2>
-      {channel?.is_live && channel.live_url ? (
+      {igrejaAoVivo ? (
         <div className="card">
           <p>Aperte o play para ouvir a rádio ao vivo.</p>
-          <MediaPlayer url={channel.live_url} kind="audio" title={channel.title || 'Rádio ao vivo'} />
+          <MediaPlayer url={channel!.live_url!} kind="audio" title={channel?.title || 'Rádio ao vivo'} />
+        </div>
+      ) : radioAoVivoUrl ? (
+        <div className="card">
+          <p>
+            A rádio do portal está no ar: louvores tocando sem parar. Ela já
+            entra tocando sem som — toque no botão para ouvir.
+          </p>
+          <div className="video-wrap">
+            <iframe
+              ref={playerRef}
+              src={radioAoVivoUrl}
+              title="Rádio Reino360 — Louvores tocando agora"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+          <p>
+            <button type="button" className="btn" onClick={alternarSom}>
+              {comSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+            </button>
+          </p>
+          <p className="muted">
+            Quando uma igreja estiver transmitindo ao vivo, a transmissão
+            dela aparece neste espaço.
+          </p>
         </div>
       ) : (
         <div className="card">
@@ -88,32 +153,36 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
         </div>
       )}
 
-      <h2>Louvor no YouTube — músicas inteiras</h2>
-      <div className="card">
-        <h3>
-          {isDefaultYoutube
-            ? DEFAULT_YOUTUBE_MUSIC_TITLE
-            : 'Louvor da igreja no YouTube'}
-        </h3>
-        <p>
-          São louvores completos em sequência, sem precisar entrar em nenhuma
-          conta: é só apertar o play e deixar tocando. A igreja pode trocar
-          pelo próprio vídeo de louvor no painel, na aba &ldquo;TV, Rádio e
-          Podcast&rdquo;.
-        </p>
-        {youtubeMusicUrl ? (
-          <div className="video-wrap">
-            <iframe
-              src={youtubeMusicUrl}
-              title="Louvor no YouTube — músicas inteiras"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
+      {igrejaAoVivo && (
+        <>
+          <h2>Louvor no YouTube — músicas inteiras</h2>
+          <div className="card">
+            <h3>
+              {isDefaultYoutube
+                ? DEFAULT_YOUTUBE_MUSIC_TITLE
+                : 'Louvor da igreja no YouTube'}
+            </h3>
+            <p>
+              São louvores completos em sequência, sem precisar entrar em nenhuma
+              conta: é só apertar o play e deixar tocando. A igreja pode trocar
+              pelo próprio vídeo de louvor no painel, na aba &ldquo;TV, Rádio e
+              Podcast&rdquo;.
+            </p>
+            {youtubeMusicUrl ? (
+              <div className="video-wrap">
+                <iframe
+                  src={youtubeMusicUrl}
+                  title="Louvor no YouTube — músicas inteiras"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            ) : (
+              <p className="muted">Vídeo de louvor indisponível no momento.</p>
+            )}
           </div>
-        ) : (
-          <p className="muted">Vídeo de louvor indisponível no momento.</p>
-        )}
-      </div>
+        </>
+      )}
 
       <h2>Harpa Cristã — 1 hora de hinos</h2>
       <div className="card">
