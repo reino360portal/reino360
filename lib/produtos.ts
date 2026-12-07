@@ -3106,4 +3106,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xk6eWJnp2-BFvhq/',
     imagem: IMG('26956ee3b8664f07b64289653efef549'),
   },
+  {
+    id: 'microfone-sem-fio-duplo-mini-030',
+    nome: 'Microfone Sem Fio Profissional Dinâmico Duplo Mini 030',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkMKNYyfT-p2fc2/',
+    imagem: IMG('3bf062d14cce49488c697749947b246b'),
+  },
 ];
