@@ -3113,4 +3113,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xkMKNYyfT-p2fc2/',
     imagem: IMG('3bf062d14cce49488c697749947b246b'),
   },
+  {
+    id: 'guitarra-sonn-stratocaster-cabo',
+    nome: 'Guitarra Elétrica Sonn Stratocaster Clássica + Cabo P10',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkAFAgxaV-p5w1V/',
+    imagem: IMG('02f2e3aac483407db6f29f046b0ff84c'),
+  },
+  {
+    id: 'guitarra-lp-classic-preta-mlpbc6b',
+    nome: 'Guitarra LP Classic Elétrica Preta MLP-BC6B',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkUtKysKA-9U6CF/',
+    imagem: IMG('73cd7d5a60f4417a90a47e5cac409d63'),
+  },
+  {
+    id: 'guitarra-tagima-sixmart-bluetooth',
+    nome: 'Guitarra Tagima Sixmart MDSV Elétrica com Bluetooth',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkPQAU4Yp-5EW75/',
+    imagem: IMG('fce18ba698c8457384bf844ee45333f5'),
+  },
 ];
