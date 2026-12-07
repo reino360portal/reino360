@@ -3789,13 +3789,6 @@ export const PRODUTOS: Produto[] = [
     imagem: IMG('adc831521fcb4f40baeed7bd47c93687'),
   },
   {
-    id: 'trompete-pocket-jupiter-jpt416-usado',
-    nome: 'Trompete Pocket Jupiter JPT-416 Sib Original (Usado)',
-    categoria: 'Eletrônicos',
-    link: 'https://vt.tiktok.com/ZS95xUJEoSTwr-8aEMT/',
-    imagem: IMG('757e0066120b40b9a9176ab2e9a05145'),
-  },
-  {
     id: 'trombone-vara-harlem-novo',
     nome: 'Trombone de Vara Harlem Novo',
     categoria: 'Eletrônicos',
