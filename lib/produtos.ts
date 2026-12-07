@@ -3711,4 +3711,11 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xDyow8Mwp-AMxrD/',
     imagem: IMG('5036b32ecf1c4fdf9b2bb7f39d326172'),
   },
+  {
+    id: 'encordoamento-ernie-ball-power-slinky',
+    nome: 'Encordoamento Ernie Ball Power Slinky 011 Guitarra',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDPUcC77b-QuShL/',
+    imagem: IMG('16b27d6423a1453585d5788545adcf37'),
+  },
 ];
