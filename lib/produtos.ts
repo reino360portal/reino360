@@ -3739,4 +3739,25 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xD4TpsxVH-QtZPc/',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/1f70129c1f3e46429ca1bc1dfb0c7be8~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'trompete-laqueado-bb-case',
+    nome: 'Trompete Laqueado Bb Si Bemol com Case',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDbtvp126-VwpCn/',
+    imagem: IMG('1df4a4c06dcc4667b8f1f82c33376649'),
+  },
+  {
+    id: 'trompete-everton-ultimate-prata',
+    nome: 'Trompete Ever-Ton Ultimate Profissional Banho de Prata',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDqUYvwNX-LbvwB/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/561610a6a1504343bb452fdb224e04f7~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'bombo-batuka-30x16-preto',
+    nome: 'Bombo Batuka 30x16 Alumisteel Preto Pele Leitosa',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDGXHGXf2-ydaWt/',
+    imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4c4ec6fa3e4e4839a3f780067b36e2b1~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
 ];
