@@ -3515,4 +3515,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xAdLXYBbo-mTsJH/',
     imagem: IMG('6e1c39c58df841a985bba78babec0e24'),
   },
+  {
+    id: 'saxofone-alto-hofma-hsa400',
+    nome: 'Saxofone Alto Hofma by Eagle HSA400 com Estojo Luxo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xAN5443ey-MlsrU/',
+    imagem: IMG('117c46d774ca44159109c6507f4a79e6'),
+  },
+  {
+    id: 'saxofone-alto-custom-laqueado-dourado',
+    nome: 'Saxofone Alto Custom Laqueado Mi Bemol com Case Dourado',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xA2CKj8Kn-ZyIKe/',
+    imagem: IMG('c1a1c6628de34a38b7321579935f0e63'),
+  },
 ];
