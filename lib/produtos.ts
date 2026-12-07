@@ -3170,4 +3170,26 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xkqvUNCeW-qaFLZ/',
     imagem: IMG('8a45d75a3fe544c5a80331d326130287'),
   },
+  {
+    id: 'guitarra-epiphone-lespaul-special-e1',
+    nome: 'Guitarra Epiphone Les Paul Special Satin E1 Cherry Sunburst',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkgT3UbA6-14dvQ/',
+    imagem:
+      'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/63ec6154a30d44a68247ddbfcbc3625e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
+  },
+  {
+    id: 'guitarra-shelter-lespaul-s100w-preta',
+    nome: 'Guitarra Shelter Les Paul S100W Maple Preta',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkpFnNgy2-uakvG/',
+    imagem: IMG('4cb5d50283424440925fa7036eeebd7b'),
+  },
+  {
+    id: 'guitarra-queens-vermelha-amplificador',
+    nome: 'Guitarra Queen\'s Vermelha + Amplificador e Acessórios',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xkvFWV55u-jOBdB/',
+    imagem: IMG('5dd86943fea84889acbb0d9a4c03748b'),
+  },
 ];
