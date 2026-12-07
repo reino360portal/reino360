@@ -209,21 +209,57 @@ export function InstallAppCard() {
 
   return (
     <section className="install-card" aria-label="Instalar o aplicativo Reino360">
-      <div className="install-topo">
+      <div className="install-linha-topo">
         <img
           src="/icon-192.png"
           alt="Ícone do aplicativo Reino360"
-          width={64}
-          height={64}
+          width={84}
+          height={84}
         />
-        <BotaoInstalar instalar={instalar} instalado={instalado} />
+        <div className="install-divisor" aria-hidden="true" />
+        <div className="install-titulo-bloco">
+          <h2>Instale o aplicativo</h2>
+          <div className="install-logo-texto">
+            REINO<span>360</span>
+          </div>
+          <svg
+            className="install-swoosh"
+            viewBox="0 0 240 12"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path d="M2 2 Q 120 15 238 1 L 238 4 Q 120 17 2 6 Z" fill="#f5c542" />
+          </svg>
+        </div>
       </div>
-      <div className="install-centro">
-        <h2>Instale o aplicativo <span>REINO360</span></h2>
-        <p className="install-desc">
-          TV, rádio, versículo do dia e os avisos da sua igreja. É grátis.
-        </p>
-      </div>
+      <p className="install-desc">
+        TV, rádio, versículo do dia e os avisos da sua igreja. É grátis.
+      </p>
+      {instalado ? (
+        <button className="install-baixar" type="button" disabled>
+          ✓ Aplicativo instalado
+        </button>
+      ) : (
+        <button className="install-baixar" type="button" onClick={instalar}>
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#fff"
+            strokeWidth="2.4"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3v11" />
+            <path d="M6 9l6 6 6-6" />
+            <path d="M4 20h16" />
+          </svg>
+          <span className="install-baixar-divisor" aria-hidden="true" />
+          Baixar o Aplicativo
+        </button>
+      )}
       {mostrarPassos ? (
         <PainelPassos fechar={() => setMostrarPassos(false)} />
       ) : null}
