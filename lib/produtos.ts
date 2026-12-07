@@ -3340,4 +3340,32 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xBGYA9wsJ-CFs8F/',
     imagem: IMG('241299ed5e8c41f887eca15382e2796f'),
   },
+  {
+    id: 'kit-violao-nexa-38-iniciantes',
+    nome: 'Kit Violão Eletroacústico NEXA 38" para Iniciantes Completo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBnFsqRC2-d1qko/',
+    imagem: IMG('cc17ee4e76cf40d9abc718914a4cdb0b'),
+  },
+  {
+    id: 'violao-folk-41-cutaway-honeyburst',
+    nome: 'Violão Eletroacústico Folk 41" Cutaway Honeyburst com Capa',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBW463P27-kZ6Zb/',
+    imagem: IMG('a32b847f3cfb4b2db6e535b08929c858'),
+  },
+  {
+    id: 'kit-violao-vogga-vca103n',
+    nome: 'Kit Violão Vogga VCA103N Natural com Capa e Afinador',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBv8jHhkr-0pEMg/',
+    imagem: IMG('acadbdfb5e964d60afbb5415b9317a43'),
+  },
+  {
+    id: 'violao-mxt-qag41-natural-fosco',
+    nome: 'Violão Acústico MXT QAG41 Natural Fosco',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBwrtmp3U-4mtcu/',
+    imagem: IMG('8f439c573fc748fbab47ebe7741205cf'),
+  },
 ];
