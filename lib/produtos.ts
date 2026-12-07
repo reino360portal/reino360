@@ -2959,4 +2959,18 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/19957ecd20884bbb8f3c92a2a59e9297~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'estante-partitura-tablet-sm009lt',
+    nome: 'Estante de Partitura e Tablet Pedestal Sm009lt',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xroea6AUS-0R0SP/',
+    imagem: IMG('1f606ceddc2e4cbab07b6c49c0ff47f1'),
+  },
+  {
+    id: 'pedaleira-boss-gx100-multiefeitos',
+    nome: 'Pedaleira Boss GX-100 Multiefeitos para Guitarra e Baixo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhegT7Epj-AAzN5/',
+    imagem: IMG('aca81852ddb34309a1dbfcf1245be2cf'),
+  },
 ];
