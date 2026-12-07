@@ -16,6 +16,7 @@ import { getSupabase, isSupabaseConfigured } from '../lib/supabase';
 export default function ContadorOnline() {
   const [online, setOnline] = useState<number | null>(null);
   const [total, setTotal] = useState<number | null>(null);
+  const [instalados, setInstalados] = useState<number | null>(null);
 
   // Presença: quem está com o portal aberto neste momento.
   useEffect(() => {
@@ -68,6 +69,28 @@ export default function ContadorOnline() {
     })();
   }, []);
 
+  // Total de aplicativos instalados (migration 009): lê a chave
+  // "apps_instalados" da mesma tabela e ouve o evento do componente
+  // RegistrarInstalacao para atualizar na hora quando alguém instala.
+  useEffect(() => {
+    if (!isSupabaseConfigured()) return;
+    const supabase = getSupabase();
+    (async () => {
+      const { data } = await supabase
+        .from('site_stats')
+        .select('valor')
+        .eq('chave', 'apps_instalados')
+        .maybeSingle();
+      if (data && typeof data.valor === 'number') setInstalados(data.valor);
+    })();
+    function aoInstalar(e: Event) {
+      const total = (e as CustomEvent<{ total?: number }>).detail?.total;
+      if (typeof total === 'number') setInstalados(total);
+    }
+    window.addEventListener('reino360-instalou', aoInstalar);
+    return () => window.removeEventListener('reino360-instalou', aoInstalar);
+  }, []);
+
   // O selo aparece SEMPRE (desde o primeiro instante), mesmo enquanto
   // os números ainda estão carregando — antes ele só surgia depois
   // que a presença conectava, e o Waldir não o encontrava na tela.
@@ -84,6 +107,12 @@ export default function ContadorOnline() {
         {total !== null
           ? `${total.toLocaleString('pt-BR')} ${total === 1 ? 'acesso' : 'acessos'} ao portal`
           : 'acessos ao portal'}
+      </span>
+      <span className="contador-linha contador-total">
+        📲{' '}
+        {instalados !== null
+          ? `${instalados.toLocaleString('pt-BR')} ${instalados === 1 ? 'app instalado' : 'apps instalados'}`
+          : 'apps instalados'}
       </span>
     </div>
   );

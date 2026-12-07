@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Analytics } from '@vercel/analytics/next';
 import MenuNav from '../components/MenuNav';
 import ContadorOnline from '../components/ContadorOnline';
+import RegistrarInstalacao from '../components/RegistrarInstalacao';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </p>
         </footer>
         <ContadorOnline />
+        <RegistrarInstalacao />
         <Analytics />
       </body>
     </html>
