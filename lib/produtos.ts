@@ -4037,6 +4037,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Guitarra D\'Addario EXL110 .010-.046',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDreecvGU-6hbYe/',
+    precoAntigo: 'R$ 58,90',
+    preco: 'R$ 38,90',
     imagem: IMG('963ce0c8a08d45a58eeeb55a3194480c'),
   },
   {
@@ -4044,6 +4046,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Guitarra SG 010 Leve + Mi Extra e Palheta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDhGuEqQh-7xU8W/',
+    preco: 'R$ 34,86',
     imagem: IMG('e99d56c4a378459285b1b031ac2df0e0'),
   },
   {
@@ -4051,6 +4054,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Giannini Cobra Violão Aço Bronze 85/15',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDhro2SWy-N3kYk/',
+    precoAntigo: 'R$ 41,98',
+    preco: 'R$ 27,29',
     imagem: IMG('8f6c9825bcfb444b8ab6e41d47b39ef8'),
   },
   {
@@ -4058,6 +4063,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Jogo de Cordas Solez Brass 80/20 Violão SLAB10',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDARvyrur-EbUQa/',
+    precoAntigo: 'R$ 54,75',
+    preco: 'R$ 34,75',
     imagem: IMG('526c3777791d43649bfdc6f4aa3a34c7'),
   },
   {
@@ -4065,6 +4072,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cordas Guitarra D\'Addario XL EXL120-B .009-.042 + Extra',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDyow8Mwp-AMxrD/',
+    precoAntigo: 'R$ 77,75',
+    preco: 'R$ 57,75',
     imagem: IMG('5036b32ecf1c4fdf9b2bb7f39d326172'),
   },
   {
@@ -4072,6 +4081,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Encordoamento Ernie Ball Power Slinky 011 Guitarra',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDPUcC77b-QuShL/',
+    precoAntigo: 'R$ 68,00',
+    preco: 'R$ 41,20',
     imagem: IMG('16b27d6423a1453585d5788545adcf37'),
   },
   {
@@ -4079,6 +4090,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete Hofma by Eagle HTR50 Dourado com Case',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDH9D92AF-cmYKZ/',
+    precoAntigo: 'R$ 1.375,00',
+    preco: 'R$ 1.217,50',
     imagem: IMG('f6668cfa59ad46d5be27abb59e36624b'),
   },
   {
@@ -4086,6 +4099,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete Bb Latão para Estudantes com Boquilha 7C e Estojo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDX8fJVuW-ntXYD/',
+    precoAntigo: 'R$ 2.000,00',
+    preco: 'R$ 833,58',
     imagem: IMG('97dcf83610e64fe2a6a67991e926edb5'),
   },
   {
@@ -4093,6 +4108,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Trompete TP 200 New York + Estante de Partitura',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xD4TpsxVH-QtZPc/',
+    precoAntigo: 'R$ 988,00',
+    preco: 'R$ 968,00',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/1f70129c1f3e46429ca1bc1dfb0c7be8~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -4100,6 +4117,7 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete Laqueado Bb Si Bemol com Case',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDbtvp126-VwpCn/',
+    preco: 'R$ 885,50',
     imagem: IMG('1df4a4c06dcc4667b8f1f82c33376649'),
   },
   {
@@ -4107,6 +4125,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete Ever-Ton Ultimate Profissional Banho de Prata',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDqUYvwNX-LbvwB/',
+    precoAntigo: 'R$ 3.599,00',
+    preco: 'R$ 3.579,00',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/561610a6a1504343bb452fdb224e04f7~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -4114,6 +4134,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bombo Batuka 30x16 Alumisteel Preto Pele Leitosa',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDGXHGXf2-ydaWt/',
+    precoAntigo: 'R$ 244,90',
+    preco: 'R$ 224,90',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4c4ec6fa3e4e4839a3f780067b36e2b1~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -4121,6 +4143,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete HS Musical 1048 Sib Profissional',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDnnJLH1K-zs1sR/',
+    precoAntigo: 'R$ 4.580,00',
+    preco: 'R$ 4.560,00',
     imagem: IMG('1cc50aa48fa5446987bfb498c946a17b'),
   },
   {
@@ -4128,6 +4152,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete Cornet Dasons Laqueado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xD3jS7rXT-bXP4A/',
+    precoAntigo: 'R$ 1.505,00',
+    preco: 'R$ 1.485,00',
     imagem: IMG('df8d37cba61247dfb15111b63aefb88d'),
   },
   {
@@ -4135,6 +4161,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete Eagle TR504 Sib Dourado com Case',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xDK6XhrYp-hJRH0/',
+    precoAntigo: 'R$ 2.099,00',
+    preco: 'R$ 1.869,10',
     imagem: IMG('323b329a090e4e189ba731e6e34792d8'),
   },
   {
@@ -4142,6 +4170,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trompete Pocket VEDO ETR-330 com Boquilha 7C e Case',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xU19jAX6W-lKuoy/',
+    precoAntigo: 'R$ 1.500,00',
+    preco: 'R$ 778,50',
     imagem: IMG('adc831521fcb4f40baeed7bd47c93687'),
   },
   {
@@ -4149,6 +4179,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trombone de Vara Harlem Novo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xU8K24W2y-2YEz7/',
+    precoAntigo: 'R$ 1.870,00',
+    preco: 'R$ 1.850,00',
     imagem: IMG('42455958e52548b3861eba878c2a6add'),
   },
   {
@@ -4156,6 +4188,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trombone de Vara NY New York Calibre Largo Novo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xULBW5TdY-Shzyy/',
+    precoAntigo: 'R$ 2.190,00',
+    preco: 'R$ 2.170,00',
     imagem: IMG('f514663774754cd4988c950212aad630'),
   },
   {
@@ -4163,6 +4197,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trombone de Pisto TB 200P Dourado com Case New York',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xUFUhkBEA-GrFOS/',
+    precoAntigo: 'R$ 3.016,00',
+    preco: 'R$ 2.996,00',
     imagem: 'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0eb507f4e42644f588d76ce783123cee~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
   {
@@ -4170,6 +4206,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trombone de Vara Harmonics HSL-700L Dourado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xU22wAeVh-s8qGh/',
+    precoAntigo: 'R$ 1.470,15',
+    preco: 'R$ 1.450,15',
     imagem: IMG('5788f75197a84447bfac393cf685841b'),
   },
   {
@@ -4177,6 +4215,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trombone de Pisto Longo Tokai TP-300PG Prata e Dourado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xU6sxNRac-wbWgh/',
+    precoAntigo: 'R$ 5.790,00',
+    preco: 'R$ 5.770,00',
     imagem: IMG('6f82027b860b4ed6a3847f389cba9149'),
   },
   {
@@ -4184,6 +4224,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Trombone Baixo Michael Novo',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95xUhRfvwpd-ozq7U/',
+    precoAntigo: 'R$ 5.990,00',
+    preco: 'R$ 5.970,00',
     imagem: IMG('77658d41fd09495ab1cbe90b8acd82e6'),
   },
 ];
