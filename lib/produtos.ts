@@ -2879,4 +2879,18 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xrBwmNy7k-wsDTV/',
     imagem: IMG('8146c1efe22043a59c6f5e1ae278b0bc'),
   },
+  {
+    id: 'suporte-notebook-projetor-mesa-som-96cm',
+    nome: 'Suporte para Notebook, Projetor e Mesa de Som — 96 cm Ajustável',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xrPPQC3xY-d5Qry/',
+    imagem: IMG('80b5f16b65c1472cacdc1a38c556ab02'),
+  },
+  {
+    id: 'suporte-celular-pedestal-microfone',
+    nome: 'Suporte de Celular para Pedestal de Microfone',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xruFdP8WN-QxURZ/',
+    imagem: IMG('a9d020b68a784117846540d0e593224c'),
+  },
 ];
