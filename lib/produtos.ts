@@ -1341,6 +1341,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ativa Datrel 200W 10 Polegadas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvt1vKX56-G0Oj7/',
+    precoAntigo: 'R$ 1.341,72',
+    preco: 'R$ 1.109,06',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/3a2138323b804c10b923e9054797caf8~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1349,6 +1351,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 4 Caixas de Som para Ambientes — 520',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvp5TqRyM-VVgbq/',
+    precoAntigo: 'R$ 869,90',
+    preco: 'R$ 849,90',
     imagem: IMG('4dd4c5788c9f4ecaa8c30f8f4888ecac'),
   },
   {
@@ -1356,6 +1360,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ativa MXT 450W RMS Bluetooth DSP — 15"',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fv3LaqYpe-WHV48/',
+    precoAntigo: 'R$ 2.399,00',
+    preco: 'R$ 2.379,00',
     imagem: IMG('68cc991c68c346919e53920df8723fc7'),
   },
   {
@@ -1363,6 +1369,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 2 Caixas Retorno de Palco Passivas 225W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvKbnyqg5-sDRnp/',
+    precoAntigo: 'R$ 959,90',
+    preco: 'R$ 939,90',
     imagem: IMG('aa50595906a74f7e8559d9e813c6305c'),
   },
   {
@@ -1370,6 +1378,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Bluetooth Max 12 Preta JBL',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fvoVJ3WNw-vJRbj/',
+    precoAntigo: 'R$ 3.300,00',
+    preco: 'R$ 2.970,40',
     imagem: IMG('6ad2d7f1ae054b98b0947e57bcb56d2a'),
   },
   {
@@ -1377,6 +1387,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Caixa Ativa Sonn 15" 450W DSP + Cabo XLR',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fcNm1DEQN-WE16R/',
+    precoAntigo: 'R$ 2.369,00',
+    preco: 'R$ 1.979,00',
     imagem: IMG('7fae1c2f17ce4208b89f80696516f541'),
   },
   {
@@ -1384,6 +1396,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som com Mesa Amplificada TRX8 Bluetooth',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fc8fjP6SB-3Sdzr/',
+    precoAntigo: 'R$ 679,26',
+    preco: 'R$ 659,26',
     imagem: IMG('c1864e553ffb4865a02fb04887b334a5'),
   },
   {
@@ -1391,6 +1405,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som MXT 15" Ativa Bluetooth 350W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fc2RA3QB5-XmzvX/',
+    precoAntigo: 'R$ 1.699,00',
+    preco: 'R$ 1.679,00',
     imagem: IMG('3497487b76af4d498b7d6c3a74288f9f'),
   },
   {
@@ -1398,6 +1414,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit 12 Caixas Acústicas Frahm PS200 Pretas — 30W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fcMToua68-weGP9/',
+    precoAntigo: 'R$ 1.731,90',
+    preco: 'R$ 1.625,30',
     imagem: IMG('02df1363664a420bb7ae901c650a9598'),
   },
   {
@@ -1405,6 +1423,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa Acústica Ativa Yamaha DBR10 Preta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fcAwD7U4n-fHtqd/',
+    precoAntigo: 'R$ 3.788,00',
+    preco: 'R$ 3.768,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/2a6939fb4a784025900a9583f7f1c72d~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1413,6 +1433,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Kit Sonorização Frahm Área Gourmet Outdoor',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fc5TqUGgT-xJYi5/',
+    precoAntigo: 'R$ 9.045,99',
+    preco: 'R$ 8.079,99',
     imagem: IMG('07b2504587dc49d497a6f7cf8af36a8d'),
   },
   {
@@ -1420,6 +1442,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ambiente Frahm Outdoor 120W HS5 Preta',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fc5WksDJS-D1WnV/',
+    precoAntigo: 'R$ 799,90',
+    preco: 'R$ 769,90',
     imagem: IMG('8adc693e892b43b3b9f1bb6e735820a5'),
   },
   {
@@ -1427,6 +1451,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Ambiente MXT MXK-25 Branca 25W',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fcQHaURLL-NjJMv/',
+    precoAntigo: 'R$ 429,99',
+    preco: 'R$ 409,99',
     imagem: IMG('a82b8eef47314d26b88c1437f98afab4'),
   },
   {
@@ -1434,6 +1460,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som Imenso X74 380W com Tripé e 2 Microfones',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fcC33CnN4-XwUph/',
+    precoAntigo: 'R$ 4.000,00',
+    preco: 'R$ 1.880,00',
     imagem: IMG('bd58b64e366a4113811f1d3b5968c2a2'),
   },
   {
@@ -1441,6 +1469,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Par de Caixas de Som Ambiente Novik Neo 50W RMS',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fc4SfGRDb-xIf4I/',
+    precoAntigo: 'R$ 279,00',
+    preco: 'R$ 259,00',
     imagem: IMG('8323f8f87e9c4e6191ae07400924abec'),
   },
   {
@@ -1448,6 +1478,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Caixa de Som FAM com Microfone e Iluminação Colorida',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fcnynr6LL-6fb2S/',
+    precoAntigo: 'R$ 484,99',
+    preco: 'R$ 464,99',
     imagem: IMG('0ab61f51520b419ab08c1b469b346336'),
   },
   {
@@ -1455,6 +1487,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Rack Studio ASK L19 — Mesa de Som Amplificador',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fcKn6EGyq-zLRbe/',
+    precoAntigo: 'R$ 179,00',
+    preco: 'R$ 159,00',
     imagem: IMG('83a5922cbfab42a79a98b34aa474f25e'),
   },
   {
@@ -1462,6 +1496,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Rack para Periféricos 19" RK-P19 com Rodas',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fc3yA9HYp-XO4NT/',
+    precoAntigo: 'R$ 273,90',
+    preco: 'R$ 253,90',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/721e238da246442fbb0136c45709cf0e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1470,6 +1506,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Hard Case Rack Periférico Profissional 4U — 30 cm',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f31xfmjhc-Z483X/',
+    precoAntigo: 'R$ 859,99',
+    preco: 'R$ 839,99',
     imagem: IMG('ed4a40c6043247739524942154b11dea'),
   },
   {
@@ -1477,6 +1515,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Hard Case Rack Periférico Profissional 2U — 40 cm',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3FhrA5tN-1XTF1/',
+    precoAntigo: 'R$ 1.059,99',
+    preco: 'R$ 1.039,99',
     imagem: IMG('552b8b56c601442cbbd87fafaa80cc81'),
   },
   {
@@ -1484,6 +1524,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Rack ASK M19L para Periféricos',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3YAC3UvE-SCxo1/',
+    precoAntigo: 'R$ 210,00',
+    preco: 'R$ 190,00',
     imagem: IMG('8e077808b4ac475a9dcc2eca3337963a'),
   },
   {
@@ -1491,6 +1533,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Rack para Periféricos ASK M19L',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f36Rob8jg-xXJKi/',
+    precoAntigo: 'R$ 339,99',
+    preco: 'R$ 319,99',
     imagem: IMG('91d7ba691a3f4fd790d51d56bffe9eb8'),
   },
   {
@@ -1498,6 +1542,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Estante de Aço Reforçada 300 kg — 3 a 6 Andares',
     categoria: 'Artigos',
     link: 'https://vt.tiktok.com/ZS95f3DSCBPX5-OzNCJ/',
+    precoAntigo: 'R$ 364,00',
+    preco: 'R$ 109,89',
     imagem: IMG('48f0aeb74eab4999acdb94b568585f05'),
   },
   {
@@ -1505,6 +1551,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'CajónTeria MB Percuteria — Cajón com Bumbo, Caixa e Bongôs',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3XoNGgbv-OwjpA/',
+    precoAntigo: 'R$ 1.227,52',
+    preco: 'R$ 1.207,52',
     imagem: IMG('905831d88b804ee8b5b93a364e5caba3'),
   },
   {
@@ -1512,6 +1560,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cajón FSA Strike SK1000 Natural Acústico',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3XtpYofu-xfFLg/',
+    precoAntigo: 'R$ 419,00',
+    preco: 'R$ 399,00',
     imagem: IMG('4e6befc9fd964f6f9095e300689cd546'),
   },
   {
@@ -1519,6 +1569,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cajón LUEN Jumbo Drum Imbuia Acústico',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3G7DxRKu-68Yho/',
+    precoAntigo: 'R$ 890,00',
+    preco: 'R$ 870,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/1c0c2efc9a604e8ab706363022303330~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1527,6 +1579,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Par de Congas 11" e 12" Natural com Suporte New York',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3GF6gTDn-mZUsW/',
+    precoAntigo: 'R$ 3.744,00',
+    preco: 'R$ 3.724,00',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/64ee819d908b47b59e02731c1eb81805~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1535,6 +1589,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Cajón Profissional Acústico Hit Sound Inclinado',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3cJ95Bfd-C2aou/',
+    precoAntigo: 'R$ 406,00',
+    preco: 'R$ 386,00',
     imagem: IMG('045c1abcc02c46abbb0fbc39c662e32c'),
   },
   {
@@ -1542,6 +1598,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Carrilhão de 24 Notas Profissional Witler Drums',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95f3wFYdfVC-AIYBN/',
+    precoAntigo: 'R$ 134,99',
+    preco: 'R$ 114,99',
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/044ab01ad0b14e41bfd58721f5e0085e~tplv-o3syd03w52-resize-jpeg:800:800.jpeg',
   },
@@ -1550,6 +1608,8 @@ export const PRODUTOS: Produto[] = [
     nome: 'Bateria Eletrônica D-Tech Nexus E-Drums',
     categoria: 'Eletrônicos',
     link: 'https://vt.tiktok.com/ZS95fTdPqtYJH-jr8sL/',
+    precoAntigo: 'R$ 3.199,90',
+    preco: 'R$ 2.779,40',
     imagem: IMG('bcd077f32d2441a8b0b91236a49ce51f'),
   },
   {
