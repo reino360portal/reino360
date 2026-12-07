@@ -2995,4 +2995,11 @@ export const PRODUTOS: Produto[] = [
     imagem:
       'https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0aababa2e8424c4899832fdf2b403898~tplv-o3syd03w52-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=2408c917&shcp=32ce9e9e&idc=my&from=604555543',
   },
+  {
+    id: 'pedaleira-mvave-mk300-multiefeitos',
+    nome: 'Pedaleira Multiefeitos M-VAVE MK-300 com Bateria Interna',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xhf7rQpFF-tCzw0/',
+    imagem: IMG('ddd629a783f448f2bc41c943ba1f1755'),
+  },
 ];
