@@ -3312,4 +3312,32 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xBQoN3LA7-4gK0D/',
     imagem: IMG('721624d5fb404e58bdf914ed71a347d9'),
   },
+  {
+    id: 'kit-violao-completo-capotraste-72pecas-b',
+    nome: 'Kit Violão Completo com Capotraste — 72 Peças (outro vendedor)',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBXymB57F-uvJsj/',
+    imagem: IMG('4eca26fa434549088b185a61f653cb10'),
+  },
+  {
+    id: 'kit-violao-completo-capotraste-72pecas-c',
+    nome: 'Kit Violão Completo com Capotraste — 72 Peças (outro vendedor)',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBq2v8nX7-6ddHm/',
+    imagem: IMG('eb92cb998bbd4e2392c31052fc722b05'),
+  },
+  {
+    id: 'kit-violao-completo-capotraste-72pecas-d',
+    nome: 'Kit Violão Completo com Capotraste — 72 Peças (outro vendedor)',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBbotor9c-bwJmU/',
+    imagem: IMG('de4ed8c43ba84ea7b584760bd34c1d8e'),
+  },
+  {
+    id: 'contrabaixo-tagima-millenium-5-cordas',
+    nome: 'Contrabaixo Elétrico Tagima Millenium 5 Cordas Ativo',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xBGYA9wsJ-CFs8F/',
+    imagem: IMG('241299ed5e8c41f887eca15382e2796f'),
+  },
 ];
