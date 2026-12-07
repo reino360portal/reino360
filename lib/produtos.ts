@@ -3669,4 +3669,32 @@ export const PRODUTOS: Produto[] = [
     link: 'https://vt.tiktok.com/ZS95xDLxNm1nE-NMoU4/',
     imagem: IMG('e8bf2d131fe2431a972371197731be12'),
   },
+  {
+    id: 'encordoamento-nig-n63-guitarra',
+    nome: 'Encordoamento Guitarra NIG .009 N63 + 2 Palhetas',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xD6U2R3KL-lQx06/',
+    imagem: IMG('ebf6fdde7b404a0c985bc9cc014c9d26'),
+  },
+  {
+    id: 'encordoamento-daddario-exl110',
+    nome: 'Encordoamento Guitarra D\'Addario EXL110 .010-.046',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDreecvGU-6hbYe/',
+    imagem: IMG('963ce0c8a08d45a58eeeb55a3194480c'),
+  },
+  {
+    id: 'encordoamento-sg-010-leve-palheta',
+    nome: 'Encordoamento Guitarra SG 010 Leve + Mi Extra e Palheta',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDhGuEqQh-7xU8W/',
+    imagem: IMG('e99d56c4a378459285b1b031ac2df0e0'),
+  },
+  {
+    id: 'encordoamento-giannini-cobra-bronze',
+    nome: 'Encordoamento Giannini Cobra Violão Aço Bronze 85/15',
+    categoria: 'Eletrônicos',
+    link: 'https://vt.tiktok.com/ZS95xDhro2SWy-N3kYk/',
+    imagem: IMG('8f6c9825bcfb444b8ab6e41d47b39ef8'),
+  },
 ];
