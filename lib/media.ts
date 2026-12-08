@@ -127,6 +127,39 @@ export const DEFAULT_YOUTUBE_MUSIC_TITLE =
 // programação antes de repetir.
 export const RADIO_INTERNACIONAL_VIDEO_ID = 'GGAT2r4Ki14';
 
+// Duração aproximada (segundos) de cada vídeo da programação da rádio,
+// usada para sortear um ponto de início sem cair no fim do vídeo.
+export const RADIO_DURACAO_SEGUNDOS: Record<string, number> = {
+  FFf1KgRoGbI: 5340, // Louvores Gospel 2026 (~1h29)
+  GGAT2r4Ki14: 12480, // Worship internacional (~3h28)
+};
+
+// IDs da programação padrão da rádio, na ordem normal de exibição.
+export const RADIO_PROGRAMACAO_IDS: string[] = [
+  'FFf1KgRoGbI',
+  RADIO_INTERNACIONAL_VIDEO_ID,
+];
+
+// Sorteia a entrada da rádio (pedido do Waldir em 2026-12-08): a cada
+// visita, um vídeo da programação começa primeiro, num ponto aleatório
+// dele — assim quem entra (ou volta) não ouve sempre os mesmos louvores
+// na mesma ordem desde o começo.
+export function embaralharRadio(ids: string[]): {
+  id: string;
+  inicio: number;
+  restantes: string[];
+} {
+  const ordem = [...ids];
+  for (let i = ordem.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [ordem[i], ordem[j]] = [ordem[j], ordem[i]];
+  }
+  const [id, ...restantes] = ordem;
+  const duracao = RADIO_DURACAO_SEGUNDOS[id] ?? 3600;
+  const inicio = Math.floor(Math.random() * Math.max(60, duracao - 240));
+  return { id, inicio, restantes };
+}
+
 // Opções de reprodução do embed do YouTube. Navegadores bloqueiam
 // autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro
 // playlist com o mesmo ID do vídeo. jsapi liga a API do player
@@ -140,6 +173,9 @@ export interface YoutubeEmbedOptions {
   // Vídeos extras tocados em sequência depois do vídeo principal
   // (entram no parâmetro playlist do embed, junto com o loop).
   playlistIds?: string[];
+  // Segundo em que o primeiro vídeo começa (parâmetro start) — a rádio
+  // usa para entrar num ponto sorteado do louvor, não sempre no início.
+  startSeconds?: number;
 }
 
 // URL de embed do YouTube sem rastreadores (youtube-nocookie), como o
@@ -159,13 +195,19 @@ export function youtubeNocookieEmbedUrl(
   const base = `https://www.youtube-nocookie.com/embed/${id}`;
   if (
     !options ||
-    (!options.autoplay && !options.mute && !options.loop && !options.jsapi)
+    (!options.autoplay &&
+      !options.mute &&
+      !options.loop &&
+      !options.jsapi &&
+      !options.startSeconds)
   ) {
     return base;
   }
   const params = new URLSearchParams();
   if (options.autoplay) params.set('autoplay', '1');
   if (options.mute) params.set('mute', '1');
+  if (options.startSeconds)
+    params.set('start', String(Math.floor(options.startSeconds)));
   if (options.loop) {
     params.set('loop', '1');
     params.set('playlist', [id, ...(options.playlistIds ?? [])].join(','));

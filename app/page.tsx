@@ -15,6 +15,7 @@ import {
   DEFAULT_YOUTUBE_MUSIC_URL,
   PREGACAO_DESTAQUE,
   RADIO_INTERNACIONAL_VIDEO_ID,
+  RADIO_PROGRAMACAO_IDS,
   youtubeNocookieEmbedUrl,
 } from '../lib/media';
 
@@ -95,7 +96,12 @@ export default function Home() {
             do Dia (pedido do Waldir em 2026-12-06): quem abre o portal
             já vê a rádio na capa, tocando sem som; o som liga no
             primeiro toque. */}
-        {radioEmbed && <RadioCapa radioEmbedUrl={radioEmbed} />}
+        {radioEmbed && (
+          <RadioCapa
+            radioEmbedUrl={radioEmbed}
+            radioVideoIds={RADIO_PROGRAMACAO_IDS}
+          />
+        )}
       </div>
 
       {/* Menu em blocos logo abaixo da capa (pedido do Waldir em

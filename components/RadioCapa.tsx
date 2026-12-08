@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { embaralharRadio, youtubeNocookieEmbedUrl } from '../lib/media';
 
 // Rádio Online num cantinho da CAPA principal (pedido do Waldir em
 // 2026-12-06): no mesmo lugar onde ficava o Devocional do Dia (canto
@@ -11,10 +12,36 @@ import { useEffect, useRef, useState } from 'react';
 // botãozinho sob o player também liga/desliga o som. Se a TV (mais
 // abaixo na página) for ouvida, ela avisa por evento e a rádio
 // silencia, para nunca tocar os dois ao mesmo tempo.
-export default function RadioCapa({ radioEmbedUrl }: { radioEmbedUrl: string }) {
+export default function RadioCapa({
+  radioEmbedUrl,
+  radioVideoIds,
+}: {
+  radioEmbedUrl: string;
+  // IDs da programação da rádio: quando presentes, a entrada é sorteada
+  // a cada visita (vídeo inicial + ponto de início aleatórios).
+  radioVideoIds?: string[];
+}) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const mexeuNoSom = useRef(false);
   const [ouvindo, setOuvindo] = useState(false);
+  const [src, setSrc] = useState(radioEmbedUrl);
+
+  // Entrada sorteada da rádio (pedido do Waldir em 2026-12-08): roda só
+  // no aparelho da pessoa, uma vez, ao abrir o portal.
+  useEffect(() => {
+    if (!radioVideoIds || radioVideoIds.length === 0) return;
+    const sorteio = embaralharRadio(radioVideoIds);
+    const url = youtubeNocookieEmbedUrl(sorteio.id, {
+      autoplay: true,
+      mute: true,
+      loop: true,
+      jsapi: true,
+      playlistIds: sorteio.restantes,
+      startSeconds: sorteio.inicio,
+    });
+    if (url) setSrc(url);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   function enviar(func: string, args: unknown[] = []) {
     const iframe = iframeRef.current;
@@ -71,7 +98,7 @@ export default function RadioCapa({ radioEmbedUrl }: { radioEmbedUrl: string }) 
       <div className="radio-capa-player">
         <iframe
           ref={iframeRef}
-          src={radioEmbedUrl}
+          src={src}
           title="Rádio Online Reino360 — Louvores Gospel"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen

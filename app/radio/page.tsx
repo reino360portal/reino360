@@ -8,6 +8,8 @@ import {
   DEFAULT_YOUTUBE_MUSIC_TITLE,
   DEFAULT_YOUTUBE_MUSIC_URL,
   RADIO_INTERNACIONAL_VIDEO_ID,
+  RADIO_PROGRAMACAO_IDS,
+  embaralharRadio,
   loadChannel,
   loadMediaItems,
   spotifyEmbedUrl,
@@ -77,18 +79,41 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   // com os louvores do YouTube tocando sozinhos (sem som; o botão
   // "Ouvir com som" liga o áudio) — nada de "fora do ar", que era a
   // primeira coisa que o visitante via (queixa do Waldir, 2026-12-06).
-  const radioAoVivoUrl = youtubeNocookieEmbedUrl(
-    channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
-    {
-      autoplay: true,
-      mute: true,
-      loop: true,
-      jsapi: true,
-      // Na programação padrão do portal, depois dos louvores gospel
-      // entra a coletânea de worship internacional (quase 6h no total).
-      playlistIds: isDefaultYoutube ? [RADIO_INTERNACIONAL_VIDEO_ID] : undefined,
-    },
-  );
+  // Entrada sorteada da rádio (pedido do Waldir em 2026-12-08): a cada
+  // visita, sorteia o vídeo inicial e o ponto de início da programação.
+  const [sorteioRadio, setSorteioRadio] = useState<{
+    id: string;
+    inicio: number;
+    restantes: string[];
+  } | null>(null);
+  useEffect(() => {
+    setSorteioRadio(embaralharRadio(RADIO_PROGRAMACAO_IDS));
+  }, []);
+
+  const radioAoVivoUrl =
+    isDefaultYoutube && sorteioRadio
+      ? youtubeNocookieEmbedUrl(sorteioRadio.id, {
+          autoplay: true,
+          mute: true,
+          loop: true,
+          jsapi: true,
+          playlistIds: sorteioRadio.restantes,
+          startSeconds: sorteioRadio.inicio,
+        })
+      : youtubeNocookieEmbedUrl(
+          channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
+          {
+            autoplay: true,
+            mute: true,
+            loop: true,
+            jsapi: true,
+            // Na programação padrão do portal, depois dos louvores gospel
+            // entra a coletânea de worship internacional (quase 6h no total).
+            playlistIds: isDefaultYoutube
+              ? [RADIO_INTERNACIONAL_VIDEO_ID]
+              : undefined,
+          },
+        );
   const igrejaAoVivo = Boolean(channel?.is_live && channel.live_url);
   // Playlist de louvor do Spotify: a da igreja, se configurada no painel;
   // senão, a playlist de exemplo do portal.
