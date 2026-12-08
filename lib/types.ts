@@ -1,5 +1,7 @@
 export type ChurchPlan = 'pro' | 'master';
 
+export type ChurchTipo = 'igreja' | 'associacao';
+
 export interface Church {
   id: string;
   owner_id: string;
@@ -11,6 +13,7 @@ export interface Church {
   description: string | null;
   plan: ChurchPlan;
   plan_status: 'ativa' | 'pendente' | 'cancelada';
+  tipo?: ChurchTipo;
   created_at: string;
 }
 

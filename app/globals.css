@@ -120,6 +120,10 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .verse-day blockquote { font-size: 1.25rem; font-style: italic; color: #fff; margin: 1rem 0 0.5rem; }
 .verse-day cite { color: #f5c542; font-style: normal; font-weight: 700; }
 .live-badge { color: #ff5a5a; font-weight: 800; letter-spacing: 0.05em; }
+.tipo-badge { display: inline-block; vertical-align: middle; background: #f5c542; color: #121a45; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.06em; padding: 0.18rem 0.5rem; border-radius: 999px; }
+.filtro-chips { margin: 0.8rem 0 1.1rem; }
+.filtro-chips .chip { display: inline-block; padding: 0.42rem 1rem; border-radius: 999px; border: 1px solid #f5c542; color: #f5c542; text-decoration: none; font-weight: 700; font-size: 0.9rem; }
+.filtro-chips .chip.ativo { background: #f5c542; color: #121a45; }
 .studio-video { width: 100%; max-height: 360px; border-radius: 12px; background: #000; margin: 0.5rem 0; }
 .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
 .product-card { background: #121a45; border: 1px solid #f5c542; border-radius: 12px; padding: 1rem; display: flex; flex-direction: column; }

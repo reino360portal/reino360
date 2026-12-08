@@ -14,6 +14,9 @@ export default async function ChurchPublicPage({ params }: { params: { slug: str
     <>
       <h1>
         {church.name}{' '}
+        {(church.tipo ?? 'igreja') === 'associacao' && (
+          <span className="tipo-badge">ASSOCIAÇÃO</span>
+        )}{' '}
         {tvChannel?.is_live && <span className="live-badge">● AO VIVO</span>}
       </h1>
       <p>{[church.address, church.city, church.state].filter(Boolean).join(' — ')}</p>
@@ -42,7 +45,7 @@ export default async function ChurchPublicPage({ params }: { params: { slug: str
         </div>
       )}
       <p className="muted">
-        Esta é a página pública da igreja dentro do portal Reino360.
+        Esta é a página pública {(church.tipo ?? 'igreja') === 'associacao' ? 'desta associação' : 'da igreja'} dentro do portal Reino360.
       </p>
     </>
   );
