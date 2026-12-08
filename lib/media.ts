@@ -116,7 +116,16 @@ export const DEFAULT_YOUTUBE_MUSIC_VIDEO_ID = 'FFf1KgRoGbI';
 export const DEFAULT_YOUTUBE_MUSIC_URL =
   'https://www.youtube.com/watch?v=FFf1KgRoGbI';
 export const DEFAULT_YOUTUBE_MUSIC_TITLE =
-  'LOUVORES GOSPEL 2026 — 1h30 de Adoração';
+  'Louvores Gospel e Worship Internacional — quase 6h de adoração';
+
+// Vídeo de worship internacional da programação da rádio (pedido do
+// Waldir em 2026-12-08): coletânea com mais de 3 horas de louvores em
+// inglês (Hillsong, Elevation Worship, Bethel Music, Kari Jobe,
+// Lauren Daigle). Ele entra na sequência do embed (parâmetro playlist)
+// logo depois do vídeo brasileiro: a rádio toca 1h30 de louvor gospel
+// + a coletânea internacional, e recomeça — quase 6 horas de
+// programação antes de repetir.
+export const RADIO_INTERNACIONAL_VIDEO_ID = 'GGAT2r4Ki14';
 
 // Opções de reprodução do embed do YouTube. Navegadores bloqueiam
 // autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro
@@ -128,6 +137,9 @@ export interface YoutubeEmbedOptions {
   mute?: boolean;
   loop?: boolean;
   jsapi?: boolean;
+  // Vídeos extras tocados em sequência depois do vídeo principal
+  // (entram no parâmetro playlist do embed, junto com o loop).
+  playlistIds?: string[];
 }
 
 // URL de embed do YouTube sem rastreadores (youtube-nocookie), como o
@@ -156,7 +168,7 @@ export function youtubeNocookieEmbedUrl(
   if (options.mute) params.set('mute', '1');
   if (options.loop) {
     params.set('loop', '1');
-    params.set('playlist', id);
+    params.set('playlist', [id, ...(options.playlistIds ?? [])].join(','));
   }
   if (options.jsapi) params.set('enablejsapi', '1');
   return `${base}?${params.toString()}`;

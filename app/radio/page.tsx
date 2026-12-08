@@ -7,6 +7,7 @@ import {
   DEFAULT_SPOTIFY_PLAYLIST_URL,
   DEFAULT_YOUTUBE_MUSIC_TITLE,
   DEFAULT_YOUTUBE_MUSIC_URL,
+  RADIO_INTERNACIONAL_VIDEO_ID,
   loadChannel,
   loadMediaItems,
   spotifyEmbedUrl,
@@ -78,7 +79,15 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   // primeira coisa que o visitante via (queixa do Waldir, 2026-12-06).
   const radioAoVivoUrl = youtubeNocookieEmbedUrl(
     channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
-    { autoplay: true, mute: true, loop: true, jsapi: true },
+    {
+      autoplay: true,
+      mute: true,
+      loop: true,
+      jsapi: true,
+      // Na programação padrão do portal, depois dos louvores gospel
+      // entra a coletânea de worship internacional (quase 6h no total).
+      playlistIds: isDefaultYoutube ? [RADIO_INTERNACIONAL_VIDEO_ID] : undefined,
+    },
   );
   const igrejaAoVivo = Boolean(channel?.is_live && channel.live_url);
   // Playlist de louvor do Spotify: a da igreja, se configurada no painel;

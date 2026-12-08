@@ -14,6 +14,7 @@ import { PLANS } from '../lib/types';
 import {
   DEFAULT_YOUTUBE_MUSIC_URL,
   PREGACAO_DESTAQUE,
+  RADIO_INTERNACIONAL_VIDEO_ID,
   youtubeNocookieEmbedUrl,
 } from '../lib/media';
 
@@ -56,6 +57,7 @@ export default function Home() {
     mute: true,
     loop: true,
     jsapi: true,
+    playlistIds: [RADIO_INTERNACIONAL_VIDEO_ID],
   });
   const tvEmbed = youtubeNocookieEmbedUrl(PREGACAO_DESTAQUE.media_url, {
     autoplay: true,
