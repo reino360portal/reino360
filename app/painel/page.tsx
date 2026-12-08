@@ -5,6 +5,7 @@ import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
 import { getVersiculoDoDia } from '../../lib/versiculo-do-dia';
 import { linkWhatsApp, mensagemAviso, mensagemVersiculoDoDia, normalizarTelefoneWaMe } from '../../lib/enviar';
 import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type NewsItem, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
+import PagamentoAutomaticoAsaas from '../../components/PagamentoAutomaticoAsaas';
 
 type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'noticias' | 'enviar' | 'chat' | 'ia' | 'midia';
 
@@ -305,6 +306,10 @@ export default function PainelPage() {
             <button key={t.id} className={tab === t.id ? 'active' : ''} onClick={() => setTab(t.id)}>{t.label}</button>
           ))}
         </div>
+      )}
+
+      {church && church.plan_status === 'pendente' && (
+        <PagamentoAutomaticoAsaas slug={church.slug} nomeIgreja={church.name} plan={church.plan} />
       )}
 
       {tab === 'resumo' && church && (
