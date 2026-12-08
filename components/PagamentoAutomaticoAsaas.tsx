@@ -29,6 +29,7 @@ export default function PagamentoAutomaticoAsaas({
   const [erro, setErro] = useState('');
   const [pix, setPix] = useState<PixAsaas | null>(null);
   const [copiado, setCopiado] = useState(false);
+  const [cpfCnpj, setCpfCnpj] = useState('');
 
   useEffect(() => {
     let ativo = true;
@@ -46,6 +47,11 @@ export default function PagamentoAutomaticoAsaas({
   }, []);
 
   async function gerar() {
+    const doc = cpfCnpj.replace(/\D/g, '');
+    if (doc.length !== 11 && doc.length !== 14) {
+      setErro('Preencha o CPF (11 números) ou o CNPJ (14 números) de quem vai pagar — o sistema de pagamentos exige esse dado para gerar o Pix.');
+      return;
+    }
     setGerando(true);
     setErro('');
     try {
@@ -57,6 +63,7 @@ export default function PagamentoAutomaticoAsaas({
         body: JSON.stringify({
           nome: nomeIgreja,
           email: userData.user?.email,
+          cpfCnpj: doc,
           plano: plan,
           slug,
         }),
@@ -102,11 +109,22 @@ export default function PagamentoAutomaticoAsaas({
         automaticamente, sem precisar enviar comprovante.
       </p>
       {!pix && (
-        <p>
-          <button className="btn" type="button" onClick={gerar} disabled={gerando}>
-            {gerando ? 'Gerando o Pix...' : 'Gerar Pix da assinatura'}
-          </button>
-        </p>
+        <>
+          <label>
+            CPF ou CNPJ de quem vai pagar
+            <input
+              value={cpfCnpj}
+              onChange={(e) => setCpfCnpj(e.target.value)}
+              placeholder="Somente números"
+              inputMode="numeric"
+            />
+          </label>
+          <p>
+            <button className="btn" type="button" onClick={gerar} disabled={gerando}>
+              {gerando ? 'Gerando o Pix...' : 'Gerar Pix da assinatura'}
+            </button>
+          </p>
+        </>
       )}
       {erro && <p className="error">{erro}</p>}
       {pix && (
