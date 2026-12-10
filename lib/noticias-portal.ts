@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'rosa-de-saron-premio-multishow-casa-gospel',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      "Rosa de Saron vence o Prêmio Multishow 2026 na categoria Gospel do Ano com a música 'Casa'",
+    summary:
+      'A banda Rosa de Saron venceu o Prêmio Multishow 2026 na categoria Gospel do Ano com a canção Casa. O resultado foi anunciado na cerimônia de quarta-feira (9), no Rio de Janeiro, e confirmado na lista oficial de vencedores.',
+    content:
+      'A música cristã brasileira teve uma noite de destaque nesta quarta-feira, dia 9 de dezembro: a banda Rosa de Saron venceu o Prêmio Multishow 2026 na categoria Gospel do Ano com a canção Casa. A cerimônia, a 33ª edição da premiação, foi realizada no Rio de Janeiro, com apresentação de Tadeu Schmidt e Kenya Sade e transmissão pela TV Globo, pelo Multishow e pelo Globoplay.\\n\\nCasa disputou o troféu com outras cinco produções: Ah, Jesus / Coração Igual ao Teu, de Julliany Souza; Gratidão, de Thalles Roberto; Ídolos, de Eli Soares; Ovelha em Treinamento, de Isadora Pompeo; e Um Novo Dia, de Pregador Luo com Expressão Ativa e Cuca Beats. A vitória foi confirmada na lista oficial publicada pelo gshow e repercutida pela imprensa musical.\\n\\nFundado em 1988, em Campinas (SP), no movimento da Renovação Carismática Católica, o Rosa de Saron é formado por Bruno Faglioni, Eduardo Faro, Rogério Feltrin e Wellington Greve, o Grevão. Com 38 anos de estrada unindo rock e mensagem de fé, a banda leva o prêmio como mais um reconhecimento nacional da força da música gospel no país.',
+    source_url: null,
+    source_name: 'Pulsar Notícias',
+    published_at: '2026-12-10T11:00:00.000Z',
+    created_at: '2026-12-10T11:00:00.000Z',
+  },
+  {
+    id: 'hosana-brasil-cancao-nova-75-mil-fieis',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Hosana Brasil começa hoje na Canção Nova e espera mais de 75 mil fiéis, com Padre Fábio de Melo e Rosa de Saron',
+    summary:
+      'A 22ª edição do acampamento Hosana Brasil começa nesta quinta-feira (10) na sede da Canção Nova, em Cachoeira Paulista (SP), com expectativa de mais de 75 mil participantes. O evento gratuito vai até domingo (13).',
+    content:
+      'Começa nesta quinta-feira, dia 10 de dezembro, a 22ª edição do Hosana Brasil, um dos maiores acampamentos católicos do país, realizado na sede da Comunidade Canção Nova, em Cachoeira Paulista, no interior de São Paulo. A expectativa dos organizadores é reunir mais de 75 mil fiéis ao longo de quatro dias de programação gratuita e aberta ao público.\\n\\nO tema deste ano é A força que vem do céu nos garante a vitória, inspirado na passagem de 1 Macabeus 3,19. A programação reúne missas, pregações, adoração ao Santíssimo, luau, shows e uma Cantata de Natal já na noite de abertura. Na sexta-feira (11), às 23h30, quem sobe ao palco é a banda Rosa de Saron.\\n\\nUm dos momentos mais aguardados é o retorno do Padre Fábio de Melo, que no ano passado cancelou sua participação por motivos de saúde. Desta vez, a pregação dele está marcada para o domingo (13), às 8h30, antes da missa de encerramento com o Padre Roger Luís. A sede da Canção Nova fica na Avenida João Paulo II, no bairro Alto da Bela Vista.',
+    source_url: null,
+    source_name: 'G1',
+    published_at: '2026-12-10T11:00:00.000Z',
+    created_at: '2026-12-10T11:00:00.000Z',
+  },
+  {
+    id: 'reveillon-cuiaba-parque-das-aguas-gospel',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Réveillon da Família em Cuiabá terá noite cristã gratuita no Parque das Águas, com Lukas Agostinho e bênção do Padre Paulo Ricardo',
+    summary:
+      'A Prefeitura de Cuiabá divulgou a programação do Réveillon da Família 2027: festa gratuita no dia 31 de dezembro, no Parque das Águas, com música cristã, momento de oração à meia-noite e show de encerramento do cantor gospel Lukas Agostinho.',
+    content:
+      'Cuiabá vai virar o ano em clima de fé e família. A Prefeitura divulgou a programação do Réveillon da Família 2027, que acontece no dia 31 de dezembro, a partir das 18h, no Parque das Águas, com entrada gratuita. O formato cristão, voltado às famílias, repete a proposta da edição anterior, que reuniu cerca de 40 mil pessoas.\\n\\nA noite abre com talentos locais, como o Ministério Todo Louvor e o Ministério da IBPAZ. Às 20h20, o Padre Paulo Ricardo conduz uma bênção especial às famílias, seguida do show do cantor Rodrigo Ferreira, às 20h30. Às 22h20, o grupo Pagode Restaura assume o palco, e às 23h50 um pastor conduz um momento de reflexão e oração coletiva antes da contagem regressiva e da queima de fogos.\\n\\nDepois da virada, quem fecha a celebração é o cantor gospel Lukas Agostinho, com show da 0h10 à 1h40. Para receber o público, a avenida em frente ao parque será interditada e haverá reforço de segurança, brigadistas e ambulâncias.',
+    source_url: null,
+    source_name: 'Prefeitura de Cuiabá',
+    published_at: '2026-12-10T11:00:00.000Z',
+    created_at: '2026-12-10T11:00:00.000Z',
+  },
+  {
+    id: 'esperanca-salvador-will-graham-35-mil',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Esperança Salvador une 1.400 igrejas e reúne mais de 35 mil pessoas para ouvir o Evangelho com Will Graham',
+    summary:
+      'A campanha evangelística Esperança Salvador reuniu mais de 35 mil pessoas na capital baiana, com o apoio de mais de 1.400 igrejas. O evangelista Will Graham pregou sobre o amor de Jesus, e mais de 6 mil crianças participaram do FestiKids.',
+    content:
+      'Mais de 35 mil pessoas se reuniram em Salvador (BA) para a campanha evangelística Esperança Salvador, conduzida pelo evangelista Will Graham nos dias 13 e 14 de novembro, nas proximidades do Centro de Convenções da capital baiana. A notícia foi destaque nesta semana em veículos cristãos que repercutiram o balanço do evento.\\n\\nA mobilização contou com o apoio da Associação Evangelística Billy Graham (BGEA) e de mais de 1.400 igrejas de Salvador e região, que prepararam voluntários durante meses e organizaram 386 ônibus gratuitos para levar o público. Nas pregações, Will Graham falou do amor de Jesus, do sacrifício da cruz e do convite a voltar para Deus.\\n\\nA programação infantil FestiKids reuniu mais de 6 mil crianças, com louvor e ensino bíblico. A música ficou por conta de artistas como Charity Gayle, Jahaziel Band, Theo Rubia e Paulo César Baruk. Ao final das mensagens, conselheiros treinados oraram com quem respondeu ao apelo e encaminharam as pessoas às igrejas locais — um testemunho da força da unidade entre as igrejas.',
+    source_url: null,
+    source_name: 'Connect Christ',
+    published_at: '2026-12-10T11:00:00.000Z',
+    created_at: '2026-12-10T11:00:00.000Z',
+  },
+  {
     id: 'globo-especial-gospel-fe-em-cena',
     church_id: '',
     church_name: 'Reino360',
