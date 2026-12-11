@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'marcha-para-jesus-rio-2027-primeiras-atracoes',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Marcha Para Jesus do Rio anuncia as primeiras atrações da 20ª edição, marcada para 22 de maio de 2027',
+    summary:
+      'A Marcha Para Jesus do Rio de Janeiro chega à 20ª edição no dia 22 de maio de 2027 e já confirmou os cinco primeiros nomes da música gospel: Thalles Roberto, Maria Marçal, Midian Lima, Paulo Neto e Samuel Eleotério.',
+    content:
+      'A 20ª edição da Marcha Para Jesus do Rio de Janeiro já tem data e os primeiros nomes confirmados. O encontro será no dia 22 de maio de 2027, um sábado, a partir das 14h, com concentração na Avenida Presidente Vargas, na altura da Avenida Passos, no Centro, e caminhada até a Praça da Apoteose, onde um palco receberá mais de oito horas de louvor e adoração. O evento é gratuito e faz parte do calendário oficial da cidade.\\n\\nAs cinco primeiras participações musicais anunciadas são Thalles Roberto, Maria Marçal, Midian Lima, Paulo Neto e Samuel Eleotério — artistas de gerações e estilos diferentes da música cristã. O anúncio foi feito durante reunião do Conselho de Ministros do Rio de Janeiro (Comerj), organizador da Marcha, presidido pelo pastor Leandro Silva. Samuel Eleotério, destaque da edição deste ano, já confirmou que o público pode esperar muita alegria no retorno ao evento.\\n\\nSegundo o pastor Leandro Silva, a edição de 2026 reuniu mais de 300 mil pessoas nas ruas do Centro do Rio. Para 2027, a expectativa é de uma edição histórica, à altura de duas décadas de história, com ainda mais igrejas e famílias envolvidas. Novos anúncios da programação devem ser feitos nos próximos meses.',
+    source_url: null,
+    source_name: 'Portal Cantares',
+    published_at: '2026-12-11T11:00:00.000Z',
+    created_at: '2026-12-11T11:00:00.000Z',
+  },
+  {
+    id: 'celebra-lauro-2026-gabriela-rocha-dia-evangelico',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Celebra Lauro reúne Gabriela Rocha e bandas locais hoje em Lauro de Freitas, em homenagem ao Dia do Evangélico',
+    summary:
+      'Lauro de Freitas (BA) realiza nesta quinta-feira (11) a segunda edição do Celebra Lauro, na Praça da Matriz, com Gabriela Rocha, Nengo Vieira e bandas locais, em homenagem ao Dia do Evangélico.',
+    content:
+      'A cidade de Lauro de Freitas, na Bahia, vive nesta quinta-feira, dia 11 de dezembro, uma noite de louvor e comunhão com a segunda edição do Celebra Lauro. O evento, promovido pela Prefeitura em homenagem ao Dia do Evangélico, celebrado em 30 de novembro, acontece na Praça João Tiago dos Santos, a Praça da Matriz, no Centro, e deve reunir fiéis, famílias e comunidades cristãs de toda a região.\\n\\nEntre as atrações confirmadas estão Gabriela Rocha, um dos maiores nomes da música gospel brasileira, além de Marcos Semeadores, Nengo Vieira, Walkíria Nunes e Lorena Souza. Bandas locais também terão espaço na programação para apresentar seus talentos e compartilhar mensagens de fé com o público.\\n\\nOrganizado pela Secretaria Municipal de Cultura, Lazer, Juventude e Esporte pelo segundo ano consecutivo, o Celebra Lauro quer transformar a praça em um grande espaço de celebração, unindo gerações em uma noite de oração, adoração, gratidão e renovação de propósitos.',
+    source_url: null,
+    source_name: 'Prefeitura de Lauro de Freitas',
+    published_at: '2026-12-11T11:00:00.000Z',
+    created_at: '2026-12-11T11:00:00.000Z',
+  },
+  {
+    id: 'juristas-evangelicos-pedem-veto-pl-biblia',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Juristas evangélicos pedem veto ao projeto da Bíblia e alertam para riscos à liberdade religiosa',
+    summary:
+      'A Anajure e o Instituto Brasileiro de Direito e Religião pediram o veto integral ao PL 4.606/2019, que proíbe alterações no texto da Bíblia. Para as entidades, cabe às igrejas, e não ao Estado, zelar pelo texto sagrado. O presidente tem até 24 de dezembro para decidir.',
+    content:
+      'Duas entidades ligadas ao meio jurídico evangélico pediram o veto integral ao Projeto de Lei 4.606/2019, o projeto que proíbe alterações nos textos da Bíblia Sagrada e garante a livre pregação do seu conteúdo. A Associação Nacional de Juristas Evangélicos (Anajure) e o Instituto Brasileiro de Direito e Religião (IBDR) reconhecem a importância de preservar as Escrituras, mas alertam que a proposta pode ter o efeito contrário ao pretendido.\\n\\nO projeto, do deputado Pastor Sargento Isidório (Avante-BA), foi aprovado pelo Senado no dia 2 de dezembro e enviado à sanção presidencial no dia 4. Segundo o Senado, o presidente Lula tem até 24 de dezembro para sancionar ou vetar. Em nota técnica, a Anajure aponta problemas constitucionais: a expressão sobre manuscritos canônicos reconhecidos pelas igrejas cristãs exigiria que o Estado definisse quais igrejas são cristãs e quais manuscritos são válidos, com impacto sobre a autonomia das igrejas e o trabalho de tradução da Bíblia.\\n\\nO IBDR lembra ainda que os cânones são diferentes entre as tradições: a Bíblia protestante tem 66 livros, a católica, 73, e as ortodoxas têm particularidades próprias — o que poderia gerar conflitos na aplicação da lei. O diretor-presidente da Sociedade Bíblica do Brasil, reverendo Erní Walter Seibert, também ponderou que proteger o texto bíblico não é, necessariamente, uma atribuição do Estado. Se houver veto, o Congresso ainda poderá mantê-lo ou derrubá-lo.',
+    source_url: null,
+    source_name: 'Guiame',
+    published_at: '2026-12-11T11:00:00.000Z',
+    created_at: '2026-12-11T11:00:00.000Z',
+  },
+  {
+    id: 'pastor-condenado-china-biblias-em-audio',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Pastor é condenado a seis anos e meio de prisão na China por distribuir Bíblias em áudio',
+    summary:
+      'O pastor Huang Yizi, da Igreja Fengwo, foi condenado a seis anos e seis meses de prisão na China por distribuir aparelhos de áudio com a Bíblia e suas pregações. Ele estava detido havia mais de 17 meses, e a organização China Aid classificou a sentença como perseguição religiosa.',
+    content:
+      'Um pastor chinês foi condenado a seis anos e seis meses de prisão por distribuir aparelhos de áudio com gravações da Bíblia e de suas pregações. A sentença de Huang Yizi, pastor da Igreja Fengwo, foi anunciada na terça-feira, dia 8, em audiência por videoconferência no Tribunal Popular do Condado de Pingyang, na província de Zhejiang. Familiares e outros cristãos foram impedidos de acompanhar a sessão presencialmente.\\n\\nHuang, de 52 anos, foi preso em junho de 2025, acusado de operações comerciais ilegais por entregar os aparelhos aos membros da igreja — embora, segundo fontes próximas ao caso, os aparelhos não fossem vendidos nem gerassem lucro. Antes da sentença, a filha do pastor pediu orações nas redes sociais: a família não pôde visitá-lo em mais de 17 meses de detenção e anseia pelo reencontro.\\n\\nO pastor já havia sido preso em 2015, depois de se manifestar contra uma campanha do governo que removeu cruzes de mais de mil igrejas em Zhejiang. Para Bob Fu, presidente da organização China Aid, a nova condenação é uma flagrante perseguição religiosa: pregar o Evangelho não é crime. O caso volta a chamar a atenção do mundo para a situação dos cristãos na China às vésperas do Natal — e pede a intercessão da Igreja.',
+    source_url: null,
+    source_name: 'Guiame',
+    published_at: '2026-12-11T11:00:00.000Z',
+    created_at: '2026-12-11T11:00:00.000Z',
+  },
+  {
     id: 'rosa-de-saron-premio-multishow-casa-gospel',
     church_id: '',
     church_name: 'Reino360',
