@@ -58,6 +58,11 @@ footer.site { text-align: center; padding: 2rem 1rem; color: #9aa3c7; border-top
 .radio-capa { position: absolute; left: 3%; bottom: 17%; width: 30%; max-width: 176px; min-width: 128px; z-index: 3; display: flex; flex-direction: column; gap: 0.2rem; }
 .radio-capa-titulo { margin: 0; text-align: center; font-size: 0.68rem; font-weight: 800; color: #f5c542; line-height: 1.1; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9); pointer-events: none; }
 .radio-capa-player { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; border: 2px solid #f5c542; background: #000; }
+/* Capa fixa da rádio (pedido do Waldir em 2026-12-12): a arte oficial
+   do Reino360 com "RÁDIO ONLINE" fica fixa por cima do player — a
+   rádio é som; quem vê é a marca, não a imagem do vídeo do YouTube.
+   Os intervalos (versículo/anúncio) têm z-index 2 e entram por cima. */
+.radio-capa-fixa { position: absolute; inset: 0; z-index: 1; background: #0a1440 url('/capa-radio.jpg') center / cover no-repeat; pointer-events: none; }
 .radio-capa-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 .radio-capa-botao { align-self: center; font-size: 0.58rem; font-weight: 700; color: #121a45; background: #f5c542; border: 0; border-radius: 999px; padding: 0.18rem 0.6rem; cursor: pointer; line-height: 1.2; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45); }
 @media (max-width: 768px) {

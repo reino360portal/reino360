@@ -184,6 +184,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
             />
+            <div className="radio-capa-fixa" aria-hidden="true" />
             {versiculoAtivo && (
               <div
                 className="versiculo-radio"
