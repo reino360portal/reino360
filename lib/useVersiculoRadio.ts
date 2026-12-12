@@ -43,8 +43,9 @@ export function useVersiculoRadio(options: {
   const recebeuEventoRef = useRef(false);
   const acumuladoRef = useRef(0);
   const indiceRef = useRef(0);
-  // Conta os intervalos já exibidos: ímpar = vez do anúncio da rádio,
-  // par = vez do versículo (alternância pedida em 2026-12-12).
+  // Conta os intervalos já exibidos. Sequência pedida pelo Waldir em
+  // 2026-12-12: tocam ~3 louvores → entra o ANÚNCIO; mais ~3 louvores →
+  // entra o VERSÍCULO; e repete. Par = anúncio, ímpar = versículo.
   const intervaloRef = useRef(0);
   const montadoEmRef = useRef(Date.now());
   // Getters/callbacks sempre atuais, sem recriar os efeitos a cada render.
@@ -67,8 +68,8 @@ export function useVersiculoRadio(options: {
 
   const dispararVersiculo = useCallback(() => {
     if (ativoRef.current) return;
-    // Intervalos alternados: um versículo, um anúncio, um versículo...
-    const vezDoAnuncio = intervaloRef.current % 2 === 1;
+    // Sequência: 1º intervalo = anúncio, 2º = versículo, e alterna.
+    const vezDoAnuncio = intervaloRef.current % 2 === 0;
     let url: string;
     if (vezDoAnuncio) {
       url = ANUNCIO_RADIO_URL;
@@ -84,24 +85,6 @@ export function useVersiculoRadio(options: {
     ativoRef.current = true;
     setVersiculoUrl(url);
     setVersiculoAtivo(true);
-  }, [enviar]);
-
-  // Anúncio de abertura (pedido do Waldir em 2026-12-12): TODA vez que
-  // alguém conecta a rádio, o anúncio aparece primeiro, antes dos
-  // louvores seguirem. Dispara uma vez por montagem do player (cada
-  // abertura de página = uma conexão). Depois dele, o próximo intervalo
-  // cronometrado volta a ser um versículo (intervaloRef em 2).
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      if (ativoRef.current) return;
-      intervaloRef.current = 2;
-      enviar('pauseVideo');
-      acumuladoRef.current = 0;
-      ativoRef.current = true;
-      setVersiculoUrl(ANUNCIO_RADIO_URL);
-      setVersiculoAtivo(true);
-    }, 2500);
-    return () => window.clearTimeout(timer);
   }, [enviar]);
 
   // Fim (ou erro) do vídeo do versículo: some o versículo e o louvor

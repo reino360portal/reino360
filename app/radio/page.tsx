@@ -208,8 +208,8 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
             </button>
           </p>
           <p className="muted">
-            ✨ A cada 15 minutos, a rádio faz uma pausa para um versículo
-            para meditar ou um recado do portal.
+            ✨ De três em três louvores, a rádio faz uma pausa: um recado
+            do portal ou um versículo para meditar.
           </p>
           <p className="muted">
             Quando uma igreja estiver transmitindo ao vivo, a transmissão
