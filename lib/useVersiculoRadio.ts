@@ -4,50 +4,62 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { RefObject } from 'react';
 import {
   ANUNCIO_RADIO_URL,
+  RADIO_MUSICAS,
   VERSICULOS_RADIO_URLS,
-  VERSICULO_RADIO_INTERVALO_SEGUNDOS,
 } from './media';
+import type { MusicaRadio } from './media';
 
-// Versículo narrado da rádio (pedido do Waldir em 2026-12-12): a cada
-// VERSICULO_RADIO_INTERVALO_SEGUNDOS de louvor efetivamente tocando, o
-// player do YouTube pausa e um vídeo curto de versículo (gravado por
-// ele) aparece POR CIMA do player — o iframe continua montado atrás,
-// pausado, para o louvor retomar do ponto em que parou. Como os vídeos
-// da programação são compilações longas (vários louvores dentro de um
-// vídeo só), o intervalo é por TEMPO de reprodução, não por música.
+// Rádio MÚSICA POR MÚSICA (pedido do Waldir em 2026-12-12): o site
+// comanda a fila de louvores (RADIO_MUSICAS) — cada música é um vídeo
+// do YouTube carregado por vez no MESMO player (loadVideoById). Quando
+// uma música termina (evento ENDED do player; ou, como trava de
+// segurança, o tempo dela + margem), o site carrega a próxima.
+// A cada 3 músicas, em vez da próxima, entra um INTERVALO por cima do
+// player: 3 músicas → ANÚNCIO da rádio; mais 3 → VERSÍCULO; e repete.
+// Assim o intervalo cai sempre no vão entre uma música e outra, nunca
+// no meio — que era a queixa dele com os vídeos longos de coletânea.
 //
-// Como o hook sabe que o louvor está tocando: pelo protocolo de eventos
-// do embed do YouTube (enablejsapi=1). A página envia o handshake
-// {"event":"listening","id":"reino360-radio"} para o iframe e passa a
-// receber {"event":"onStateChange","info":N} (1=tocando, 2=pausado,
-// 0=fim) e {"event":"infoDelivery","info":{playerState,...}}. Sem
-// nenhum evento em 10s (autoplay bloqueado para a API, por exemplo),
-// vale o fallback: presume-se tocando enquanto o componente estiver
-// montado, com a aba visível e fora do modo versículo.
+// O nome do hook ficou o histórico (useVersiculoRadio) porque os dois
+// players (capa e /radio) já o usam; a API pública é a mesma, com o
+// acréscimo de `entradaId` (a primeira música da fila sorteada, que o
+// componente usa para montar o src inicial do iframe).
+
+function embaralharMusicas(): MusicaRadio[] {
+  const fila = [...RADIO_MUSICAS];
+  for (let i = fila.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [fila[i], fila[j]] = [fila[j], fila[i]];
+  }
+  return fila;
+}
+
 export function useVersiculoRadio(options: {
   iframeRef: RefObject<HTMLIFrameElement>;
   // Getter do estado atual do som da rádio no componente dono do player.
   somLigado: () => boolean;
   // Chamado quando a TV liga o som (evento 'reino360-tv-som'): o hook
-  // já silencia o vídeo do versículo; o componente usa o callback para
+  // já silencia o vídeo do intervalo; o componente usa o callback para
   // sincronizar o próprio estado de som (e o iframe).
   onSomDesligado?: () => void;
+  // Quando false, a fila não comanda o player (ex.: /radio exibindo o
+  // vídeo de louvor configurado por uma igreja). Padrão: true.
+  filaAtiva?: boolean;
 }) {
   const { iframeRef, somLigado, onSomDesligado } = options;
+  const filaAtiva = options.filaAtiva !== false;
   const [versiculoAtivo, setVersiculoAtivo] = useState(false);
   const [versiculoUrl, setVersiculoUrl] = useState(VERSICULOS_RADIO_URLS[0]);
+  const [entradaId, setEntradaId] = useState<string | null>(null);
   const versiculoRef = useRef<HTMLVideoElement>(null);
 
   const ativoRef = useRef(false);
-  const tocandoRef = useRef(false);
-  const recebeuEventoRef = useRef(false);
-  const acumuladoRef = useRef(0);
-  const indiceRef = useRef(0);
-  // Conta os intervalos já exibidos. Sequência pedida pelo Waldir em
-  // 2026-12-12: tocam ~3 louvores → entra o ANÚNCIO; mais ~3 louvores →
-  // entra o VERSÍCULO; e repete. Par = anúncio, ímpar = versículo.
+  const filaRef = useRef<MusicaRadio[]>([]);
+  const posRef = useRef(0);
+  const musicasRef = useRef(0);
   const intervaloRef = useRef(0);
-  const montadoEmRef = useRef(Date.now());
+  const versiculoIdxRef = useRef(0);
+  const cargaRef = useRef(0);
+  const timerRef = useRef<number | null>(null);
   // Getters/callbacks sempre atuais, sem recriar os efeitos a cada render.
   const somLigadoRef = useRef(somLigado);
   somLigadoRef.current = somLigado;
@@ -66,39 +78,109 @@ export function useVersiculoRadio(options: {
     [iframeRef],
   );
 
-  const dispararVersiculo = useCallback(() => {
-    if (ativoRef.current) return;
-    // Sequência: 1º intervalo = anúncio, 2º = versículo, e alterna.
+  const limparTimer = useCallback(() => {
+    if (timerRef.current !== null) {
+      window.clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
+  }, []);
+
+  // Trava por tempo: se o evento ENDED não chegar (aba em segundo
+  // plano, evento perdido), a fila anda sozinha quando a música
+  // deveria ter acabado (+10s de margem).
+  const armarTimer = useCallback(
+    (duracaoSeg: number) => {
+      limparTimer();
+      const token = cargaRef.current;
+      timerRef.current = window.setTimeout(() => {
+        if (cargaRef.current !== token) return;
+        avancarRef.current();
+      }, (duracaoSeg + 10) * 1000);
+    },
+    [limparTimer],
+  );
+
+  const carregar = useCallback(
+    (musica: MusicaRadio) => {
+      cargaRef.current += 1;
+      enviar('loadVideoById', [
+        { videoId: musica.id, startSeconds: 0 },
+      ]);
+      armarTimer(musica.duracao_seg);
+    },
+    [enviar, armarTimer],
+  );
+
+  const proximaMusica = useCallback((): MusicaRadio => {
+    posRef.current += 1;
+    if (posRef.current >= filaRef.current.length) {
+      filaRef.current = embaralharMusicas();
+      posRef.current = 0;
+    }
+    return filaRef.current[posRef.current];
+  }, []);
+
+  // Intervalo: um é o anúncio, o seguinte é o versículo (rodando a
+  // lista), e alterna. O player do YouTube já terminou a música —
+  // o vídeo do intervalo cobre a tela e, ao acabar, a fila continua.
+  const dispararIntervalo = useCallback(() => {
     const vezDoAnuncio = intervaloRef.current % 2 === 0;
+    intervaloRef.current += 1;
     let url: string;
     if (vezDoAnuncio) {
       url = ANUNCIO_RADIO_URL;
     } else {
-      if (VERSICULOS_RADIO_URLS.length === 0) return;
       url =
-        VERSICULOS_RADIO_URLS[indiceRef.current % VERSICULOS_RADIO_URLS.length];
-      indiceRef.current += 1;
+        VERSICULOS_RADIO_URLS[
+          versiculoIdxRef.current % VERSICULOS_RADIO_URLS.length
+        ];
+      versiculoIdxRef.current += 1;
     }
-    intervaloRef.current += 1;
-    enviar('pauseVideo');
-    acumuladoRef.current = 0;
     ativoRef.current = true;
     setVersiculoUrl(url);
     setVersiculoAtivo(true);
-  }, [enviar]);
+  }, []);
 
-  // Fim (ou erro) do vídeo do versículo: some o versículo e o louvor
-  // retoma do ponto em que pausou.
+  // Uma música acabou: conta, e a cada 3 entra o intervalo em vez da
+  // próxima música.
+  const avancar = useCallback(() => {
+    if (ativoRef.current) return;
+    limparTimer();
+    musicasRef.current += 1;
+    if (musicasRef.current % 3 === 0) dispararIntervalo();
+    else carregar(proximaMusica());
+  }, [limparTimer, dispararIntervalo, carregar, proximaMusica]);
+  const avancarRef = useRef(avancar);
+  avancarRef.current = avancar;
+
+  // Fim (ou erro) do vídeo do intervalo: some o intervalo e a fila
+  // carrega a próxima música.
   const aoTerminarVersiculo = useCallback(() => {
     if (!ativoRef.current) return;
     ativoRef.current = false;
-    acumuladoRef.current = 0;
     setVersiculoAtivo(false);
-    enviar('playVideo');
-  }, [enviar]);
+    carregar(proximaMusica());
+  }, [carregar, proximaMusica]);
 
-  // Handshake "listening" + escuta dos eventos de estado do player.
+  // Montagem: sorteia a fila e entrega a primeira música ao componente
+  // (que monta o src inicial do iframe com ela). A trava por tempo da
+  // primeira música é armada aqui, porque ela não passa por carregar().
   useEffect(() => {
+    if (!filaAtiva) return;
+    filaRef.current = embaralharMusicas();
+    posRef.current = 0;
+    musicasRef.current = 0;
+    const primeira = filaRef.current[0];
+    setEntradaId(primeira.id);
+    cargaRef.current += 1;
+    armarTimer(primeira.duracao_seg);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [filaAtiva]);
+
+  // Handshake "listening" + escuta dos eventos do player: ENDED (0)
+  // avança a fila; onError pula a música com problema (sem contá-la).
+  useEffect(() => {
+    if (!filaAtiva) return;
     function handshake() {
       const iframe = iframeRef.current;
       if (!iframe?.contentWindow) return;
@@ -108,9 +190,6 @@ export function useVersiculoRadio(options: {
       );
     }
     handshake();
-    // Repete o handshake: o src do iframe pode trocar logo após a
-    // montagem (entrada sorteada da rádio) e o player novo precisa
-    // receber o "listening" para passar a enviar eventos.
     const handshakeTimer = window.setInterval(handshake, 4000);
 
     function aoReceberMensagem(event: MessageEvent) {
@@ -131,19 +210,12 @@ export function useVersiculoRadio(options: {
       } catch {
         return;
       }
-      if (data.event === 'onStateChange' && typeof data.info === 'number') {
-        recebeuEventoRef.current = true;
-        tocandoRef.current = data.info === 1;
-      } else if (
-        (data.event === 'infoDelivery' || data.event === 'initialDelivery') &&
-        data.info &&
-        typeof data.info === 'object'
-      ) {
-        const info = data.info as { playerState?: number };
-        if (typeof info.playerState === 'number') {
-          recebeuEventoRef.current = true;
-          tocandoRef.current = info.playerState === 1;
-        }
+      if (ativoRef.current) return;
+      if (data.event === 'onStateChange' && data.info === 0) {
+        avancarRef.current();
+      } else if (data.event === 'onError') {
+        limparTimer();
+        carregar(proximaMusica());
       }
     }
     window.addEventListener('message', aoReceberMensagem);
@@ -151,31 +223,10 @@ export function useVersiculoRadio(options: {
       window.clearInterval(handshakeTimer);
       window.removeEventListener('message', aoReceberMensagem);
     };
-  }, [iframeRef]);
+  }, [iframeRef, filaAtiva, carregar, proximaMusica, limparTimer]);
 
-  // Contador: 1s por vez, só com a aba visível e fora do modo versículo.
-  useEffect(() => {
-    const timer = window.setInterval(() => {
-      if (ativoRef.current) return;
-      if (document.visibilityState !== 'visible') return;
-      let tocando = tocandoRef.current;
-      if (!recebeuEventoRef.current) {
-        // Fallback: nenhum evento do player em 10s — a rádio faz
-        // autoplay, então presume-se que está tocando.
-        tocando = Date.now() - montadoEmRef.current > 10000;
-      }
-      if (!tocando) return;
-      acumuladoRef.current += 1;
-      if (acumuladoRef.current >= VERSICULO_RADIO_INTERVALO_SEGUNDOS) {
-        dispararVersiculo();
-      }
-    }, 1000);
-    return () => window.clearInterval(timer);
-  }, [dispararVersiculo]);
-
-  // Versículo entrou: aplica o som atual da rádio no vídeo e garante a
-  // reprodução (se o navegador bloquear autoplay com som, toca mudo —
-  // o importante é o versículo passar e o louvor retomar).
+  // Intervalo entrou: aplica o som atual da rádio no vídeo e garante a
+  // reprodução (se o navegador bloquear autoplay com som, toca mudo).
   useEffect(() => {
     if (!versiculoAtivo) return;
     const video = versiculoRef.current;
@@ -186,17 +237,17 @@ export function useVersiculoRadio(options: {
       tentativa.catch(() => {
         video.muted = true;
         video.play().catch(() => {
-          // sem reprodução possível: a trava de segurança abaixo retoma
+          // sem reprodução possível: a trava abaixo retoma a fila
         });
       });
     }
-    // Trava de segurança: se o vídeo travar por qualquer motivo, o
-    // louvor retoma sozinho em vez de ficar pausado para sempre.
+    // Trava de segurança: se o vídeo do intervalo travar, a fila
+    // retoma sozinha em vez de ficar parada para sempre.
     const limite = window.setTimeout(aoTerminarVersiculo, 60000);
     return () => window.clearTimeout(limite);
   }, [versiculoAtivo, versiculoUrl, aoTerminarVersiculo]);
 
-  // Se ligarem o som da TV, o versículo silencia junto (nunca tocam
+  // Se ligarem o som da TV, o intervalo silencia junto (nunca tocam
   // dois áudios ao mesmo tempo) e o componente sincroniza o estado.
   useEffect(() => {
     function tvComSom() {
@@ -208,7 +259,7 @@ export function useVersiculoRadio(options: {
   }, []);
 
   // O componente chama quando o botão de som é alternado DURANTE o
-  // versículo, para o vídeo acompanhar na hora.
+  // intervalo, para o vídeo acompanhar na hora.
   const aplicarSomVersiculo = useCallback((ligado: boolean) => {
     if (versiculoRef.current) versiculoRef.current.muted = !ligado;
   }, []);
@@ -219,5 +270,6 @@ export function useVersiculoRadio(options: {
     versiculoRef,
     aoTerminarVersiculo,
     aplicarSomVersiculo,
+    entradaId,
   };
 }

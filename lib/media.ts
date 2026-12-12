@@ -178,6 +178,72 @@ export const VERSICULO_RADIO_POSTER = '/versiculo-radio-poster.jpg';
 // versículo, o seguinte é o anúncio, e assim por diante).
 export const ANUNCIO_RADIO_URL = '/anuncio-radio.mp4';
 
+// ---------- Fila de louvores da rádio (música por música) ----------
+// Pedido do Waldir em 2026-12-12: a rádio toca UM louvor por vez e o
+// site comanda a fila — assim os intervalos (anúncio/versículo) caem
+// sempre no vão entre uma música e outra. Todas verificadas via
+// yt-dlp: playable_in_embed=true, 180–600s, canal oficial/grande.
+// As 3 primeiras são as versões da música favorita dele.
+export interface MusicaRadio {
+  id: string;
+  titulo: string;
+  artista: string;
+  duracao_seg: number;
+  bloco: string;
+}
+export const RADIO_MUSICAS: MusicaRadio[] = [
+  { id: '5m76kPWAEkQ', titulo: 'When Jesus Sat at Our Table (instrumental)', artista: 'Budd Synth', duracao_seg: 218, bloco: 'favorita' },
+  { id: 'Oi_-N6DB5L8', titulo: 'When Jesus Sat at Our Table (em inglês, cantada)', artista: 'Michael Bennett & Family', duracao_seg: 353, bloco: 'favorita' },
+  { id: 'ugCSPvMEono', titulo: 'Quando Jesus Sentou a Nossa Mesa (em português)', artista: 'Amarildo Toledo', duracao_seg: 329, bloco: 'favorita' },
+  { id: '1vUXTdlwhK8', titulo: 'Ressuscita-me', artista: 'Aline Barros', duracao_seg: 307, bloco: 'atual' },
+  { id: 'f097WHc7h3g', titulo: 'Faz Chover', artista: 'Fernandinho', duracao_seg: 311, bloco: 'atual' },
+  { id: 'YnrN0o0lubM', titulo: 'Lugar Secreto', artista: 'Gabriela Rocha', duracao_seg: 423, bloco: 'atual' },
+  { id: 'NDbEr6cF4nI', titulo: 'Deus de Promessas', artista: 'Diante do Trono', duracao_seg: 322, bloco: 'atual' },
+  { id: 'o6bSuclgy5w', titulo: 'Arde Outra Vez', artista: 'Thalles Roberto', duracao_seg: 430, bloco: 'atual' },
+  { id: 'WdYO0JtOm0A', titulo: 'Raridade', artista: 'Anderson Freire', duracao_seg: 294, bloco: 'atual' },
+  { id: 'wyhJ157GF24', titulo: 'Advogado Fiel', artista: 'Bruna Karla', duracao_seg: 305, bloco: 'atual' },
+  { id: '2LeqOo2EV24', titulo: 'Oceanos (Onde Meus Pés Podem Falhar)', artista: 'Hillsong em Português', duracao_seg: 478, bloco: 'atual' },
+  { id: '3q-pRKf-VaQ', titulo: 'Teu Amor Não Falha', artista: 'Nívea Soares', duracao_seg: 480, bloco: 'atual' },
+  { id: '8JOvwxAZ-zo', titulo: 'Nada Além do Sangue', artista: 'Fernandinho', duracao_seg: 408, bloco: 'atual' },
+  { id: 'rLHJ9qvSvSQ', titulo: 'Toque no Altar', artista: 'Ministério Apascentar', duracao_seg: 290, bloco: 'atual' },
+  { id: 'D1GDDvrfnfc', titulo: 'Galileu', artista: 'Fernandinho', duracao_seg: 466, bloco: 'atual' },
+  { id: 'NKcGfg_fS4Y', titulo: 'A Igreja Vem', artista: 'Anderson Freire', duracao_seg: 340, bloco: 'atual' },
+  { id: 'DLylnuD6iDc', titulo: 'Sou Humano', artista: 'Bruna Karla', duracao_seg: 291, bloco: 'atual' },
+  { id: 'e-QIQWy43wk', titulo: 'Águas Purificadoras', artista: 'Diante do Trono', duracao_seg: 410, bloco: 'atual' },
+  { id: 'Z6cONvRUFZQ', titulo: 'Me Atraiu', artista: 'Gabriela Rocha', duracao_seg: 507, bloco: 'atual' },
+  { id: 'tFn8561bnYY', titulo: 'Espelhos Mágicos', artista: 'Oficina G3', duracao_seg: 338, bloco: 'anos90' },
+  { id: '0QmfdJ6W8I4', titulo: 'Amor de Deus', artista: 'Fruto Sagrado', duracao_seg: 259, bloco: 'anos90' },
+  { id: 'erlhNkjKfpw', titulo: 'Apocalipse Now', artista: 'Katsbarnea', duracao_seg: 367, bloco: 'anos90' },
+  { id: 'GkHHw8F37m4', titulo: 'Vem Viver na Luz', artista: 'Banda e Voz', duracao_seg: 214, bloco: 'anos90' },
+  { id: 'AoWBb5Z-vo8', titulo: 'Na Extremidade', artista: 'Marina de Oliveira', duracao_seg: 329, bloco: 'anos90' },
+  { id: 'gCMy0UFQqkY', titulo: 'Mestre', artista: 'Cristina Mel', duracao_seg: 252, bloco: 'anos90' },
+  { id: 'FGr3Jn-vzto', titulo: 'Imagine', artista: 'Cassiane', duracao_seg: 296, bloco: 'anos90' },
+  { id: '3cJf8vlrqEU', titulo: 'Com Cristo É Vencer', artista: 'Cassiane', duracao_seg: 271, bloco: 'anos90' },
+  { id: '4JC74xMzpOo', titulo: 'Sonhos de Deus', artista: 'Ludmila Ferber', duracao_seg: 366, bloco: 'anos90' },
+  { id: 'NH0NmP0ektc', titulo: 'Amo o Senhor', artista: 'Fernanda Brum', duracao_seg: 245, bloco: 'anos90' },
+  { id: 'ZB_e2yp3oxM', titulo: 'Espírito Santo', artista: 'Fernanda Brum', duracao_seg: 274, bloco: 'anos90' },
+  { id: 'M_b-wmdj3vo', titulo: 'Fala Comigo', artista: 'Eyshila', duracao_seg: 373, bloco: 'anos90' },
+  { id: '5cUhcZ4jMrw', titulo: 'Rompendo em Fé', artista: 'Kleber Lucas / Comunidade da Zona Sul', duracao_seg: 353, bloco: 'anos90' },
+  { id: 'y1CYjbWssAA', titulo: 'O Poder do Teu Amor', artista: 'Aline Barros', duracao_seg: 387, bloco: 'anos90' },
+  { id: 'U4l40DvaeGw', titulo: 'Aclama ao Senhor', artista: 'Diante do Trono', duracao_seg: 446, bloco: 'anos90' },
+  { id: 'plQgvp9jAmA', titulo: 'Segura na Mão de Deus', artista: 'Harpa Cristã', duracao_seg: 313, bloco: 'anos90' },
+  { id: 'r6nSvtUDysc', titulo: 'Quão Grande És Tu', artista: 'Diante do Trono', duracao_seg: 429, bloco: 'anos90' },
+  { id: 'nQWFzMvCfLE', titulo: 'What a Beautiful Name', artista: 'Hillsong Worship', duracao_seg: 343, bloco: 'internacional' },
+  { id: '9sE5kEnitqE', titulo: 'Goodness of God', artista: 'CeCe Winans', duracao_seg: 296, bloco: 'internacional' },
+  { id: 'fd24fpsF1Qw', titulo: 'Believe For It', artista: 'CeCe Winans', duracao_seg: 501, bloco: 'internacional' },
+  { id: 'Z0QG3rhbIO4', titulo: 'Alabaster Box', artista: 'CeCe Winans', duracao_seg: 333, bloco: 'internacional' },
+  { id: 'XtwIT8JjddM', titulo: '10,000 Reasons (Bless the Lord)', artista: 'Matt Redman', duracao_seg: 261, bloco: 'internacional' },
+  { id: 'KBD18rsVJHk', titulo: 'How Great Is Our God', artista: 'Chris Tomlin', duracao_seg: 305, bloco: 'internacional' },
+  { id: 'OP-00EwLdiU', titulo: 'Oceans (Where Feet May Fail)', artista: 'Hillsong UNITED', duracao_seg: 577, bloco: 'internacional' },
+  { id: 'Y-4NFvI5U9w', titulo: 'Amazing Grace (My Chains Are Gone)', artista: 'Chris Tomlin', duracao_seg: 269, bloco: 'internacional' },
+  { id: 'YUQQukbJr_s', titulo: 'Tomorrow', artista: 'The Winans', duracao_seg: 250, bloco: 'internacional' },
+  { id: 'nFQD11pp4Dw', titulo: 'Ain\'t No Need to Worry', artista: 'The Winans', duracao_seg: 345, bloco: 'internacional' },
+  { id: '9XqD18gTTAk', titulo: 'Sumérgeme', artista: 'Jesús Adrián Romero', duracao_seg: 328, bloco: 'espanhol' },
+  { id: 'UH26iZjp2Tw', titulo: 'Con Mi Dios', artista: 'Jesús Adrián Romero', duracao_seg: 245, bloco: 'espanhol' },
+  { id: '3tSz1I1XogE', titulo: 'Mi Universo', artista: 'Jesús Adrián Romero', duracao_seg: 254, bloco: 'espanhol' },
+];
+
+
 // Opções de reprodução do embed do YouTube. Navegadores bloqueiam
 // autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro
 // playlist com o mesmo ID do vídeo. jsapi liga a API do player

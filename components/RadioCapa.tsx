@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from 'react';
 import {
   VERSICULO_RADIO_POSTER,
-  embaralharRadio,
   youtubeNocookieEmbedUrl,
 } from '../lib/media';
 import { useVersiculoRadio } from '../lib/useVersiculoRadio';
@@ -21,35 +20,14 @@ import { useVersiculoRadio } from '../lib/useVersiculoRadio';
 // (lib/useVersiculoRadio.ts) e o louvor retoma em seguida.
 export default function RadioCapa({
   radioEmbedUrl,
-  radioVideoIds,
 }: {
   radioEmbedUrl: string;
-  // IDs da programação da rádio: quando presentes, a entrada é sorteada
-  // a cada visita (vídeo inicial + ponto de início aleatórios).
-  radioVideoIds?: string[];
 }) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const mexeuNoSom = useRef(false);
   const ouvindoRef = useRef(false);
   const [ouvindo, setOuvindo] = useState(false);
   const [src, setSrc] = useState(radioEmbedUrl);
-
-  // Entrada sorteada da rádio (pedido do Waldir em 2026-12-08): roda só
-  // no aparelho da pessoa, uma vez, ao abrir o portal.
-  useEffect(() => {
-    if (!radioVideoIds || radioVideoIds.length === 0) return;
-    const sorteio = embaralharRadio(radioVideoIds);
-    const url = youtubeNocookieEmbedUrl(sorteio.id, {
-      autoplay: true,
-      mute: true,
-      loop: true,
-      jsapi: true,
-      playlistIds: sorteio.restantes,
-      startSeconds: sorteio.inicio,
-    });
-    if (url) setSrc(url);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
 
   function enviar(func: string, args: unknown[] = []) {
     const iframe = iframeRef.current;
@@ -70,6 +48,7 @@ export default function RadioCapa({
     versiculoRef,
     aoTerminarVersiculo,
     aplicarSomVersiculo,
+    entradaId,
   } = useVersiculoRadio({
     iframeRef,
     somLigado: () => ouvindoRef.current,
@@ -79,6 +58,19 @@ export default function RadioCapa({
       setOuvindo(false);
     },
   });
+
+  // Primeira música da fila sorteada pelo hook: troca o src inicial
+  // pela entrada da fila (as seguintes são carregadas pelo hook, no
+  // mesmo player, via loadVideoById).
+  useEffect(() => {
+    if (!entradaId) return;
+    const url = youtubeNocookieEmbedUrl(entradaId, {
+      autoplay: true,
+      mute: true,
+      jsapi: true,
+    });
+    if (url) setSrc(url);
+  }, [entradaId]);
 
   function ligarSom() {
     enviar('unMute');

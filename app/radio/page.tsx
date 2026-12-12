@@ -7,10 +7,8 @@ import {
   DEFAULT_SPOTIFY_PLAYLIST_URL,
   DEFAULT_YOUTUBE_MUSIC_TITLE,
   DEFAULT_YOUTUBE_MUSIC_URL,
-  RADIO_INTERNACIONAL_VIDEO_ID,
-  RADIO_PROGRAMACAO_IDS,
+  RADIO_MUSICAS,
   VERSICULO_RADIO_POSTER,
-  embaralharRadio,
   loadChannel,
   loadMediaItems,
   spotifyEmbedUrl,
@@ -31,19 +29,9 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const comSomRef = useRef(false);
   const playerRef = useRef<HTMLIFrameElement>(null);
 
-  // Versículo narrado: a cada 15 min de louvor tocando no player
-  // principal, um vídeo curto de versículo cobre o player (o iframe
-  // segue montado e pausado atrás) e o louvor retoma em seguida.
-  const {
-    versiculoAtivo,
-    versiculoUrl,
-    versiculoRef,
-    aoTerminarVersiculo,
-    aplicarSomVersiculo,
-  } = useVersiculoRadio({
-    iframeRef: playerRef,
-    somLigado: () => comSomRef.current,
-  });
+  // Versículo/anúncio e a fila de louvores são resolvidos mais abaixo,
+  // depois de saber se o player usa a programação do portal ou o
+  // vídeo de uma igreja (filaAtiva).
 
   // Botão "Ouvir com som" do player principal: controla o som do
   // embed do YouTube pela API do player (postMessage).
@@ -93,46 +81,45 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const youtubeMusicUrl = youtubeMusicEmbedUrl(
     channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
   );
+  // Fila de louvores música por música + intervalos (anúncio a cada
+  // 3 músicas, versículo nas 3 seguintes): só comanda o player na
+  // programação padrão do portal; com vídeo de igreja, o player toca
+  // o vídeo dela como antes.
+  const {
+    versiculoAtivo,
+    versiculoUrl,
+    versiculoRef,
+    aoTerminarVersiculo,
+    aplicarSomVersiculo,
+    entradaId,
+  } = useVersiculoRadio({
+    iframeRef: playerRef,
+    somLigado: () => comSomRef.current,
+    filaAtiva: isDefaultYoutube,
+  });
   // Player principal da rádio (topo da página): quando NÃO há
   // transmissão ao vivo de uma igreja, a rádio do portal fica NO AR
   // com os louvores do YouTube tocando sozinhos (sem som; o botão
   // "Ouvir com som" liga o áudio) — nada de "fora do ar", que era a
   // primeira coisa que o visitante via (queixa do Waldir, 2026-12-06).
-  // Entrada sorteada da rádio (pedido do Waldir em 2026-12-08): a cada
-  // visita, sorteia o vídeo inicial e o ponto de início da programação.
-  const [sorteioRadio, setSorteioRadio] = useState<{
-    id: string;
-    inicio: number;
-    restantes: string[];
-  } | null>(null);
-  useEffect(() => {
-    setSorteioRadio(embaralharRadio(RADIO_PROGRAMACAO_IDS));
-  }, []);
-
-  const radioAoVivoUrl =
-    isDefaultYoutube && sorteioRadio
-      ? youtubeNocookieEmbedUrl(sorteioRadio.id, {
+  // Na programação do portal, o player abre na primeira música da
+  // fila sorteada pelo hook e segue música por música; com vídeo de
+  // igreja configurado, toca o vídeo dela em loop, como antes.
+  const radioAoVivoUrl = isDefaultYoutube
+    ? youtubeNocookieEmbedUrl(entradaId ?? RADIO_MUSICAS[0].id, {
+        autoplay: true,
+        mute: true,
+        jsapi: true,
+      })
+    : youtubeNocookieEmbedUrl(
+        channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
+        {
           autoplay: true,
           mute: true,
           loop: true,
           jsapi: true,
-          playlistIds: sorteioRadio.restantes,
-          startSeconds: sorteioRadio.inicio,
-        })
-      : youtubeNocookieEmbedUrl(
-          channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
-          {
-            autoplay: true,
-            mute: true,
-            loop: true,
-            jsapi: true,
-            // Na programação padrão do portal, depois dos louvores gospel
-            // entra a coletânea de worship internacional (quase 6h no total).
-            playlistIds: isDefaultYoutube
-              ? [RADIO_INTERNACIONAL_VIDEO_ID]
-              : undefined,
-          },
-        );
+        },
+      );
   const igrejaAoVivo = Boolean(channel?.is_live && channel.live_url);
   // Playlist de louvor do Spotify: a da igreja, se configurada no painel;
   // senão, a playlist de exemplo do portal.

@@ -12,10 +12,8 @@ import MenuBlocos from '../components/MenuBlocos';
 import UltimasNoticias from '../components/UltimasNoticias';
 import { PLANS } from '../lib/types';
 import {
-  DEFAULT_YOUTUBE_MUSIC_URL,
   PREGACAO_DESTAQUE,
-  RADIO_INTERNACIONAL_VIDEO_ID,
-  RADIO_PROGRAMACAO_IDS,
+  RADIO_MUSICAS,
   youtubeNocookieEmbedUrl,
 } from '../lib/media';
 
@@ -51,14 +49,14 @@ export default function Home() {
   // navegadores) e em loop; o som da rádio liga no primeiro toque no
   // portal e cada player tem o botão "Ouvir com som" (controle via
   // API do YouTube por postMessage — jsapi: true).
-  // Rádio: o vídeo "LOUVORES GOSPEL 2026" (1h30 de louvores inteiros),
-  // o mesmo da página /radio. TV: a pregação em destaque da /tv.
-  const radioEmbed = youtubeNocookieEmbedUrl(DEFAULT_YOUTUBE_MUSIC_URL, {
+  // Rádio: src inicial do player da capa — a primeira música da fila
+  // (o hook da rádio sorteia a fila no aparelho e troca pela entrada
+  // sorteada; as demais são carregadas uma a uma, no mesmo player).
+  // TV: a pregação em destaque da /tv.
+  const radioEmbed = youtubeNocookieEmbedUrl(RADIO_MUSICAS[0].id, {
     autoplay: true,
     mute: true,
-    loop: true,
     jsapi: true,
-    playlistIds: [RADIO_INTERNACIONAL_VIDEO_ID],
   });
   const tvEmbed = youtubeNocookieEmbedUrl(PREGACAO_DESTAQUE.media_url, {
     autoplay: true,
@@ -97,10 +95,7 @@ export default function Home() {
             já vê a rádio na capa, tocando sem som; o som liga no
             primeiro toque. */}
         {radioEmbed && (
-          <RadioCapa
-            radioEmbedUrl={radioEmbed}
-            radioVideoIds={RADIO_PROGRAMACAO_IDS}
-          />
+          <RadioCapa radioEmbedUrl={radioEmbed} />
         )}
       </div>
 
