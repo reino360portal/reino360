@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'ataques-nigeria-mais-de-100-cristaos-protecao-natal',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Ataques deixam mais de 100 cristãos mortos na Nigéria e entidades pedem proteção reforçada no Natal',
+    summary:
+      'Uma série de ataques entre 2 e 5 de dezembro contra 11 comunidades de maioria cristã no estado de Plateau, na Nigéria, deixou mais de 100 mortos e milhares de deslocados. Organizações cristãs pedem expansão urgente da proteção militar durante o Natal.',
+    content:
+      'Comunidades cristãs do estado de Plateau, no centro da Nigéria, viveram dias de terror no início de dezembro. Segundo a organização Ajuda à Igreja que Sofre (ACN), ataques realizados entre os dias 2 e 5 deixaram 134 mortos, mais de 2 mil pessoas deslocadas e mais de 2 mil construções destruídas pelo fogo, entre igrejas, casas e depósitos de alimentos. A CSW Nigéria, que reuniu dados com líderes locais e testemunhas, verificou 96 óbitos e aponta supostos militantes fulanis armados como autores dos ataques a 11 comunidades das regiões de Barkin Ladi e Bokkos.\\n\\nEntre os locais mais atingidos está a comunidade de Ex-land, onde 45 pessoas morreram — entre elas uma família de nove integrantes e o reverendo Stephen Nuhu, da Igreja de Cristo nas Nações, morto em um incêndio em sua residência. Diante da escalada, o diretor-executivo da CSW, Scot Bower, pediu às autoridades assistência emergencial aos sobreviventes e uma expansão urgente da presença militar durante a temporada de Natal, não só em Plateau, mas em todas as regiões do centro e do norte do país onde cristãos enfrentam risco elevado.\\n\\nO governador de Plateau, Caleb Mutfwang, suspendeu temporariamente campanhas políticas e proibiu a circulação de motocicletas após as 17h, medida contra o transporte usado pelas milícias. Igrejas e casas viraram abrigos provisórios, com falta de comida e água, e a ACN pede ajuda urgente com alimentos, cobertores, medicamentos e apoio psicológico. O episódio reacende o temor de novos ataques no Natal — em 2023, ao menos 160 pessoas morreram em Plateau nessa época — e pede a oração da Igreja em todo o mundo.',
+    source_url: null,
+    source_name: 'Folha Gospel',
+    published_at: '2026-12-12T11:00:00.000Z',
+    created_at: '2026-12-12T11:00:00.000Z',
+  },
+  {
+    id: 'batistas-curitiba-missao-maranhao-pescadores',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Batistas de Curitiba levam missão a comunidades de pescadores no Maranhão',
+    summary:
+      'O Ministério de Missões da Primeira Igreja Batista de Curitiba realizou, de 3 a 9 de dezembro, a Missão Maranhão: voluntários serviram ao lado de missionários e igrejas locais em comunidades de pescadores, com cuidado, convivência e anúncio do Evangelho.',
+    content:
+      'Uma equipe da Primeira Igreja Batista de Curitiba viajou ao Maranhão para uma semana de serviço cristão junto a comunidades de pescadores. A Missão Maranhão, organizada pelo Ministério de Missões da igreja, aconteceu entre os dias 3 e 9 de dezembro e reuniu voluntários dispostos a servir ao lado de missionários e igrejas que já atuam de forma permanente na região.\\n\\nA proposta foi além dos cultos: cuidado com as pessoas, convivência com os moradores e anúncio do Evangelho no contato direto com a realidade da pesca. Para os voluntários, que deixaram a rotina de uma igreja urbana no Paraná, a experiência foi de aproximação com outra forma de vida comunitária — e de aprendizado com as lideranças cristãs que conhecem de perto o território.\\n\\nA equipe não chegou para substituir ninguém: atuou como parceira de um trabalho que já existia. Para o meio evangélico, a iniciativa mostra como uma igreja local pode estruturar missões de curta duração com participação voluntária, apoiando quem serve o ano inteiro — um retrato de cooperação entre igrejas de regiões diferentes do Brasil em favor das mesmas comunidades.',
+    source_url: null,
+    source_name: 'Folha Evangélica',
+    published_at: '2026-12-12T11:00:00.000Z',
+    created_at: '2026-12-12T11:00:00.000Z',
+  },
+  {
+    id: 'procura-adultos-sacramentos-sao-paulo-renascenca',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Procura de adultos por batismo e crisma cresce 80% em paróquia de São Paulo e padre fala em renascença da fé',
+    summary:
+      'Na Paróquia Nossa Senhora do Brasil, em São Paulo, o número anual de crismados cresceu cerca de 80% entre 2023 e 2025, e 774 pessoas já se inscreveram na catequese de adultos para 2027. Levantamento da CNBB registrou 35.606 batismos de adultos na Vigília Pascal de 2026.',
+    content:
+      'Cada vez mais adultos estão buscando os sacramentos da Igreja em São Paulo. Na Paróquia Nossa Senhora do Brasil, o número anual de crismados cresceu cerca de 80% entre 2023 e 2025 — foram 397 em 2023, 552 em 2024 e 717 em 2025. Para o pároco, padre Michelino Roberto, o movimento é sinal de uma verdadeira renascença do catolicismo, conduzida pelo Espírito Santo. Segundo ele, 774 pessoas já se inscreveram na catequese de adultos para 2027.\\n\\nNo sábado passado, dia 5, 226 fiéis da paróquia receberam a crisma na Catedral da Sé, em celebração com o arcebispo de São Paulo, cardeal Odilo Pedro Scherer. Outros 230 devem receber o sacramento hoje, dia 12, também na catedral. Neste ano, cerca de 200 adultos receberam o batismo e 400 fizeram a primeira comunhão na paróquia. A coordenadora da catequese, Fabiana Ribeiro do Valle Smith, conta que a procura hoje é espontânea: antes, a maioria era de noivos preparando o casamento; agora, a maioria chega por indicação de quem já passou pela catequese ou por buscas na internet.\\n\\nO fenômeno não é só paulistano. Um levantamento da Conferência Nacional dos Bispos do Brasil (CNBB), com dados de 16 regionais, registrou 35.606 batismos de adultos na Vigília Pascal de 2026, e entre os regionais que enviaram dados nos dois anos o crescimento foi de 40,7%. Para os catequistas, por trás dos números estão histórias de busca por sentido e verdade — como a de jovens que conheceram a fé pelo testemunho de amigos e pelas redes sociais e decidiram, já adultos, receber os sacramentos.',
+    source_url: null,
+    source_name: 'ACI Digital',
+    published_at: '2026-12-12T11:00:00.000Z',
+    created_at: '2026-12-12T11:00:00.000Z',
+  },
+  {
+    id: 'igreja-adventista-missao-do-sahy-inauguracao',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Igreja Adventista da Missão do Sahy inaugura novo templo hoje em Senhor do Bonfim (BA)',
+    summary:
+      'A comunidade adventista da Missão do Sahy, em Senhor do Bonfim (BA), inaugura neste sábado (12), a partir das 16h, a nova estrutura da Igreja Adventista do Sétimo Dia local, em uma tarde de celebração, louvor e gratidão aberta a toda a população.',
+    content:
+      'Este sábado, dia 12 de dezembro, é dia de festa para os adventistas da Missão do Sahy, em Senhor do Bonfim, na Bahia. A partir das 16h, será inaugurada a nova estrutura da Igreja Adventista do Sétimo Dia da localidade, em uma programação especial de celebração, louvor e agradecimento a Deus.\\n\\nA expectativa é reunir fiéis, moradores da comunidade, visitantes, autoridades, lideranças e representantes da imprensa. Para a congregação, o novo templo é um sonho realizado — fruto de fé, união, esforço e dedicação de todos que contribuíram para que a obra se tornasse realidade.\\n\\nA igreja convida toda a população a participar da tarde de inauguração e conhecer a nova casa de adoração. Momentos como este mostram a força das comunidades de fé do interior baiano, que constroem, juntas, os espaços onde vão louvar, servir e acolher as próximas gerações.',
+    source_url: null,
+    source_name: 'Nonato Notícias',
+    published_at: '2026-12-12T11:00:00.000Z',
+    created_at: '2026-12-12T11:00:00.000Z',
+  },
+  {
     id: 'marcha-para-jesus-rio-2027-primeiras-atracoes',
     church_id: '',
     church_name: 'Reino360',
