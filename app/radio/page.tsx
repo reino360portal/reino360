@@ -209,7 +209,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
           </p>
           <p className="muted">
             ✨ A cada 15 minutos, a rádio faz uma pausa para um versículo
-            para meditar.
+            para meditar ou um recado do portal.
           </p>
           <p className="muted">
             Quando uma igreja estiver transmitindo ao vivo, a transmissão

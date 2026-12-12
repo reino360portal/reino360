@@ -173,6 +173,10 @@ export const VERSICULOS_RADIO_URLS: string[] = [
 ];
 export const VERSICULO_RADIO_INTERVALO_SEGUNDOS = 900;
 export const VERSICULO_RADIO_POSTER = '/versiculo-radio-poster.jpg';
+// Anúncio da rádio gravado pelo Waldir (2026-12-12): entra nos mesmos
+// intervalos dos versículos, alternando com eles (um intervalo é
+// versículo, o seguinte é o anúncio, e assim por diante).
+export const ANUNCIO_RADIO_URL = '/anuncio-radio.mp4';
 
 // Opções de reprodução do embed do YouTube. Navegadores bloqueiam
 // autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro

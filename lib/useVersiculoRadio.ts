@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { RefObject } from 'react';
 import {
+  ANUNCIO_RADIO_URL,
   VERSICULOS_RADIO_URLS,
   VERSICULO_RADIO_INTERVALO_SEGUNDOS,
 } from './media';
@@ -42,6 +43,9 @@ export function useVersiculoRadio(options: {
   const recebeuEventoRef = useRef(false);
   const acumuladoRef = useRef(0);
   const indiceRef = useRef(0);
+  // Conta os intervalos já exibidos: ímpar = vez do anúncio da rádio,
+  // par = vez do versículo (alternância pedida em 2026-12-12).
+  const intervaloRef = useRef(0);
   const montadoEmRef = useRef(Date.now());
   // Getters/callbacks sempre atuais, sem recriar os efeitos a cada render.
   const somLigadoRef = useRef(somLigado);
@@ -62,11 +66,20 @@ export function useVersiculoRadio(options: {
   );
 
   const dispararVersiculo = useCallback(() => {
-    if (ativoRef.current || VERSICULOS_RADIO_URLS.length === 0) return;
+    if (ativoRef.current) return;
+    // Intervalos alternados: um versículo, um anúncio, um versículo...
+    const vezDoAnuncio = intervaloRef.current % 2 === 1;
+    let url: string;
+    if (vezDoAnuncio) {
+      url = ANUNCIO_RADIO_URL;
+    } else {
+      if (VERSICULOS_RADIO_URLS.length === 0) return;
+      url =
+        VERSICULOS_RADIO_URLS[indiceRef.current % VERSICULOS_RADIO_URLS.length];
+      indiceRef.current += 1;
+    }
+    intervaloRef.current += 1;
     enviar('pauseVideo');
-    const url =
-      VERSICULOS_RADIO_URLS[indiceRef.current % VERSICULOS_RADIO_URLS.length];
-    indiceRef.current += 1;
     acumuladoRef.current = 0;
     ativoRef.current = true;
     setVersiculoUrl(url);
