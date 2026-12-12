@@ -169,6 +169,7 @@ export function embaralharRadio(ids: string[]): {
 // a URL dele nesta lista.
 export const VERSICULOS_RADIO_URLS: string[] = [
   '/versiculos/versiculo-01.mp4',
+  '/versiculos/versiculo-02.mp4',
 ];
 export const VERSICULO_RADIO_INTERVALO_SEGUNDOS = 900;
 export const VERSICULO_RADIO_POSTER = '/versiculo-radio-poster.jpg';
