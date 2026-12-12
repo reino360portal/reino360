@@ -86,6 +86,24 @@ export function useVersiculoRadio(options: {
     setVersiculoAtivo(true);
   }, [enviar]);
 
+  // Anúncio de abertura (pedido do Waldir em 2026-12-12): TODA vez que
+  // alguém conecta a rádio, o anúncio aparece primeiro, antes dos
+  // louvores seguirem. Dispara uma vez por montagem do player (cada
+  // abertura de página = uma conexão). Depois dele, o próximo intervalo
+  // cronometrado volta a ser um versículo (intervaloRef em 2).
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      if (ativoRef.current) return;
+      intervaloRef.current = 2;
+      enviar('pauseVideo');
+      acumuladoRef.current = 0;
+      ativoRef.current = true;
+      setVersiculoUrl(ANUNCIO_RADIO_URL);
+      setVersiculoAtivo(true);
+    }, 2500);
+    return () => window.clearTimeout(timer);
+  }, [enviar]);
+
   // Fim (ou erro) do vídeo do versículo: some o versículo e o louvor
   // retoma do ponto em que pausou.
   const aoTerminarVersiculo = useCallback(() => {
