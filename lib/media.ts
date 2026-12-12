@@ -160,6 +160,19 @@ export function embaralharRadio(ids: string[]): {
   return { id, inicio, restantes };
 }
 
+// ---------- Versículo narrado da rádio ----------
+// A cada VERSICULO_RADIO_INTERVALO_SEGUNDOS de louvor efetivamente
+// tocando (900s = 15 min ≈ 3 louvores), a rádio pausa o vídeo do
+// YouTube e exibe um vídeo curto de versículo gravado pelo Waldir,
+// depois retoma o louvor do ponto em que parou. Os vídeos ficam em
+// public/versiculos/; para somar um novo à rotação, basta acrescentar
+// a URL dele nesta lista.
+export const VERSICULOS_RADIO_URLS: string[] = [
+  '/versiculos/versiculo-01.mp4',
+];
+export const VERSICULO_RADIO_INTERVALO_SEGUNDOS = 900;
+export const VERSICULO_RADIO_POSTER = '/versiculo-radio-poster.jpg';
+
 // Opções de reprodução do embed do YouTube. Navegadores bloqueiam
 // autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro
 // playlist com o mesmo ID do vídeo. jsapi liga a API do player

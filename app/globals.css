@@ -99,6 +99,13 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .muted { color: #9aa3c7; }
 .video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; background: #000; margin: 0.5rem 0 1rem; }
 .video-wrap iframe, .video-wrap video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+/* Versículo narrado da rádio: o vídeo do versículo é VERTICAL e entra
+   POR CIMA do player 16:9 (o iframe do louvor continua montado e
+   pausado atrás, para retomar do mesmo ponto). O fundo da caixa é o
+   poster da Bíblia ao amanhecer cobrindo tudo, e o vídeo fica inteiro
+   no meio (contain), sem cortar. */
+.versiculo-radio { position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; background-color: #000; background-position: center; background-size: cover; }
+.radio-capa-player .versiculo-radio video, .video-wrap .versiculo-radio video { position: static; width: auto; max-width: 100%; height: 100%; object-fit: contain; display: block; border: 0; }
 /* Container vertical para reels do Instagram (9:16): o embed tem cabeçalho
    (~60px) + vídeo 9:16 + barra de ações/legenda, totalizando ~4:9 na
    largura máxima de 400px (900px de altura). Sem isso o player 16:9

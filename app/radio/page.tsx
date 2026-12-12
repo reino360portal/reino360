@@ -9,6 +9,7 @@ import {
   DEFAULT_YOUTUBE_MUSIC_URL,
   RADIO_INTERNACIONAL_VIDEO_ID,
   RADIO_PROGRAMACAO_IDS,
+  VERSICULO_RADIO_POSTER,
   embaralharRadio,
   loadChannel,
   loadMediaItems,
@@ -16,6 +17,7 @@ import {
   youtubeMusicEmbedUrl,
   youtubeNocookieEmbedUrl,
 } from '../../lib/media';
+import { useVersiculoRadio } from '../../lib/useVersiculoRadio';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
 
@@ -26,7 +28,22 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const [audios, setAudios] = useState<MediaItem[]>([]);
   const [churchName, setChurchName] = useState('');
   const [comSom, setComSom] = useState(false);
+  const comSomRef = useRef(false);
   const playerRef = useRef<HTMLIFrameElement>(null);
+
+  // Versículo narrado: a cada 15 min de louvor tocando no player
+  // principal, um vídeo curto de versículo cobre o player (o iframe
+  // segue montado e pausado atrás) e o louvor retoma em seguida.
+  const {
+    versiculoAtivo,
+    versiculoUrl,
+    versiculoRef,
+    aoTerminarVersiculo,
+    aplicarSomVersiculo,
+  } = useVersiculoRadio({
+    iframeRef: playerRef,
+    somLigado: () => comSomRef.current,
+  });
 
   // Botão "Ouvir com som" do player principal: controla o som do
   // embed do YouTube pela API do player (postMessage).
@@ -44,6 +61,8 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
         '*',
       );
     }
+    comSomRef.current = !comSom;
+    aplicarSomVersiculo(!comSom);
     setComSom(!comSom);
   }
 
@@ -165,11 +184,32 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
             />
+            {versiculoAtivo && (
+              <div
+                className="versiculo-radio"
+                style={{ backgroundImage: `url(${VERSICULO_RADIO_POSTER})` }}
+              >
+                <video
+                  key={versiculoUrl}
+                  ref={versiculoRef}
+                  src={versiculoUrl}
+                  poster={VERSICULO_RADIO_POSTER}
+                  autoPlay
+                  playsInline
+                  onEnded={aoTerminarVersiculo}
+                  onError={aoTerminarVersiculo}
+                />
+              </div>
+            )}
           </div>
           <p>
             <button type="button" className="btn" onClick={alternarSom}>
               {comSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
             </button>
+          </p>
+          <p className="muted">
+            ✨ A cada 15 minutos, a rádio faz uma pausa para um versículo
+            para meditar.
           </p>
           <p className="muted">
             Quando uma igreja estiver transmitindo ao vivo, a transmissão

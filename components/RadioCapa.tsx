@@ -1,7 +1,12 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { embaralharRadio, youtubeNocookieEmbedUrl } from '../lib/media';
+import {
+  VERSICULO_RADIO_POSTER,
+  embaralharRadio,
+  youtubeNocookieEmbedUrl,
+} from '../lib/media';
+import { useVersiculoRadio } from '../lib/useVersiculoRadio';
 
 // Rádio Online num cantinho da CAPA principal (pedido do Waldir em
 // 2026-12-06): no mesmo lugar onde ficava o Devocional do Dia (canto
@@ -11,7 +16,9 @@ import { embaralharRadio, youtubeNocookieEmbedUrl } from '../lib/media';
 // no primeiro toque da pessoa em qualquer lugar do portal, e o
 // botãozinho sob o player também liga/desliga o som. Se a TV (mais
 // abaixo na página) for ouvida, ela avisa por evento e a rádio
-// silencia, para nunca tocar os dois ao mesmo tempo.
+// silencia, para nunca tocar os dois ao mesmo tempo. A cada 15 min de
+// louvor tocando, entra um vídeo curto de versículo por cima do player
+// (lib/useVersiculoRadio.ts) e o louvor retoma em seguida.
 export default function RadioCapa({
   radioEmbedUrl,
   radioVideoIds,
@@ -23,6 +30,7 @@ export default function RadioCapa({
 }) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const mexeuNoSom = useRef(false);
+  const ouvindoRef = useRef(false);
   const [ouvindo, setOuvindo] = useState(false);
   const [src, setSrc] = useState(radioEmbedUrl);
 
@@ -52,16 +60,40 @@ export default function RadioCapa({
     );
   }
 
+  // Versículo narrado: a cada 15 min de louvor, o vídeo do versículo
+  // cobre o player (o iframe segue montado e pausado atrás). Se a TV
+  // ligar o som, o hook silencia o versículo e avisa aqui para a rádio
+  // silenciar junto (onSomDesligado).
+  const {
+    versiculoAtivo,
+    versiculoUrl,
+    versiculoRef,
+    aoTerminarVersiculo,
+    aplicarSomVersiculo,
+  } = useVersiculoRadio({
+    iframeRef,
+    somLigado: () => ouvindoRef.current,
+    onSomDesligado: () => {
+      enviar('mute');
+      ouvindoRef.current = false;
+      setOuvindo(false);
+    },
+  });
+
   function ligarSom() {
     enviar('unMute');
     enviar('setVolume', [100]);
+    ouvindoRef.current = true;
     setOuvindo(true);
+    aplicarSomVersiculo(true);
     window.dispatchEvent(new Event('reino360-radio-som'));
   }
 
   function desligarSom() {
     enviar('mute');
+    ouvindoRef.current = false;
     setOuvindo(false);
+    aplicarSomVersiculo(false);
   }
 
   // Som liga sozinho no primeiro toque da pessoa no portal.
@@ -72,17 +104,6 @@ export default function RadioCapa({
     }
     document.addEventListener('pointerdown', primeiroToque);
     return () => document.removeEventListener('pointerdown', primeiroToque);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // Se ligarem o som da TV, a rádio silencia.
-  useEffect(() => {
-    function tvComSom() {
-      enviar('mute');
-      setOuvindo(false);
-    }
-    window.addEventListener('reino360-tv-som', tvComSom);
-    return () => window.removeEventListener('reino360-tv-som', tvComSom);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -103,6 +124,23 @@ export default function RadioCapa({
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
         />
+        {versiculoAtivo && (
+          <div
+            className="versiculo-radio"
+            style={{ backgroundImage: `url(${VERSICULO_RADIO_POSTER})` }}
+          >
+            <video
+              key={versiculoUrl}
+              ref={versiculoRef}
+              src={versiculoUrl}
+              poster={VERSICULO_RADIO_POSTER}
+              autoPlay
+              playsInline
+              onEnded={aoTerminarVersiculo}
+              onError={aoTerminarVersiculo}
+            />
+          </div>
+        )}
       </div>
       <button type="button" className="radio-capa-botao" onClick={alternarSom}>
         {ouvindo ? '🔇 Silenciar' : '🔊 Toque para ouvir'}
