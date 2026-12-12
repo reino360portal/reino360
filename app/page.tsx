@@ -138,6 +138,18 @@ export default function Home() {
 
       <CultoDestaque />
 
+      {/* Banner do livro do Waldir (pedido dele em 2026-12-12): botão
+          grande e clicável na página inicial, levando para /livro. */}
+      <Link className="livro-banner" href="/livro" aria-label="Comprar o livro A Guerra Que o Mundo Não Viu">
+        <img src="/livro-a-guerra-que-o-mundo-nao-viu.jpg" alt="Capa do livro A Guerra Que o Mundo Não Viu" width={110} height={165} />
+        <span className="livro-banner-texto">
+          <strong>A Guerra Que o Mundo Não Viu</strong>
+          <span>O desafio está lançado. É vencer ou vencer! — W. Lenz</span>
+          <span className="price">R$ 39,90</span>
+        </span>
+        <span className="livro-banner-botao">COMPRE AQUI</span>
+      </Link>
+
       {/* Vídeo tutorial: os 6 clipes de 10 segundos montados em 1 minuto,
           com os apresentadores falando. Arquivo local em public/. */}
       <section className="tutorial-video" aria-label="Como usar o Reino360">

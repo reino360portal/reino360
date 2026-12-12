@@ -151,6 +151,13 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 .livro-detalhe { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin: 1rem 0; }
 .livro-capa { border-radius: 8px; border: 1px solid #2a3560; max-width: 100%; height: auto; }
 .media-livro-capa { border-radius: 6px; margin-bottom: 0.5rem; max-width: 120px; height: auto; }
+.livro-banner { display: flex; align-items: center; gap: 1.25rem; background: linear-gradient(120deg, #0b0b0f 55%, #3d1305); border: 1px solid #8a6d1f; border-radius: 14px; padding: 1.1rem 1.4rem; margin: 1.5rem auto; max-width: 980px; text-decoration: none; color: #fff; }
+.livro-banner img { border-radius: 6px; flex: none; }
+.livro-banner-texto { display: flex; flex-direction: column; gap: 0.3rem; flex: 1; }
+.livro-banner-texto strong { font-size: 1.45rem; line-height: 1.2; }
+.livro-banner-texto span { color: #d8d8d8; }
+.livro-banner-botao { flex: none; background: linear-gradient(90deg, #c8280a, #f97316); color: #fff; font-weight: 800; font-size: 1.15rem; padding: 1rem 1.9rem; border-radius: 999px; letter-spacing: 0.04em; box-shadow: 0 4px 18px rgba(249, 115, 22, 0.45); }
+@media (max-width: 640px) { .livro-banner { flex-wrap: wrap; justify-content: center; text-align: center; } .livro-banner-texto { align-items: center; } }
 .live-now { background: #121a45; border: 2px solid #f5c542; border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
 .live-now h2 { margin: 0 0 0.75rem; color: #fff; }
 .live-dot { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; background: #ff5a5a; margin-right: 0.4em; animation: live-pulse 1.2s infinite; }
