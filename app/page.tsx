@@ -173,7 +173,17 @@ export default function Home() {
         </div>
       </section>
 
-      <AnunciosDestaque />
+      {/* Destaque principal ocupado pelo livro do Waldir enquanto nenhum
+          anúncio pago foi vendido (decisão dele em 2026-12-12). Quando um
+          anunciante comprar o destaque, trocar imagem/título/link aqui.
+          Os 2 cartões menores continuam à venda (R$ 199/mês). */}
+      <AnunciosDestaque
+        destaque={{
+          imagem: '/anuncio-livro-destaque.jpg',
+          titulo: 'A Guerra Que o Mundo Não Viu — compre aqui',
+          link: '/livro',
+        }}
+      />
 
       <AoVivoAgora />
 

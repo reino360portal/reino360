@@ -76,6 +76,19 @@ export default function AnunciosPage() {
         sua marca, o seu produto ou o seu evento diante desse público.
       </p>
 
+      {/* Anúncio da casa enquanto nenhum espaço foi vendido (decisão do
+          Waldir em 2026-12-12): o livro dele ocupa o exemplo de destaque
+          e também serve de amostra de como um anúncio aparece no portal. */}
+      <p>
+        <a href="/livro" aria-label="Comprar o livro A Guerra Que o Mundo Não Viu">
+          <img
+            src="/anuncio-livro-destaque.jpg"
+            alt="A Guerra Que o Mundo Não Viu — compre aqui"
+            style={{ width: '100%', height: 'auto', borderRadius: 12, display: 'block' }}
+          />
+        </a>
+      </p>
+
       <h2>Como anunciar</h2>
       <ol>
         <li>Escolha o pacote abaixo.</li>
