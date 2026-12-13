@@ -31,27 +31,6 @@ export default function PodcastPage() {
       <h1>Podcast Reino360</h1>
       <p>Conversas de fé, família e vida cristã — em áudio e em vídeo.</p>
 
-      <h2>Episódios</h2>
-      {hasExamples && (
-        <p className="muted">
-          Alguns episódios abaixo são exemplos — a igreja pode trocá-los pelos
-          próprios no painel.
-        </p>
-      )}
-      <div className="grid">
-        {episodes.map((e) => (
-          <div className="card" key={e.id}>
-            <MediaPlayer url={e.media_url} kind={e.media_kind} title={e.title} />
-            <h3>{e.title}</h3>
-            {e.duration_seconds != null && (
-              <p className="muted">{formatDuration(e.duration_seconds)}</p>
-            )}
-            {e.description && <p>{e.description}</p>}
-            {e.is_example && <p className="muted">Exemplo</p>}
-          </div>
-        ))}
-      </div>
-
       <h2>Podcasts evangélicos que recomendamos</h2>
       <p className="muted">
         Selecionamos podcasts cristãos queridos do YouTube para você ouvir
@@ -83,6 +62,27 @@ export default function PodcastPage() {
             </div>
           );
         })}
+      </div>
+
+      <h2>Episódios</h2>
+      {hasExamples && (
+        <p className="muted">
+          Alguns episódios abaixo são exemplos — a igreja pode trocá-los pelos
+          próprios no painel.
+        </p>
+      )}
+      <div className="grid">
+        {episodes.map((e) => (
+          <div className="card" key={e.id}>
+            <MediaPlayer url={e.media_url} kind={e.media_kind} title={e.title} />
+            <h3>{e.title}</h3>
+            {e.duration_seconds != null && (
+              <p className="muted">{formatDuration(e.duration_seconds)}</p>
+            )}
+            {e.description && <p>{e.description}</p>}
+            {e.is_example && <p className="muted">Exemplo</p>}
+          </div>
+        ))}
       </div>
 
       {local.length > 0 && (
