@@ -7,7 +7,9 @@ import {
   formatDuration,
   loadLocalEpisodes,
   loadPodcastEpisodes,
+  PODCASTS_RECOMENDADOS,
   removeLocalEpisode,
+  youtubeNocookieEmbedUrl,
   type LocalEpisode,
 } from '../../lib/media';
 import type { PodcastEpisode } from '../../lib/types';
@@ -48,6 +50,39 @@ export default function PodcastPage() {
             {e.is_example && <p className="muted">Exemplo</p>}
           </div>
         ))}
+      </div>
+
+      <h2>Podcasts evangélicos que recomendamos</h2>
+      <p className="muted">
+        Selecionamos podcasts cristãos queridos do YouTube para você ouvir
+        aqui mesmo. Os episódios tocam pelo player oficial do YouTube e
+        continuam nos canais dos criadores — todo o crédito é deles.
+      </p>
+      <div className="grid">
+        {PODCASTS_RECOMENDADOS.map((p) => {
+          const embed = youtubeNocookieEmbedUrl(p.video_id);
+          return (
+            <div className="card" key={p.video_id}>
+              {embed && (
+                <div className="video-wrap">
+                  <iframe
+                    src={embed}
+                    title={`${p.nome} — ${p.episodio}`}
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                    loading="lazy"
+                  />
+                </div>
+              )}
+              <h3>{p.nome}</h3>
+              <p>{p.episodio}</p>
+              <p className="muted">{p.descricao}</p>
+              <p className="muted">
+                Canal: <a href={p.canal_url} target="_blank" rel="noreferrer">{p.canal}</a>
+              </p>
+            </div>
+          );
+        })}
       </div>
 
       {local.length > 0 && (

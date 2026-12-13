@@ -179,6 +179,72 @@ export const VERSICULO_RADIO_POSTER = '/versiculo-radio-poster.jpg';
 // versículo, o seguinte é o anúncio, e assim por diante).
 export const ANUNCIO_RADIO_URL = '/anuncio-radio.mp4';
 
+// ---------- Podcasts evangélicos recomendados (YouTube) ----------
+// Pedido do Waldir em 2026-12-13: a página de Podcast estava vazia;
+// estes podcasts de terceiros tocam pelo PLAYER OFICIAL do YouTube
+// embutido (nada é baixado nem re-hospedado) — o episódio continua no
+// canal do criador, que recebe as visualizações, e cada cartão mostra
+// o crédito do canal. Todos verificados via yt-dlp em 2026-12-13:
+// playable_in_embed=true. Lista inicial para aprovação dele.
+export interface PodcastRecomendado {
+  nome: string;
+  canal: string;
+  canal_url: string;
+  video_id: string;
+  episodio: string;
+  descricao: string;
+}
+export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
+  {
+    nome: 'Café com Deus Pai',
+    canal: 'Café com Deus Pai | Junior Rostirola',
+    canal_url: 'https://www.youtube.com/channel/UCn9Od8-VOTutAMoqsIYaazQ',
+    video_id: 'y8Uph-2AuAw',
+    episodio: 'Amor é relacionamento',
+    descricao: 'Devocional diário com o pastor Junior Rostirola — uma palavra curta de fé para começar o dia.',
+  },
+  {
+    nome: 'BrunetCast',
+    canal: 'BrunetCast',
+    canal_url: 'https://www.youtube.com/channel/UCMelqgWsTe9ZZbmxbnxtxMA',
+    video_id: 'ZY4qrCflECE',
+    episodio: 'Como salvar seu casamento e proteger sua família — com Camila Vieira',
+    descricao: 'Conversas de Tiago Brunet sobre família, propósito e vida com Deus.',
+  },
+  {
+    nome: 'JesusCopy Podcast',
+    canal: 'JesusCopy',
+    canal_url: 'https://www.youtube.com/channel/UC-lB2nyJ4lZXTgFoJ8bxh0A',
+    video_id: 'WdqmEUOBXfA',
+    episodio: 'Teo Hayashi & Douglas Gonçalves — episódio 253',
+    descricao: 'Entrevistas sobre avivamento, juventude e uma vida parecida com Jesus.',
+  },
+  {
+    nome: 'BTCast',
+    canal: 'A Casa da Teologia',
+    canal_url: 'https://www.youtube.com/channel/UCZl3mcHQ9qNBq1YWCPdkXhQ',
+    video_id: 'sqOcS178epw',
+    episodio: 'Pecado original — BTCast 607',
+    descricao: 'Teologia bíblica explicada com profundidade e linguagem simples, do pessoal do BiboTalk.',
+  },
+  {
+    nome: 'Dunamis Podcast',
+    canal: 'Dunamis Movement',
+    canal_url: 'https://www.youtube.com/channel/UCUNHjCzYm7P8gbBlWS3La0Q',
+    video_id: 'mJ8sq-mLTQ8',
+    episodio: 'Namoro cristão: como escolher a pessoa certa? — episódio 152',
+    descricao: 'Conversas do movimento Dunamis sobre fé, cultura e a nova geração.',
+  },
+  {
+    nome: 'Irmãos.com',
+    canal: 'Podcast irmãos ponto com',
+    canal_url: 'https://www.youtube.com/channel/UCTknjfE2D2R-UtDNcpSrlMw',
+    video_id: 'aysP53IKzz0',
+    episodio: 'Vivendo no estreito — com Rodolfo Abrantes (episódio 670)',
+    descricao: 'Um dos podcasts cristãos mais antigos do Brasil: bate-papo sobre fé e vida real.',
+  },
+];
+
 // ---------- Fila de louvores da rádio (música por música) ----------
 // Pedido do Waldir em 2026-12-12: a rádio toca UM louvor por vez e o
 // site comanda a fila — assim os intervalos (anúncio/versículo) caem
