@@ -84,7 +84,7 @@ const PT: Record<string, string> = {
   'radio.blocoSpotify': 'Louvor no Spotify',
   'radio.indisponivel': 'Vídeo indisponível no momento.',
   'radio.tocandoAgora': 'Louvores tocando agora',
-  'radio.pausaNota': '✨ De três em três louvores, a rádio faz uma pausa: um recado do portal ou um versículo para meditar.',
+  'radio.pausaNota': '✨ De dois em dois louvores, a rádio faz uma pausa: um recado do portal ou um versículo para meditar.',
   'radio.quandoIgreja': 'Quando uma igreja estiver transmitindo ao vivo, a transmissão dela aparece neste espaço.',
   // Página de Rádio
   'radio.titulo': 'Rádio Reino360',
@@ -160,7 +160,7 @@ const EN: Record<string, string> = {
   'radio.blocoSpotify': 'Worship on Spotify',
   'radio.indisponivel': 'Video unavailable right now.',
   'radio.tocandoAgora': 'Worship playing now',
-  'radio.pausaNota': '✨ Every three songs, the radio takes a break: a message from the portal or a verse to meditate on.',
+  'radio.pausaNota': '✨ Every two songs, the radio takes a break: a message from the portal or a verse to meditate on.',
   'radio.quandoIgreja': 'When a church is broadcasting live, its broadcast appears in this space.',
   'radio.titulo': 'Reino360 Radio',
   'radio.intro': 'Worship, devotionals and programs, live and recorded, right here on the portal.',

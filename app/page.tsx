@@ -13,8 +13,6 @@ import UltimasNoticias from '../components/UltimasNoticias';
 import { PLANS } from '../lib/types';
 import {
   PREGACAO_DESTAQUE,
-  RADIO_MUSICAS,
-  youtubeNocookieEmbedUrl,
 } from '../lib/media';
 
 // Links invisíveis sobre os 5 ícones pequenos da capa (fileira inferior).
@@ -49,15 +47,8 @@ export default function Home() {
   // navegadores) e em loop; o som da rádio liga no primeiro toque no
   // portal e cada player tem o botão "Ouvir com som" (controle via
   // API do YouTube por postMessage — jsapi: true).
-  // Rádio: src inicial do player da capa — a primeira música da fila
-  // (o hook da rádio sorteia a fila no aparelho e troca pela entrada
-  // sorteada; as demais são carregadas uma a uma, no mesmo player).
-  // TV: a pregação em destaque da /tv.
-  const radioEmbed = youtubeNocookieEmbedUrl(RADIO_MUSICAS[0].id, {
-    autoplay: true,
-    mute: true,
-    jsapi: true,
-  });
+  // Rádio: o player da capa é criado pelo hook da rádio (API oficial
+  // do YouTube) já na primeira música da fila sorteada.
   // TV: a pregação em destaque da /tv — desde 2026-12-13 é arquivo
   // de vídeo do próprio site (public/videos/), sem link do YouTube.
   const tvVideoUrl = PREGACAO_DESTAQUE.media_url;
@@ -91,9 +82,7 @@ export default function Home() {
             do Dia (pedido do Waldir em 2026-12-06): quem abre o portal
             já vê a rádio na capa, tocando sem som; o som liga no
             primeiro toque. */}
-        {radioEmbed && (
-          <RadioCapa radioEmbedUrl={radioEmbed} />
-        )}
+        <RadioCapa />
       </div>
 
       {/* Menu em blocos logo abaixo da capa (pedido do Waldir em

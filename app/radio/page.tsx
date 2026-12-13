@@ -7,7 +7,6 @@ import {
   DEFAULT_SPOTIFY_PLAYLIST_URL,
   DEFAULT_YOUTUBE_MUSIC_TITLE,
   DEFAULT_YOUTUBE_MUSIC_URL,
-  RADIO_MUSICAS,
   VERSICULO_RADIO_POSTER,
   loadChannel,
   loadMediaItems,
@@ -30,14 +29,23 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const { t } = useLang();
   const comSomRef = useRef(false);
   const playerRef = useRef<HTMLIFrameElement>(null);
+  const mountRef = useRef<HTMLDivElement>(null);
 
   // Versículo/anúncio e a fila de louvores são resolvidos mais abaixo,
   // depois de saber se o player usa a programação do portal ou o
   // vídeo de uma igreja (filaAtiva).
 
-  // Botão "Ouvir com som" do player principal: controla o som do
-  // embed do YouTube pela API do player (postMessage).
+  // Botão "Ouvir com som" do player principal. Na programação do
+  // portal, quem comanda é a API oficial do YouTube (hook da rádio);
+  // com vídeo de igreja, o controle é por postMessage no iframe.
   function alternarSom() {
+    if (isDefaultYoutube) {
+      definirSom(!comSom);
+      comSomRef.current = !comSom;
+      aplicarSomVersiculo(!comSom);
+      setComSom(!comSom);
+      return;
+    }
     const iframe = playerRef.current;
     if (!iframe?.contentWindow) return;
     const func = comSom ? 'mute' : 'unMute';
@@ -112,19 +120,19 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const youtubeMusicUrl = youtubeMusicEmbedUrl(
     channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
   );
-  // Fila de louvores música por música + intervalos (anúncio a cada
-  // 3 músicas, versículo nas 3 seguintes): só comanda o player na
-  // programação padrão do portal; com vídeo de igreja, o player toca
-  // o vídeo dela como antes.
+  // Fila de louvores música por música + intervalos na escala do
+  // Waldir (2 louvores → anúncio; 2 → versículo; 2 → versículo;
+  // 2 → anúncio...): só comanda o player na programação padrão do
+  // portal; com vídeo de igreja, o player toca o vídeo dela como antes.
   const {
     versiculoAtivo,
     versiculoUrl,
     versiculoRef,
     aoTerminarVersiculo,
     aplicarSomVersiculo,
-    entradaId,
+    definirSom,
   } = useVersiculoRadio({
-    iframeRef: playerRef,
+    mountRef,
     somLigado: () => comSomRef.current,
     filaAtiva: isDefaultYoutube,
   });
@@ -133,15 +141,12 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   // com os louvores do YouTube tocando sozinhos (sem som; o botão
   // "Ouvir com som" liga o áudio) — nada de "fora do ar", que era a
   // primeira coisa que o visitante via (queixa do Waldir, 2026-12-06).
-  // Na programação do portal, o player abre na primeira música da
-  // fila sorteada pelo hook e segue música por música; com vídeo de
-  // igreja configurado, toca o vídeo dela em loop, como antes.
+  // Na programação do portal, o player é criado pela API oficial do
+  // YouTube (hook da rádio) já na primeira música da fila sorteada;
+  // com vídeo de igreja configurado, o iframe toca o vídeo dela em
+  // loop, como antes.
   const radioAoVivoUrl = isDefaultYoutube
-    ? youtubeNocookieEmbedUrl(entradaId ?? RADIO_MUSICAS[0].id, {
-        autoplay: true,
-        mute: true,
-        jsapi: true,
-      })
+    ? null
     : youtubeNocookieEmbedUrl(
         channel?.youtube_music_url || DEFAULT_YOUTUBE_MUSIC_URL,
         {
@@ -188,20 +193,26 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
           <p>Aperte o play para ouvir a rádio ao vivo.</p>
           <MediaPlayer url={channel!.live_url!} kind="audio" title={channel?.title || 'Rádio ao vivo'} />
         </div>
-      ) : radioAoVivoUrl ? (
+      ) : isDefaultYoutube || radioAoVivoUrl ? (
         <div className="card">
           <p>
             {t('radio.explicacao')}
           </p>
           <div className="video-wrap">
-            <iframe
-              ref={playerRef}
-              src={radioAoVivoUrl}
-              onLoad={aoCarregarPlayer}
-              title="Rádio Reino360 — Louvores tocando agora"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
+            {isDefaultYoutube ? (
+              <div className="yt-mount-wrap">
+                <div ref={mountRef} />
+              </div>
+            ) : (
+              <iframe
+                ref={playerRef}
+                src={radioAoVivoUrl!}
+                onLoad={aoCarregarPlayer}
+                title="Rádio Reino360 — Louvores tocando agora"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            )}
             <div className="radio-capa-fixa" aria-hidden="true" />
             {versiculoAtivo && (
               <div
