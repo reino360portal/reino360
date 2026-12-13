@@ -73,12 +73,28 @@ export default function RadioCapa({
   }, [entradaId]);
 
   function ligarSom() {
+    enviar('playVideo');
     enviar('unMute');
     enviar('setVolume', [100]);
     ouvindoRef.current = true;
     setOuvindo(true);
     aplicarSomVersiculo(true);
     window.dispatchEvent(new Event('reino360-radio-som'));
+  }
+
+  // Quando o player (re)carrega — na abertura e na troca do src
+  // inicial pela primeira música da fila — reaplica o estado do som:
+  // sem isto, o toque que ligou o som se perdia na recarga do player
+  // e a rádio ficava muda com o botão mostrando "Silenciar"
+  // (queixa do Waldir em 2026-12-13).
+  function aoCarregarPlayer() {
+    window.setTimeout(() => {
+      enviar('playVideo');
+      if (ouvindoRef.current) {
+        enviar('unMute');
+        enviar('setVolume', [100]);
+      }
+    }, 500);
   }
 
   function desligarSom() {
@@ -112,6 +128,7 @@ export default function RadioCapa({
         <iframe
           ref={iframeRef}
           src={src}
+          onLoad={aoCarregarPlayer}
           title="Rádio Online Reino360 — Louvores Gospel"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen

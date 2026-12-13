@@ -45,6 +45,10 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
     );
     if (!comSom) {
       iframe.contentWindow.postMessage(
+        JSON.stringify({ event: 'command', func: 'playVideo', args: [] }),
+        '*',
+      );
+      iframe.contentWindow.postMessage(
         JSON.stringify({ event: 'command', func: 'setVolume', args: [100] }),
         '*',
       );
@@ -52,6 +56,31 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
     comSomRef.current = !comSom;
     aplicarSomVersiculo(!comSom);
     setComSom(!comSom);
+  }
+
+  // Quando o player (re)carrega — na abertura e quando a fila sorteia
+  // a primeira música e o src muda — reaplica o estado do som: sem
+  // isto, o toque em "Ouvir com som" se perdia na recarga do player
+  // e a rádio ficava muda (queixa do Waldir em 2026-12-13).
+  function aoCarregarPlayer() {
+    window.setTimeout(() => {
+      const iframe = playerRef.current;
+      if (!iframe?.contentWindow) return;
+      iframe.contentWindow.postMessage(
+        JSON.stringify({ event: 'command', func: 'playVideo', args: [] }),
+        '*',
+      );
+      if (comSomRef.current) {
+        iframe.contentWindow.postMessage(
+          JSON.stringify({ event: 'command', func: 'unMute', args: [] }),
+          '*',
+        );
+        iframe.contentWindow.postMessage(
+          JSON.stringify({ event: 'command', func: 'setVolume', args: [100] }),
+          '*',
+        );
+      }
+    }, 500);
   }
 
   useEffect(() => {
@@ -167,6 +196,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
             <iframe
               ref={playerRef}
               src={radioAoVivoUrl}
+              onLoad={aoCarregarPlayer}
               title="Rádio Reino360 — Louvores tocando agora"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
