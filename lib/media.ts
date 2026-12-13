@@ -424,10 +424,12 @@ export const EXAMPLE_VIDEOS: MediaItem[] = [
   },
 ];
 
-// Pregação do Pr WLenz no YouTube — conteúdo próprio do dono do portal
-// (sem direitos autorais de terceiros). Além de entrar na lista de
-// vídeos do portal abaixo, ela é o destaque no topo da TV (/tv):
-// toca sozinha, sem som e em loop contínuo, com o botão "Ouvir com som".
+// Pregação do Pr WLenz — conteúdo próprio do dono do portal (sem
+// direitos autorais de terceiros). Desde 2026-12-13, a pedido dele,
+// os vídeos dele NÃO ficam mais no YouTube: os arquivos foram baixados
+// do canal dele e ficam hospedados no próprio site (public/videos/).
+// Esta é o destaque no topo da TV (/tv): toca sozinha, sem som e em
+// loop contínuo, com o botão "Ouvir com som".
 export const PREGACAO_DESTAQUE: MediaItem = {
   id: 'portal-pregacao-cura-interior-wlenz',
   church_id: null,
@@ -435,7 +437,7 @@ export const PREGACAO_DESTAQUE: MediaItem = {
   title: 'Cura Interior - Pr. WLenz',
   description:
     'Pregação do Pr. WLenz — conteúdo do próprio portal Reino360. Também toca sem parar no destaque no topo da TV.',
-  media_url: 'https://www.youtube.com/watch?v=tW2KegSCVUc',
+  media_url: '/videos/pregacao-cura-interior.mp4',
   thumbnail_url: null,
   duration_text: null,
   published_at: '2026-12-05T18:49:00.000Z',
@@ -449,7 +451,7 @@ export const PREGACAO_SEGREDOS: MediaItem = {
   title: 'SEGREDOS QUE VOCÊ PRECISA APRENDER - Pr. WLenz',
   description:
     'Pregação do Pr. WLenz — conteúdo do próprio portal Reino360.',
-  media_url: 'https://www.youtube.com/watch?v=hAbEuvoseKY',
+  media_url: '/videos/pregacao-segredos.mp4',
   thumbnail_url: null,
   duration_text: null,
   published_at: '2026-12-05T15:12:00.000Z',

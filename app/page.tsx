@@ -58,12 +58,9 @@ export default function Home() {
     mute: true,
     jsapi: true,
   });
-  const tvEmbed = youtubeNocookieEmbedUrl(PREGACAO_DESTAQUE.media_url, {
-    autoplay: true,
-    mute: true,
-    loop: true,
-    jsapi: true,
-  });
+  // TV: a pregação em destaque da /tv — desde 2026-12-13 é arquivo
+  // de vídeo do próprio site (public/videos/), sem link do YouTube.
+  const tvVideoUrl = PREGACAO_DESTAQUE.media_url;
 
   return (
     <>
@@ -129,7 +126,7 @@ export default function Home() {
         </p>
       </section>
 
-      {tvEmbed && <RadioTvOnline tvEmbedUrl={tvEmbed} />}
+      {tvVideoUrl && <RadioTvOnline tvVideoUrl={tvVideoUrl} />}
 
       <CultoDestaque />
 

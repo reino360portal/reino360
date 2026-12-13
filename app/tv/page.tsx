@@ -13,43 +13,20 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
   const [videos, setVideos] = useState<MediaItem[]>([]);
   const [churchName, setChurchName] = useState('');
 
-  // Som da pregação em destaque (topo da página): ela começa sozinha,
-  // sem som e em loop contínuo — mesmo controle do mini-player da
-  // página inicial e do primeiro vídeo da Harpa: botão visível
-  // "Ouvir com som" (API do YouTube via postMessage), porque o botão
-  // de alto-falante fica escondido dentro dos controles do player.
-  const pregacaoSomRef = useRef<HTMLIFrameElement>(null);
+  // Som da pregação em destaque (topo da página): desde 2026-12-13 o
+  // vídeo é arquivo do próprio site (public/videos/), sem YouTube —
+  // ela começa sozinha, sem som e em loop contínuo, e o botão
+  // "Ouvir com som" liga/desliga o áudio direto no <video>.
+  const pregacaoVideoRef = useRef<HTMLVideoElement>(null);
   const [pregacaoComSom, setPregacaoComSom] = useState(false);
 
-  function enviarComandoPregacao(func: string, args: unknown[] = []) {
-    const iframe = pregacaoSomRef.current;
-    if (!iframe?.contentWindow) return;
-    iframe.contentWindow.postMessage(
-      JSON.stringify({ event: 'command', func, args }),
-      '*',
-    );
-  }
-
   function alternarSomPregacao() {
-    if (pregacaoComSom) {
-      enviarComandoPregacao('mute');
-      setPregacaoComSom(false);
-    } else {
-      enviarComandoPregacao('unMute');
-      enviarComandoPregacao('setVolume', [100]);
-      setPregacaoComSom(true);
-    }
+    const video = pregacaoVideoRef.current;
+    if (!video) return;
+    video.muted = pregacaoComSom;
+    if (!pregacaoComSom) video.play().catch(() => {});
+    setPregacaoComSom(!pregacaoComSom);
   }
-
-  // Embed da pregação em destaque: youtube-nocookie, autoplay mudo e
-  // loop (loop=1 + playlist com o próprio ID, via youtubeNocookieEmbedUrl)
-  // e jsapi para o botão "Ouvir com som" controlar o som.
-  const pregacaoEmbed = youtubeNocookieEmbedUrl(PREGACAO_DESTAQUE.media_url, {
-    autoplay: true,
-    mute: true,
-    loop: true,
-    jsapi: true,
-  });
 
   // Som do primeiro vídeo da Harpa (o que começa sozinho, sem som):
   // mesmo controle do mini-player da página inicial — botão visível
@@ -116,17 +93,16 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
 
       <h2>Pregação — Pr. WLenz</h2>
       <div className="card">
-        {pregacaoEmbed && (
-          <div className="video-wrap">
-            <iframe
-              ref={pregacaoSomRef}
-              src={pregacaoEmbed}
-              title={PREGACAO_DESTAQUE.title}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
-        )}
+        <div className="video-wrap">
+          <video
+            ref={pregacaoVideoRef}
+            src={PREGACAO_DESTAQUE.media_url}
+            autoPlay
+            muted
+            loop
+            playsInline
+          />
+        </div>
         {/* Botão de som AO LADO do título (pedido do Waldir em
             2026-12-06): embaixo do texto as pessoas não achavam. */}
         <div className="destaque-titulo-linha">

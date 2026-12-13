@@ -6,45 +6,41 @@ import Link from 'next/link';
 // TV Online na página inicial, logo abaixo da capa (a Rádio Online
 // fica num cantinho da própria capa — components/RadioCapa.tsx —
 // pedido do Waldir em 2026-12-06: ao abrir o portal, a pessoa já vê
-// a rádio na capa). O player começa a tocar SOZINHO, sem som
-// (autoplay com som é bloqueado pelos navegadores); o botão "Ouvir
-// com som" liga o áudio. Ao ligar o som da TV, um evento avisa a
-// rádio da capa para silenciar, e vice-versa — nunca tocam os dois
-// ao mesmo tempo.
-export default function RadioTvOnline({ tvEmbedUrl }: { tvEmbedUrl: string }) {
-  const tvRef = useRef<HTMLIFrameElement>(null);
+// a rádio na capa). Desde 2026-12-13 a pregação em destaque é arquivo
+// de vídeo do próprio site (public/videos/), sem link do YouTube —
+// pedido do Waldir: os vídeos dele hospedados no portal. O player
+// começa a tocar SOZINHO, sem som (autoplay com som é bloqueado
+// pelos navegadores); o botão "Ouvir com som" liga o áudio. Ao ligar
+// o som da TV, um evento avisa a rádio da capa para silenciar, e
+// vice-versa — nunca tocam os dois ao mesmo tempo.
+export default function RadioTvOnline({ tvVideoUrl }: { tvVideoUrl: string }) {
+  const tvRef = useRef<HTMLVideoElement>(null);
   const [somTv, setSomTv] = useState(false);
 
-  function enviar(func: string, args: unknown[] = []) {
-    const iframe = tvRef.current;
-    if (!iframe?.contentWindow) return;
-    iframe.contentWindow.postMessage(
-      JSON.stringify({ event: 'command', func, args }),
-      '*',
-    );
-  }
-
   function ligarTv() {
-    enviar('unMute');
-    enviar('setVolume', [100]);
+    const video = tvRef.current;
+    if (!video) return;
+    video.muted = false;
+    video.volume = 1;
+    video.play().catch(() => {});
     setSomTv(true);
     window.dispatchEvent(new Event('reino360-tv-som'));
   }
 
   function desligarTv() {
-    enviar('mute');
+    const video = tvRef.current;
+    if (video) video.muted = true;
     setSomTv(false);
   }
 
   // Se ligarem o som da rádio da capa, a TV silencia.
   useEffect(() => {
     function radioComSom() {
-      enviar('mute');
+      if (tvRef.current) tvRef.current.muted = true;
       setSomTv(false);
     }
     window.addEventListener('reino360-radio-som', radioComSom);
     return () => window.removeEventListener('reino360-radio-som', radioComSom);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   function alternarTv() {
@@ -57,12 +53,13 @@ export default function RadioTvOnline({ tvEmbedUrl }: { tvEmbedUrl: string }) {
       <div className="radio-tv-card radio-tv-card-unica">
         <h2>📺 TV Online</h2>
         <div className="video-wrap">
-          <iframe
+          <video
             ref={tvRef}
-            src={tvEmbedUrl}
-            title="TV Online Reino360 — Cura Interior, Pr. WLenz"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
+            src={tvVideoUrl}
+            autoPlay
+            muted
+            loop
+            playsInline
           />
         </div>
         <div className="radio-tv-som">
