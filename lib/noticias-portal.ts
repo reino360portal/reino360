@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'louva-taua-2026-encerramento-marco-feliciano',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Louva Tauá encerra hoje no Pará com pregação de Marco Feliciano e show de Alisson Santos',
+    summary:
+      'Santo Antônio do Tauá (PA) recebe neste domingo (13) a última noite do Louva Tauá 2026, um dos maiores eventos de louvor do estado. Foram três noites promovidas pelas igrejas pentecostais da região com a Prefeitura, com Alisson Santos, pastor Jairinho, William Nascimento e Marco Feliciano.',
+    content:
+      'A cidade de Santo Antônio do Tauá, no Pará, vive neste domingo, dia 13 de dezembro, o encerramento do Louva Tauá 2026, encontro de louvor, adoração e pregação que movimentou o município durante todo o fim de semana. O evento, que começou na sexta-feira (11), é apontado como um dos maiores do gênero no estado.\\n\\nA iniciativa é das igrejas pentecostais de Santo Antônio do Tauá e da região, em parceria com a Prefeitura. A abertura, na sexta, foi com a Cruzada Evangelística “Santo Antônio do Tauá Para Cristo”, com o cantor Alisson Santos e o pastor Jairinho. No sábado (12), o palco recebeu William Nascimento e atrações locais, a partir das 18h.\\n\\nPara a noite de encerramento, neste domingo a partir das 18h, estão previstos novos shows de Alisson Santos e de artistas locais, além da pregação e do show do pastor e deputado federal Marco Feliciano. Três noites seguidas de programação gratuita mostram a força da mobilização das igrejas locais quando trabalham juntas pela cidade.',
+    source_url: null,
+    source_name: 'Imediato Online',
+    published_at: '2026-12-13T11:00:00.000Z',
+    created_at: '2026-12-13T11:00:00.000Z',
+  },
+  {
+    id: 'dia-da-biblia-2026-biblia-igreja-e-missao',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Dia da Bíblia é celebrado hoje em todo o Brasil com o tema “Bíblia, Igreja e Missão”',
+    summary:
+      'Igrejas de todo o país celebram neste domingo (13) o Dia da Bíblia, no segundo domingo de dezembro. O tema de 2026 da Sociedade Bíblica do Brasil é “Bíblia, Igreja e Missão”, inspirado em Atos 12.24: “a palavra de Deus crescia e se multiplicava”.',
+    content:
+      'Este domingo, 13 de dezembro, é o Dia da Bíblia no Brasil. Celebrada sempre no segundo domingo de dezembro, a data entrou para o calendário oficial do país em 2001, pela Lei Federal 10.335, e é uma oportunidade de colocar as Escrituras em evidência e lembrar a importância delas para a vida, para a Igreja e para a sociedade.\\n\\nPara 2026, a Sociedade Bíblica do Brasil (SBB) escolheu o tema “Bíblia, Igreja e Missão”, inspirado em Atos 12.24 — “Entretanto, a palavra de Deus crescia e se multiplicava”. A entidade preparou recursos para famílias, igrejas e comunidades de todo o país e uma jornada de seis semanas para o Mês da Bíblia, ligando reflexão bíblica, igreja e missão, com temas como a Palavra que chama e envia, que atravessa fronteiras e que transforma e restaura.\\n\\nA SBB sugere muitas formas de viver a data: momentos de leitura bíblica, cultos especiais, ações evangelísticas, encontros entre gerações e distribuição das Escrituras. A comemoração nasceu em 1549, na Grã-Bretanha, chegou ao Brasil em 1850 com os primeiros missionários evangélicos e teve sua primeira celebração pública em 1948, no Monumento do Ipiranga, em São Paulo — o mesmo ano da fundação da SBB.',
+    source_url: null,
+    source_name: 'Ultimato',
+    published_at: '2026-12-13T11:00:00.000Z',
+    created_at: '2026-12-13T11:00:00.000Z',
+  },
+  {
+    id: 'renascer-praise-grava-26-album-remember-sao-paulo',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Renascer Praise grava o 26º álbum, “Remember”, em São Paulo com ingressos esgotados',
+    summary:
+      'O Renascer Praise gravou neste sábado (12), às 19h, na Renascer Arena, em São Paulo, o seu 26º álbum, “Remember”. Os ingressos presenciais esgotaram, e a noite teve participações de Get Worship, Julliany Souza e Midian Lima, com transmissão on-line ao vivo.',
+    content:
+      'Um dos grupos de louvor mais conhecidos do Brasil viveu uma noite histórica neste sábado, dia 12 de dezembro. O Renascer Praise gravou, às 19h, na Renascer Arena, em São Paulo, o seu 26º álbum, intitulado “Remember”, em uma noite de louvor e adoração com megaestrutura preparada para o público.\\n\\nOs ingressos presenciais se esgotaram, mas quem não pôde estar presente acompanhou de qualquer lugar pela transmissão Renascer Praise 26 Live Experience, na plataforma Hotmart, que fica disponível para assistir depois quantas vezes quiser. A gravação contou com participações especiais do Get Worship, da cantora Julliany Souza e da pastora Midian Lima.\\n\\nLiderado pela bispa Sonia Hernandes, o grupo soma mais de 35 anos de trajetória, 25 álbuns inéditos e uma indicação ao Grammy Latino. O projeto anterior, “Céus Abertos”, lançado em julho de 2026 em celebração aos 35 anos do ministério, acumula milhões de reproduções nas plataformas. Para a bispa Sonia, os louvores do grupo nascem de momentos de oração e de experiências vividas com Deus — e é isso que o novo álbum quer compartilhar.',
+    source_url: null,
+    source_name: 'Business Week',
+    published_at: '2026-12-13T11:00:00.000Z',
+    created_at: '2026-12-13T11:00:00.000Z',
+  },
+  {
+    id: 'igreja-de-cristo-no-brasil-94-anos-natal-novo-som',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Igreja de Cristo no Brasil celebra 94 anos em Natal com culto festivo e show da banda Novo Som',
+    summary:
+      'A Igreja de Cristo no Brasil comemorou 94 anos neste sábado (12) com um Culto Festivo no Palácio dos Esportes Djalma Maranhão, em Natal (RN). A noite gratuita reuniu caravanas de RN, PB, PE e PA, com a banda Novo Som e a ministração do presbítero Edson Simões.',
+    content:
+      'Natal foi palco, neste sábado, dia 12 de dezembro, de uma grande festa de fé: a Igreja de Cristo no Brasil (ICB) celebrou 94 anos de história com um Culto Festivo no Palácio dos Esportes Djalma Maranhão. Sob o tema “Farol que alumia as nações”, a celebração começou às 18h e reuniu fiéis e caravanas de toda a Região Leste — Rio Grande do Norte, Paraíba, Pernambuco e Pará.\\n\\nO destaque musical da noite foi a banda Novo Som, referência da música cristã nacional, ao lado de bandas locais e dos corais da Umic e da Urmic, as uniões de mocidade da igreja. A ministração da Palavra ficou com o presbítero Edson Simões. A entrada foi gratuita, com acesso controlado por pulseiras de identificação em quantidade limitada.\\n\\nA denominação nasceu oficialmente em 1932, em Mossoró (RN), fruto do trabalho missionário liderado pelo pastor Manoel Higino de Souza, o pastor Higino, com o desejo de viver um cristianismo simples, fundamentado nas Escrituras. De solo potiguar, a mensagem se espalhou pelo sertão e pelo litoral nordestino, alcançou todas as regiões do Brasil e chegou a outros países — uma história de quase um século que a festa em Natal fez questão de relembrar.',
+    source_url: null,
+    source_name: 'Blog do Jair Bala',
+    published_at: '2026-12-13T11:00:00.000Z',
+    created_at: '2026-12-13T11:00:00.000Z',
+  },
+  {
     id: 'ataques-nigeria-mais-de-100-cristaos-protecao-natal',
     church_id: '',
     church_name: 'Reino360',
