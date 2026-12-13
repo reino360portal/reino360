@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import MediaPlayer from '../../components/MediaPlayer';
 import { loadChannel, loadMediaItems, youtubeEmbedUrl, youtubeNocookieEmbedUrl, PORTAL_VIDEOS, PREGACAO_DESTAQUE, HARPA_VIDEOS } from '../../lib/media';
+import { useLang } from '../../lib/i18n';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
 
@@ -12,6 +13,7 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
   const [channel, setChannel] = useState<MediaChannel | null>(null);
   const [videos, setVideos] = useState<MediaItem[]>([]);
   const [churchName, setChurchName] = useState('');
+  const { t } = useLang();
 
   // Som da pregação em destaque (topo da página): desde 2026-12-13 o
   // vídeo é arquivo do próprio site (public/videos/), sem YouTube —
@@ -88,10 +90,10 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
 
   return (
     <>
-      <h1>TV Reino360 {churchName ? `— ${churchName}` : ''}</h1>
-      <p>Assista aos cultos e às pregações ao vivo e gravados, direto no portal.</p>
+      <h1>{t('tv.titulo')} {churchName ? `— ${churchName}` : ''}</h1>
+      <p>{t('tv.intro')}</p>
 
-      <h2>Pregação — Pr. WLenz</h2>
+      <h2>{t('tv.pregacao')}</h2>
       <div className="card">
         <div className="video-wrap">
           <video
@@ -108,12 +110,11 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
         <div className="destaque-titulo-linha">
           <h3>{PREGACAO_DESTAQUE.title}</h3>
           <button type="button" className="btn btn-som-destaque" onClick={alternarSomPregacao}>
-            {pregacaoComSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+            {pregacaoComSom ? t('comum.silenciar') : t('comum.ouvirComSom')}
           </button>
         </div>
         <p className="muted">
-          Tocando agora, sem som e repetindo sem parar — toque no botão
-          &ldquo;Ouvir com som&rdquo; para ouvir.
+          {t('tv.tocandoAgora')}
         </p>
         {PREGACAO_DESTAQUE.description && <p>{PREGACAO_DESTAQUE.description}</p>}
       </div>
@@ -122,7 +123,7 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
         {channel?.is_live ? (
           <span className="live-badge">● AO VIVO</span>
         ) : (
-          'Transmissão ao vivo'
+          t('tv.aoVivo')
         )}{' '}
         {channel?.title ? `— ${channel.title}` : ''}
       </h2>
@@ -142,25 +143,22 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
       ) : channel?.is_live && channel.live_url ? (
         <p>
           <a className="btn" href={channel.live_url} target="_blank" rel="noreferrer">
-            Abrir transmissão ao vivo
+            {t('tv.abrirAoVivo')}
           </a>
         </p>
       ) : (
         <div className="card">
-          <h3>Nenhuma transmissão ao vivo no momento</h3>
+          <h3>{t('tv.semAoVivo')}</h3>
           <p>
-            Quando a igreja entrar ao vivo no YouTube, a transmissão aparece aqui.
-            A igreja configura o link do ao vivo no painel, na aba &ldquo;TV, Rádio
-            e Podcast&rdquo;.
+            {t('tv.semAoVivoTexto')}
           </p>
         </div>
       )}
 
-      <h2>Vídeos gravados</h2>
+      <h2>{t('tv.gravados')}</h2>
       {hasExamples && (
         <p className="muted">
-          Os vídeos abaixo são exemplos — a igreja pode trocá-los pelos próprios
-          cultos e pregações no painel.
+          {t('tv.exemplosNota')}
         </p>
       )}
       <div className="grid">
@@ -170,16 +168,14 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
             <h3>{v.title}</h3>
             {v.duration_text && <p className="muted">{v.duration_text}</p>}
             {v.description && <p>{v.description}</p>}
-            {v.is_example && <p className="muted">Exemplo</p>}
+            {v.is_example && <p className="muted">{t('comum.exemplo')}</p>}
           </div>
         ))}
       </div>
 
-      <h2>Hinos da Harpa Cristã</h2>
+      <h2>{t('tv.harpa')}</h2>
       <p className="muted">
-        Hinos antigos da Harpa Cristã, de domínio público — letra e melodia
-        livres de direitos autorais. As gravações pertencem aos canais que as
-        produziram e são exibidas aqui pelo player oficial do YouTube.
+        {t('tv.harpaNota')}
       </p>
       <div className="grid">
         {HARPA_VIDEOS.map((v, i) => {
@@ -211,8 +207,7 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
               {i === 0 && (
                 <>
                   <p className="muted">
-                    Tocando agora, sem som — toque no botão &ldquo;Ouvir com
-                    som&rdquo; para ouvir.
+                    {t('tv.harpaTocando')}
                   </p>
                   <p>
                     <button
@@ -220,7 +215,7 @@ export default function TvPage({ searchParams }: { searchParams?: { igreja?: str
                       className="btn"
                       onClick={alternarSomHarpa}
                     >
-                      {harpaComSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+                      {harpaComSom ? t('comum.silenciar') : t('comum.ouvirComSom')}
                     </button>
                   </p>
                 </>

@@ -1,5 +1,8 @@
+'use client';
+
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { useLang } from '../lib/i18n';
 
 // Grade de blocos do menu principal (ícone em cima, nome embaixo).
 // Na página inicial ela aparece LOGO ABAIXO DA CAPA (pedido do
@@ -131,25 +134,26 @@ const ICO = {
 };
 
 export default function MenuBlocos() {
+  const { t } = useLang();
   return (
     <div className="menu-blocos-wrap">
       <nav className="menu-blocos">
-        <Link href="/"><span className="nav-ico">{ICO.inicio}</span><span>Início</span></Link>
-        <Link href="/igrejas"><span className="nav-ico">{ICO.igrejas}</span><span>Igrejas</span></Link>
-        <Link href="/tv"><span className="nav-ico">{ICO.tv}</span><span>TV</span></Link>
-        <Link href="/radio"><span className="nav-ico">{ICO.radio}</span><span>Rádio</span></Link>
-        <Link href="/podcast"><span className="nav-ico">{ICO.podcast}</span><span>Podcast</span></Link>
-        <Link href="/estudos"><span className="nav-ico">{ICO.estudos}</span><span>Estudos</span></Link>
-        <Link href="/noticias"><span className="nav-ico">{ICO.noticias}</span><span>Notícias</span></Link>
-        <Link href="/artigos"><span className="nav-ico">{ICO.artigos}</span><span>Artigos</span></Link>
-        <Link href="/produtos"><span className="nav-ico">{ICO.produtos}</span><span>Produtos</span></Link>
-        <Link href="/livro"><span className="nav-ico">{ICO.livro}</span><span>Livro</span></Link>
-        <Link href="/anuncios"><span className="nav-ico">{ICO.anuncios}</span><span>Anúncios</span></Link>
-        <Link href="/aconselhamento"><span className="nav-ico">{ICO.aconselhamento}</span><span>Aconselhamento</span></Link>
-        <Link href="/chat"><span className="nav-ico">{ICO.chat}</span><span>Chat da comunidade</span></Link>
-        <Link className="nav-cta" href="/cadastrar-igreja"><span className="nav-ico">{ICO.criar}</span><span>Criar página da igreja</span></Link>
-        <Link className="nav-painel" href="/painel"><span className="nav-ico">{ICO.painel}</span><span>Painel da igreja</span></Link>
-        <Link className="nav-entrar" href="/entrar"><span className="nav-ico">{ICO.entrar}</span><span>Entrar</span></Link>
+        <Link href="/"><span className="nav-ico">{ICO.inicio}</span><span>{t('menu.inicio')}</span></Link>
+        <Link href="/igrejas"><span className="nav-ico">{ICO.igrejas}</span><span>{t('menu.igrejas')}</span></Link>
+        <Link href="/tv"><span className="nav-ico">{ICO.tv}</span><span>{t('menu.tv')}</span></Link>
+        <Link href="/radio"><span className="nav-ico">{ICO.radio}</span><span>{t('menu.radio')}</span></Link>
+        <Link href="/podcast"><span className="nav-ico">{ICO.podcast}</span><span>{t('menu.podcast')}</span></Link>
+        <Link href="/estudos"><span className="nav-ico">{ICO.estudos}</span><span>{t('menu.estudos')}</span></Link>
+        <Link href="/noticias"><span className="nav-ico">{ICO.noticias}</span><span>{t('menu.noticias')}</span></Link>
+        <Link href="/artigos"><span className="nav-ico">{ICO.artigos}</span><span>{t('menu.artigos')}</span></Link>
+        <Link href="/produtos"><span className="nav-ico">{ICO.produtos}</span><span>{t('menu.produtos')}</span></Link>
+        <Link href="/livro"><span className="nav-ico">{ICO.livro}</span><span>{t('menu.livro')}</span></Link>
+        <Link href="/anuncios"><span className="nav-ico">{ICO.anuncios}</span><span>{t('menu.anuncios')}</span></Link>
+        <Link href="/aconselhamento"><span className="nav-ico">{ICO.aconselhamento}</span><span>{t('menu.aconselhamento')}</span></Link>
+        <Link href="/chat"><span className="nav-ico">{ICO.chat}</span><span>{t('menu.chat')}</span></Link>
+        <Link className="nav-cta" href="/cadastrar-igreja"><span className="nav-ico">{ICO.criar}</span><span>{t('menu.criar')}</span></Link>
+        <Link className="nav-painel" href="/painel"><span className="nav-ico">{ICO.painel}</span><span>{t('menu.painel')}</span></Link>
+        <Link className="nav-entrar" href="/entrar"><span className="nav-ico">{ICO.entrar}</span><span>{t('menu.entrar')}</span></Link>
       </nav>
     </div>
   );

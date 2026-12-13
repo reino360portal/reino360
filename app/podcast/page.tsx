@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import MediaPlayer from '../../components/MediaPlayer';
 import PodcastStudio from '../../components/PodcastStudio';
+import { useLang } from '../../lib/i18n';
 import {
   formatDuration,
   loadLocalEpisodes,
@@ -18,6 +19,7 @@ import type { PodcastEpisode } from '../../lib/types';
 export default function PodcastPage() {
   const [episodes, setEpisodes] = useState<PodcastEpisode[]>([]);
   const [local, setLocal] = useState<LocalEpisode[]>([]);
+  const { t, lang } = useLang();
 
   useEffect(() => {
     loadPodcastEpisodes().then(setEpisodes);
@@ -28,14 +30,12 @@ export default function PodcastPage() {
 
   return (
     <>
-      <h1>Podcast Reino360</h1>
-      <p>Conversas de fé, família e vida cristã — em áudio e em vídeo.</p>
+      <h1>{t('podcast.titulo')}</h1>
+      <p>{t('podcast.intro')}</p>
 
-      <h2>Podcasts evangélicos que recomendamos</h2>
+      <h2>{t('podcast.recomendados')}</h2>
       <p className="muted">
-        Selecionamos podcasts cristãos queridos do YouTube para você ouvir
-        aqui mesmo. Os episódios tocam pelo player oficial do YouTube e
-        continuam nos canais dos criadores — todo o crédito é deles.
+        {t('podcast.recomendadosNota')}
       </p>
       <div className="grid">
         {PODCASTS_RECOMENDADOS.map((p) => {
@@ -55,20 +55,19 @@ export default function PodcastPage() {
               )}
               <h3>{p.nome}</h3>
               <p>{p.episodio}</p>
-              <p className="muted">{p.descricao}</p>
+              <p className="muted">{lang === 'en' ? p.descricao_en : p.descricao}</p>
               <p className="muted">
-                Canal: <a href={p.canal_url} target="_blank" rel="noreferrer">{p.canal}</a>
+                {t('podcast.canal')}: <a href={p.canal_url} target="_blank" rel="noreferrer">{p.canal}</a>
               </p>
             </div>
           );
         })}
       </div>
 
-      <h2>Episódios</h2>
+      <h2>{t('podcast.episodios')}</h2>
       {hasExamples && (
         <p className="muted">
-          Alguns episódios abaixo são exemplos — a igreja pode trocá-los pelos
-          próprios no painel.
+          {t('podcast.exemplosNota')}
         </p>
       )}
       <div className="grid">
@@ -80,7 +79,7 @@ export default function PodcastPage() {
               <p className="muted">{formatDuration(e.duration_seconds)}</p>
             )}
             {e.description && <p>{e.description}</p>}
-            {e.is_example && <p className="muted">Exemplo</p>}
+            {e.is_example && <p className="muted">{t('comum.exemplo')}</p>}
           </div>
         ))}
       </div>
@@ -115,7 +114,7 @@ export default function PodcastPage() {
         </>
       )}
 
-      <h2>Gravar um episódio</h2>
+      <h2>{t('podcast.gravar')}</h2>
       <PodcastStudio
         onSaved={(ep) => setLocal((prev) => [ep, ...prev.filter((p) => p.id !== ep.id)])}
       />

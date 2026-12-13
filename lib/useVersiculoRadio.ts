@@ -60,6 +60,18 @@ export function useVersiculoRadio(options: {
   const versiculoIdxRef = useRef(0);
   const cargaRef = useRef(0);
   const timerRef = useRef<number | null>(null);
+  // Vigilância da fila (correção de 2026-12-13): no celular, com a
+  // tela apagada ou o app em segundo plano, o aviso de "a música
+  // acabou" do YouTube e o timer de segurança podem se perder — a
+  // contagem parava e os intervalos (anúncio/versículo) sumiam: o
+  // Waldir ouviu a rádio por mais de 1 hora e só passou 1 anúncio e
+  // nenhum versículo. Agora um vigia pergunta a posição do player a
+  // cada 15s: se a música já passou do fim, avança; e o tempo tocado
+  // desde o último intervalo também conta — aos 15 minutos de louvor
+  // contínuo, o próximo fim de música vira intervalo de qualquer jeito.
+  const musicaAtualRef = useRef<MusicaRadio | null>(null);
+  const tocandoRef = useRef(0);
+  const ultimoTempoRef = useRef(-1);
   // Getters/callbacks sempre atuais, sem recriar os efeitos a cada render.
   const somLigadoRef = useRef(somLigado);
   somLigadoRef.current = somLigado;
@@ -103,6 +115,8 @@ export function useVersiculoRadio(options: {
   const carregar = useCallback(
     (musica: MusicaRadio) => {
       cargaRef.current += 1;
+      musicaAtualRef.current = musica;
+      ultimoTempoRef.current = -1;
       enviar('loadVideoById', [
         { videoId: musica.id, startSeconds: 0 },
       ]);
@@ -124,6 +138,8 @@ export function useVersiculoRadio(options: {
   // lista), e alterna. O player do YouTube já terminou a música —
   // o vídeo do intervalo cobre a tela e, ao acabar, a fila continua.
   const dispararIntervalo = useCallback(() => {
+    musicasRef.current = 0;
+    tocandoRef.current = 0;
     const vezDoAnuncio = intervaloRef.current % 2 === 0;
     intervaloRef.current += 1;
     let url: string;
@@ -141,14 +157,18 @@ export function useVersiculoRadio(options: {
     setVersiculoAtivo(true);
   }, []);
 
-  // Uma música acabou: conta, e a cada 3 entra o intervalo em vez da
+  // Uma música acabou: conta, e a cada 3 (ou 15 minutos de louvor
+  // contínuo, o que vier primeiro) entra o intervalo em vez da
   // próxima música.
   const avancar = useCallback(() => {
     if (ativoRef.current) return;
     limparTimer();
     musicasRef.current += 1;
-    if (musicasRef.current % 3 === 0) dispararIntervalo();
-    else carregar(proximaMusica());
+    if (musicasRef.current >= 3 || tocandoRef.current >= 900) {
+      dispararIntervalo();
+    } else {
+      carregar(proximaMusica());
+    }
   }, [limparTimer, dispararIntervalo, carregar, proximaMusica]);
   const avancarRef = useRef(avancar);
   avancarRef.current = avancar;
@@ -170,7 +190,10 @@ export function useVersiculoRadio(options: {
     filaRef.current = embaralharMusicas();
     posRef.current = 0;
     musicasRef.current = 0;
+    tocandoRef.current = 0;
     const primeira = filaRef.current[0];
+    musicaAtualRef.current = primeira;
+    ultimoTempoRef.current = -1;
     setEntradaId(primeira.id);
     cargaRef.current += 1;
     armarTimer(primeira.duracao_seg);
@@ -211,6 +234,25 @@ export function useVersiculoRadio(options: {
         return;
       }
       if (ativoRef.current) return;
+      if (data.event === 'infoDelivery') {
+        // Resposta do vigia (getCurrentTime): acumula o tempo de
+        // louvor desde o último intervalo e, se a música já chegou
+        // ao fim, avança mesmo que o evento ENDED tenha se perdido.
+        const info = data.info as number | { currentTime?: number } | undefined;
+        const tempo = typeof info === 'number' ? info : info?.currentTime;
+        if (typeof tempo === 'number' && Number.isFinite(tempo)) {
+          const anterior = ultimoTempoRef.current;
+          if (anterior >= 0 && tempo > anterior) {
+            tocandoRef.current += Math.min(tempo - anterior, 40);
+          }
+          ultimoTempoRef.current = tempo;
+          const atual = musicaAtualRef.current;
+          if (atual && tempo >= atual.duracao_seg - 2) {
+            avancarRef.current();
+          }
+        }
+        return;
+      }
       if (data.event === 'onStateChange' && data.info === 0) {
         avancarRef.current();
       } else if (data.event === 'onError') {
@@ -224,6 +266,27 @@ export function useVersiculoRadio(options: {
       window.removeEventListener('message', aoReceberMensagem);
     };
   }, [iframeRef, filaAtiva, carregar, proximaMusica, limparTimer]);
+
+  // Vigia da fila: a cada 15s pergunta a posição do player (a
+  // resposta chega como infoDelivery na escuta acima) e pergunta na
+  // hora quando a pessoa volta para o app/aba — assim a fila anda
+  // mesmo se o evento de fim de música se perder no celular.
+  useEffect(() => {
+    if (!filaAtiva) return;
+    function perguntar() {
+      if (ativoRef.current) return;
+      enviar('getCurrentTime');
+    }
+    const vigia = window.setInterval(perguntar, 15000);
+    function aoVoltar() {
+      if (document.visibilityState === 'visible') perguntar();
+    }
+    document.addEventListener('visibilitychange', aoVoltar);
+    return () => {
+      window.clearInterval(vigia);
+      document.removeEventListener('visibilitychange', aoVoltar);
+    };
+  }, [filaAtiva, enviar]);
 
   // Intervalo entrou: aplica o som atual da rádio no vídeo e garante a
   // reprodução (se o navegador bloquear autoplay com som, toca mudo).

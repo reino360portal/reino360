@@ -194,6 +194,7 @@ export interface PodcastRecomendado {
   video_id: string;
   episodio: string;
   descricao: string;
+  descricao_en: string;
 }
 export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
   {
@@ -203,6 +204,7 @@ export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
     video_id: 'y8Uph-2AuAw',
     episodio: 'Amor é relacionamento',
     descricao: 'Devocional diário com o pastor Junior Rostirola — uma palavra curta de fé para começar o dia.',
+    descricao_en: 'Daily devotional with Pastor Junior Rostirola — a short word of faith to start your day.',
   },
   {
     nome: 'BrunetCast',
@@ -211,6 +213,7 @@ export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
     video_id: 'ZY4qrCflECE',
     episodio: 'Como salvar seu casamento e proteger sua família — com Camila Vieira',
     descricao: 'Conversas de Tiago Brunet sobre família, propósito e vida com Deus.',
+    descricao_en: 'Tiago Brunet talks about family, purpose and life with God.',
   },
   {
     nome: 'JesusCopy Podcast',
@@ -219,6 +222,7 @@ export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
     video_id: 'WdqmEUOBXfA',
     episodio: 'Teo Hayashi & Douglas Gonçalves — episódio 253',
     descricao: 'Entrevistas sobre avivamento, juventude e uma vida parecida com Jesus.',
+    descricao_en: 'Interviews about revival, youth and living like Jesus.',
   },
   {
     nome: 'BTCast',
@@ -227,6 +231,7 @@ export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
     video_id: 'sqOcS178epw',
     episodio: 'Pecado original — BTCast 607',
     descricao: 'Teologia bíblica explicada com profundidade e linguagem simples, do pessoal do BiboTalk.',
+    descricao_en: 'Bible theology explained in depth with simple language, by the BiboTalk team.',
   },
   {
     nome: 'Dunamis Podcast',
@@ -235,6 +240,7 @@ export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
     video_id: 'mJ8sq-mLTQ8',
     episodio: 'Namoro cristão: como escolher a pessoa certa? — episódio 152',
     descricao: 'Conversas do movimento Dunamis sobre fé, cultura e a nova geração.',
+    descricao_en: 'Conversations from the Dunamis movement about faith, culture and the new generation.',
   },
   {
     nome: 'Irmãos.com',
@@ -243,6 +249,7 @@ export const PODCASTS_RECOMENDADOS: PodcastRecomendado[] = [
     video_id: 'aysP53IKzz0',
     episodio: 'Vivendo no estreito — com Rodolfo Abrantes (episódio 670)',
     descricao: 'Um dos podcasts cristãos mais antigos do Brasil: bate-papo sobre fé e vida real.',
+    descricao_en: 'One of Brazil’s longest-running Christian podcasts: real talk about faith and life.',
   },
 ];
 

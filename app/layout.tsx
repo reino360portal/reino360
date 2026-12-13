@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import { Analytics } from '@vercel/analytics/next';
 import MenuNav from '../components/MenuNav';
+import SiteFooter from '../components/SiteFooter';
 import ContadorOnline from '../components/ContadorOnline';
 import RegistrarInstalacao from '../components/RegistrarInstalacao';
+import { LanguageProvider, LanguageToggle } from '../lib/i18n';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -60,20 +62,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="pt-BR">
       <body>
-        <header className="site">
-          <MenuNav />
-        </header>
-        <main>{children}</main>
-        <footer className="site">
-          <p>Reino360 — Unindo igrejas e famílias através do amor de Cristo.</p>
-          <p className="muted">Visitante é grátis. A igreja paga para criar sua página no portal.</p>
-          <p className="muted">
-            <a href="/termos">Termos de Uso</a> · <a href="/privacidade">Política de Privacidade</a>
-          </p>
-        </footer>
-        <ContadorOnline />
-        <RegistrarInstalacao />
-        <Analytics />
+        <LanguageProvider>
+          <header className="site">
+            <div className="lang-toggle-wrap">
+              <LanguageToggle />
+            </div>
+            <MenuNav />
+          </header>
+          <main>{children}</main>
+          <SiteFooter />
+          <ContadorOnline />
+          <RegistrarInstalacao />
+          <Analytics />
+        </LanguageProvider>
       </body>
     </html>
   );

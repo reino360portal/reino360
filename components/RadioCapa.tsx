@@ -6,6 +6,7 @@ import {
   youtubeNocookieEmbedUrl,
 } from '../lib/media';
 import { useVersiculoRadio } from '../lib/useVersiculoRadio';
+import { useLang } from '../lib/i18n';
 
 // Rádio Online num cantinho da CAPA principal (pedido do Waldir em
 // 2026-12-06): no mesmo lugar onde ficava o Devocional do Dia (canto
@@ -24,6 +25,7 @@ export default function RadioCapa({
   radioEmbedUrl: string;
 }) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
+  const { t } = useLang();
   const mexeuNoSom = useRef(false);
   const ouvindoRef = useRef(false);
   const [ouvindo, setOuvindo] = useState(false);
@@ -123,7 +125,7 @@ export default function RadioCapa({
 
   return (
     <div className="radio-capa">
-      <p className="radio-capa-titulo">📻 Rádio Online</p>
+      <p className="radio-capa-titulo">{t('radioCapa.titulo')}</p>
       <div className="radio-capa-player">
         <iframe
           ref={iframeRef}
@@ -153,7 +155,7 @@ export default function RadioCapa({
         )}
       </div>
       <button type="button" className="radio-capa-botao" onClick={alternarSom}>
-        {ouvindo ? '🔇 Silenciar' : '🔊 Toque para ouvir'}
+        {ouvindo ? t('comum.silenciar') : t('comum.toqueParaOuvir')}
       </button>
     </div>
   );

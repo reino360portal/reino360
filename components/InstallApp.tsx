@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useLang } from '../lib/i18n';
 
 // Instalar o aplicativo Reino360 (PWA).
 //
@@ -167,16 +168,17 @@ function BotaoInstalar({
   instalar: () => void;
   instalado: boolean;
 }) {
+  const { t } = useLang();
   if (instalado) {
     return (
       <button className="btn instalado" type="button" disabled>
-        ✓ Aplicativo instalado
+        {t('instalar.instalado')}
       </button>
     );
   }
   return (
     <button className="btn" type="button" onClick={instalar}>
-      Instalar aplicativo
+      {t('instalar.botao')}
     </button>
   );
 }
@@ -206,6 +208,7 @@ export default function InstallApp() {
 export function InstallAppCard() {
   const { instalado, mostrarPassos, setMostrarPassos, instalar } =
     useInstalar();
+  const { t } = useLang();
 
   return (
     <section className="install-card" aria-label="Instalar o aplicativo Reino360">
@@ -218,7 +221,7 @@ export function InstallAppCard() {
         />
         <div className="install-divisor" aria-hidden="true" />
         <div className="install-titulo-bloco">
-          <h2>Instale o aplicativo</h2>
+          <h2>{t('instalar.titulo')}</h2>
           <div className="install-logo-texto">
             REINO<span>360</span>
           </div>
@@ -233,11 +236,11 @@ export function InstallAppCard() {
         </div>
       </div>
       <p className="install-desc">
-        TV, rádio, versículo do dia e os avisos da sua igreja. É grátis.
+        {t('instalar.texto')}
       </p>
       {instalado ? (
         <button className="install-baixar" type="button" disabled>
-          ✓ Aplicativo instalado
+          {t('instalar.instalado')}
         </button>
       ) : (
         <button className="install-baixar" type="button" onClick={instalar}>

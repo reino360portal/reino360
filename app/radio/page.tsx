@@ -16,6 +16,7 @@ import {
   youtubeNocookieEmbedUrl,
 } from '../../lib/media';
 import { useVersiculoRadio } from '../../lib/useVersiculoRadio';
+import { useLang } from '../../lib/i18n';
 import { getChurchBySlug } from '../../lib/churches';
 import type { MediaChannel, MediaItem } from '../../lib/types';
 
@@ -26,6 +27,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const [audios, setAudios] = useState<MediaItem[]>([]);
   const [churchName, setChurchName] = useState('');
   const [comSom, setComSom] = useState(false);
+  const { t } = useLang();
   const comSomRef = useRef(false);
   const playerRef = useRef<HTMLIFrameElement>(null);
 
@@ -166,8 +168,8 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
 
   return (
     <>
-      <h1>Rádio Reino360 {churchName ? `— ${churchName}` : ''}</h1>
-      <p>Louvores, devocionais e programas ao vivo e gravados, direto no portal.</p>
+      <h1>{t('radio.titulo')} {churchName ? `— ${churchName}` : ''}</h1>
+      <p>{t('radio.intro')}</p>
 
       <h2>
         {igrejaAoVivo ? (
@@ -177,7 +179,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
           </>
         ) : (
           <>
-            <span className="live-badge">● NO AR</span> — Louvores tocando agora
+            <span className="live-badge">● NO AR</span> — {t('radio.tocandoAgora')}
           </>
         )}
       </h2>
@@ -189,8 +191,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
       ) : radioAoVivoUrl ? (
         <div className="card">
           <p>
-            A rádio do portal está no ar: louvores tocando sem parar. Ela já
-            entra tocando sem som — toque no botão para ouvir.
+            {t('radio.explicacao')}
           </p>
           <div className="video-wrap">
             <iframe
@@ -222,16 +223,14 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
           </div>
           <p>
             <button type="button" className="btn" onClick={alternarSom}>
-              {comSom ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+              {comSom ? t('comum.silenciar') : t('comum.ouvirComSom')}
             </button>
           </p>
           <p className="muted">
-            ✨ De três em três louvores, a rádio faz uma pausa: um recado
-            do portal ou um versículo para meditar.
+            {t('radio.pausaNota')}
           </p>
           <p className="muted">
-            Quando uma igreja estiver transmitindo ao vivo, a transmissão
-            dela aparece neste espaço.
+            {t('radio.quandoIgreja')}
           </p>
         </div>
       ) : (
@@ -247,7 +246,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
 
       {igrejaAoVivo && (
         <>
-          <h2>Louvor no YouTube — músicas inteiras</h2>
+          <h2>{t('radio.blocoYoutube')}</h2>
           <div className="card">
             <h3>
               {isDefaultYoutube
@@ -270,13 +269,13 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
                 />
               </div>
             ) : (
-              <p className="muted">Vídeo de louvor indisponível no momento.</p>
+              <p className="muted">{t('radio.indisponivel')}</p>
             )}
           </div>
         </>
       )}
 
-      <h2>Harpa Cristã — 1 hora de hinos</h2>
+      <h2>{t('radio.blocoHarpa')}</h2>
       <div className="card">
         <h3>Hinos da Harpa Cristã</h3>
         <p>
@@ -293,11 +292,11 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
             />
           </div>
         ) : (
-          <p className="muted">Vídeo indisponível no momento.</p>
+          <p className="muted">{t('radio.indisponivel')}</p>
         )}
       </div>
 
-      <h2>Louvores Antigos — letra na tela</h2>
+      <h2>{t('radio.blocoAntigos')}</h2>
       <div className="card">
         <h3>Louvores antigos com letra</h3>
         <p>
@@ -314,11 +313,11 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
             />
           </div>
         ) : (
-          <p className="muted">Vídeo indisponível no momento.</p>
+          <p className="muted">{t('radio.indisponivel')}</p>
         )}
       </div>
 
-      <h2>Louvor no Spotify</h2>
+      <h2>{t('radio.blocoSpotify')}</h2>
       <div className="card">
         <h3>
           {isDefaultSpotify

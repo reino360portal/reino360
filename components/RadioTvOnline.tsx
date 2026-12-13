@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { useLang } from '../lib/i18n';
 
 // TV Online na página inicial, logo abaixo da capa (a Rádio Online
 // fica num cantinho da própria capa — components/RadioCapa.tsx —
@@ -16,6 +17,7 @@ import Link from 'next/link';
 export default function RadioTvOnline({ tvVideoUrl }: { tvVideoUrl: string }) {
   const tvRef = useRef<HTMLVideoElement>(null);
   const [somTv, setSomTv] = useState(false);
+  const { t } = useLang();
 
   function ligarTv() {
     const video = tvRef.current;
@@ -51,7 +53,7 @@ export default function RadioTvOnline({ tvVideoUrl }: { tvVideoUrl: string }) {
   return (
     <section className="radio-tv" aria-label="TV online do Reino360">
       <div className="radio-tv-card radio-tv-card-unica">
-        <h2>📺 TV Online</h2>
+        <h2>{t('tvMini.titulo')}</h2>
         <div className="video-wrap">
           <video
             ref={tvRef}
@@ -64,15 +66,14 @@ export default function RadioTvOnline({ tvVideoUrl }: { tvVideoUrl: string }) {
         </div>
         <div className="radio-tv-som">
           <button type="button" className="btn btn-som-mini" onClick={alternarTv}>
-            {somTv ? '🔇 Silenciar' : '🔊 Ouvir com som'}
+            {somTv ? t('comum.silenciar') : t('comum.ouvirComSom')}
           </button>
         </div>
         <p>
-          A TV já entra tocando a pregação em destaque. Toque em
-          &ldquo;Ouvir com som&rdquo; para assistir com áudio.
+          {t('tvMini.texto')}
         </p>
         <p>
-          <Link className="btn" href="/tv">Ver a TV completa</Link>
+          <Link className="btn" href="/tv">{t('tvMini.verCompleta')}</Link>
         </p>
       </div>
     </section>
