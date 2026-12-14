@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'expansao-festival-niteroi-noite-adoracao-decisoes',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Expansão Festival reúne vozes do gospel hoje em Niterói para uma noite de adoração e decisões',
+    summary:
+      'Niterói (RJ) recebe nesta segunda-feira (14), às 19h, o Expansão Festival 2026, no Ministério Apostólico Kadosh Itaipu. A noite reúne Wilian Nascimento, Keller Silva, Sávio Ferreira e Andreza Azevedo, com um memorial sobre fé e escolhas inspirado na trajetória de Whitney Houston.',
+    content:
+      'A noite desta segunda-feira, dia 14 de dezembro, promete ser de louvor em Niterói, no Rio de Janeiro. A partir das 19h, o Studio Expansão apresenta o Expansão Festival 2026 no Ministério Apostólico Kadosh Itaipu, na Avenida Central Ewerton Xavier, 2525, em Maravista. A proposta é uma noite de adoração, comunhão e uma mensagem que vai além da música, com ingressos a partir de R$ 24.\\n\\nEntre os convidados estão Wilian Nascimento, um dos grandes nomes do gospel nacional, conhecido por canções como “Era Você” e “Agir de Deus” e indicado ao Grammy Latino pelo álbum “Não Vou Desistir”; Keller Silva, que se destacou no programa de calouros de Raul Gil em 2024; o barítono Sávio Ferreira; e a ministra Andreza Azevedo. A fonoaudióloga Vivian Veríssimo, preparadora vocal de artistas como Elaine Martins e Aline Barros, também participa.\\n\\nUm dos momentos mais aguardados é o memorial “O Poder de uma Escolha”, homenagem à trajetória de Whitney Houston com atenção às raízes dela na igreja e à relação entre fé, carreira, decisões e propósito. A ideia do festival é lembrar que toda escolha abre um caminho — e que as decisões de hoje marcam os destinos de amanhã.',
+    source_url: null,
+    source_name: 'Muvuca',
+    published_at: '2026-12-14T11:00:00.000Z',
+    created_at: '2026-12-14T11:00:00.000Z',
+  },
+  {
+    id: 'portas-abertas-direito-de-crer-70-paises',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Portas Abertas: conhecer Jesus é direito de todos, mas a fé cristã é limitada em mais de 70 países',
+    summary:
+      'No Dia Internacional dos Direitos Humanos, a Missão Portas Abertas lembrou que em mais de 70 países a prática da fé cristã é proibida ou sofre limitações, e convidou as igrejas brasileiras a interceder. O tema “Direito de crer” será o lema do Domingo da Igreja Perseguida 2027.',
+    content:
+      'Toda pessoa no mundo tem o direito de saber quem é Jesus. A frase do Irmão André, fundador da Missão Portas Abertas, voltou a ser destacada pela organização na quinta-feira (10), Dia Internacional dos Direitos Humanos. Segundo a missão, em mais de 70 países a prática da fé cristã é proibida ou sofre limitações, mesmo com a liberdade de crença prevista na Declaração Universal dos Direitos Humanos.\\n\\nPara mostrar o custo desse direito, a Portas Abertas contou a história de uma jovem de 16 anos da Península Arábica que decidiu seguir a Cristo em um acampamento, depois de cinco anos frequentando um centro comunitário. Ela e a irmã se mudaram de cidade, foram proibidas pela mãe de voltar ao centro e hoje são obrigadas a estudar diariamente o livro sagrado de outra religião. Por segurança, a missão não divulga a cidade nem a rede de apoio que acompanha a adolescente.\\n\\nDiante desse cenário, a organização pede que as igrejas brasileiras orem por quem enfrenta pressões semelhantes, lembrando Romanos 10.14: “como poderão ouvir, se a mensagem não for anunciada?”. O mesmo tema orienta o Domingo da Igreja Perseguida (DIP) 2027, marcado para 23 de maio, com o lema “Direito de crer” e foco especial nos cristãos que perdem direitos ao se converter, sobretudo na Índia e no Nepal. As inscrições das igrejas já estão abertas e são gratuitas.',
+    source_url: null,
+    source_name: 'Crentes News',
+    published_at: '2026-12-14T11:00:00.000Z',
+    created_at: '2026-12-14T11:00:00.000Z',
+  },
+  {
+    id: 'lampada-argila-primeiro-templo-muro-lamentacoes',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Lâmpada de argila da época do Primeiro Templo é revelada sob o Muro das Lamentações, em Jerusalém',
+    summary:
+      'Uma lâmpada de óleo de cerca de 3 mil anos, da época do Primeiro Templo de Salomão, foi encontrada em escavações sob a explanada do Muro das Lamentações e apresentada durante o Janucá, a festa das luzes. A peça, simples e de borda dobrada, está exposta ao público por tempo limitado.',
+    content:
+      'Arqueólogos encontraram uma lâmpada de óleo de aproximadamente três mil anos durante escavações sob a explanada do Muro das Lamentações, em Jerusalém. O artefato é da época do Primeiro Templo de Salomão e foi apresentado pela Fundação do Patrimônio do Muro Ocidental na última segunda-feira, coincidindo com a celebração de Janucá, a festa judaica das luzes.\\n\\nFeita de argila, com um desenho simples de borda dobrada onde se apoiava o pavio, a lâmpada mostra como as famílias de Jerusalém iluminavam suas casas naquele período — que vai da construção do Templo de Salomão, no século X a.C., até a destruição pelos babilônios, em 586 a.C. O modelo simples, aliás, inspirou lâmpadas fabricadas séculos depois.\\n\\nA peça está sendo exibida ao público junto com outras lâmpadas antigas, em visitas guiadas ao sítio arqueológico das Novas Descobertas do Muro, aberto pela primeira vez por tempo limitado. Não é o primeiro achado do período na área: em 2018, foi apresentada uma impressão de selo de cerca de 2.700 anos com a inscrição “governador da cidade”, título citado na Bíblia em 2 Reis 23.8 e 2 Crônicas 34.8.',
+    source_url: null,
+    source_name: 'Gospel Mais',
+    published_at: '2026-12-14T11:00:00.000Z',
+    created_at: '2026-12-14T11:00:00.000Z',
+  },
+  {
+    id: 'voos-norte-haiti-radio-crista-esperanca',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Voos voltam ao norte do Haiti e rádio cristã leva esperança a comunidades isoladas',
+    summary:
+      'Depois de quase dois anos suspensos, os voos entre Miami e Cap-Haïtien, no norte do Haiti, foram retomados. Enquanto isso, a rádio cristã 4VEH segue levando o Evangelho a regiões rurais do país, onde líderes locais encontram na programação ânimo diário para servir suas comunidades.',
+    content:
+      'Depois de quase dois anos de suspensão, os voos diários da American Airlines entre Miami e Cap-Haïtien, no norte do Haiti, voltaram a operar. O primeiro voo foi feito por uma tripulação inteiramente haitiana, que fala crioulo. A capital, Porto Príncipe, ficou fora da retomada: por preocupações com a segurança, as restrições a voos comerciais por lá seguem até março de 2027.\\n\\nPara Kate Michel, da Radio-TV 4VEH, parceira da Rádio Trans Mundial, a reabertura é um sinal encorajador, porque a situação de segurança no norte do país é diferente da das áreas da capital mais atingidas pela violência. Enquanto a aviação se reorganiza, a emissora cristã mantém seu papel de levar o Evangelho a localidades afastadas, onde o rádio é, muitas vezes, o contato diário com a Palavra de Deus.\\n\\nMichel contou o caso de uma líder de igreja de uma comunidade rural marcada pela pobreza, para quem a programação da 4VEH se tornou fonte diária de ânimo para levar esperança aos vizinhos. Ela pediu orações pela proteção e pelo sustento dos trabalhadores da rádio e para que Deus multiplique o alcance da mensagem — um retrato de como a igreja local segue mostrando, em meio à crise, que Deus não esqueceu o Haiti.',
+    source_url: null,
+    source_name: 'Rede Impacto Gospel',
+    published_at: '2026-12-14T11:00:00.000Z',
+    created_at: '2026-12-14T11:00:00.000Z',
+  },
+  {
     id: 'louva-taua-2026-encerramento-marco-feliciano',
     church_id: '',
     church_name: 'Reino360',
