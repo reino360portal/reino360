@@ -1,6 +1,6 @@
 // Service worker do Reino360 (PWA): deixa o site instalável e guarda as
 // páginas e arquivos principais para abrir mesmo sem internet.
-const CACHE = 'reino360-v2';
+const CACHE = 'reino360-v3';
 const CORE = ['/', '/manifest.json', '/icon-192.png', '/icon-512.png', '/capa.jpg'];
 
 self.addEventListener('install', (event) => {
@@ -71,7 +71,7 @@ self.addEventListener('push', (event) => {
   const titulo = dados.title || 'Versículo do Dia — Reino360';
   const opcoes = {
     body: dados.body || 'Abra o portal para ler o versículo de hoje.',
-    icon: '/icon-192.png',
+    icon: dados.icon || '/icon-192.png',
     badge: '/icon-192.png',
     data: { url: dados.url || '/' },
   };

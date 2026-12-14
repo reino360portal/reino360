@@ -286,3 +286,46 @@ td, th { padding: 0.5rem; border-bottom: 1px solid #26306b; text-align: left; }
 /* Invólucro do player da rádio criado pela API oficial do YouTube */
 .yt-mount-wrap { position: absolute; inset: 0; }
 .yt-mount-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ===== Reino360 Mensagens (aplicativo separado, /mensagens) ===== */
+.msg-app { position: fixed; inset: 0; z-index: 999; background: #0a0f2e; color: #eef1ff; display: flex; flex-direction: column; overflow: hidden; }
+.msg-topo { display: flex; align-items: center; gap: 0.75rem; background: #121a45; padding: 0.8rem 1rem; border-bottom: 1px solid #26306b; }
+.msg-topo-titulo { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.msg-topo-voltar { color: #f5c542; text-decoration: none; font-size: 1.3rem; line-height: 1; padding: 0.2rem 0.4rem; }
+.msg-topo-acoes { margin-left: auto; display: flex; gap: 0.4rem; }
+.msg-icone-btn { background: transparent; border: 1px solid #33408a; border-radius: 8px; color: #eef1ff; font-size: 1.05rem; padding: 0.35rem 0.55rem; cursor: pointer; }
+.msg-corpo { flex: 1; overflow-y: auto; padding: 1rem; width: 100%; max-width: 720px; margin: 0 auto; box-sizing: border-box; }
+.msg-inicial { text-align: center; padding-top: 2.5rem; }
+.msg-logo { width: 120px; height: 120px; border-radius: 24px; }
+.msg-botoes { display: flex; flex-direction: column; gap: 0.75rem; align-items: center; margin: 1.5rem 0 1rem; }
+.msg-dica-instalar { font-size: 0.85rem; }
+.msg-form form { max-width: 100%; }
+.msg-form label { display: block; margin-bottom: 1rem; }
+.msg-form input[type="email"], .msg-form input[type="password"], .msg-form input[type="text"], .msg-form input:not([type]) { width: 100%; box-sizing: border-box; margin-top: 0.35rem; }
+.msg-ola { margin-top: 0; }
+.msg-nova { display: block; text-align: center; margin-bottom: 1rem; }
+.msg-lista { list-style: none; margin: 0; padding: 0; }
+.msg-item { display: flex; align-items: center; gap: 0.8rem; width: 100%; text-align: left; background: #121a45; border: 1px solid #26306b; border-radius: 12px; padding: 0.75rem; margin-bottom: 0.6rem; color: #eef1ff; cursor: pointer; }
+.msg-avatar { flex: none; width: 48px; height: 48px; border-radius: 50%; background: #1f7a3d; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.05rem; }
+.msg-item-texto { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.msg-item-nome { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.msg-item-ultima { color: #9aa3c7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.9rem; }
+.msg-item-lado { display: flex; flex-direction: column; align-items: flex-end; gap: 0.3rem; }
+.msg-item-hora { color: #9aa3c7; font-size: 0.78rem; }
+.msg-badge { background: #25a854; color: #fff; font-size: 0.75rem; font-weight: 700; border-radius: 999px; min-width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; padding: 0 5px; }
+.msg-busca { width: 100%; box-sizing: border-box; padding: 0.7rem; border-radius: 10px; margin-bottom: 1rem; }
+.msg-regras { background: #121a45; border: 1px solid #26306b; border-radius: 10px; padding: 0.9rem; margin-bottom: 1rem; }
+.msg-regras ul { margin: 0.5rem 0; padding-left: 1.2rem; }
+.msg-fio { flex: 1; overflow-y: auto; padding: 1rem; width: 100%; max-width: 720px; margin: 0 auto; box-sizing: border-box; }
+.msg-vazio { text-align: center; margin-top: 2rem; }
+.msg-linha { display: flex; margin-bottom: 0.5rem; }
+.msg-linha.minha { justify-content: flex-end; }
+.msg-bolha { background: #1b2452; border-radius: 14px; padding: 0.55rem 0.75rem; max-width: 78%; display: flex; flex-direction: column; gap: 0.15rem; }
+.msg-bolha.minha { background: #14532d; }
+.msg-autor { color: #f5c542; font-size: 0.8rem; font-weight: 700; }
+.msg-hora { color: #9aa3c7; font-size: 0.7rem; align-self: flex-end; }
+.msg-enviar { display: flex; gap: 0.6rem; padding: 0.7rem 1rem; background: #121a45; border-top: 1px solid #26306b; width: 100%; max-width: 720px; margin: 0 auto; box-sizing: border-box; }
+.msg-enviar input { flex: 1; padding: 0.7rem; border-radius: 10px; box-sizing: border-box; }
+.msg-denuncia { background: #121a45; border-bottom: 1px solid #26306b; padding: 0.9rem 1rem; width: 100%; max-width: 720px; margin: 0 auto; box-sizing: border-box; }
+.msg-denuncia input { width: 100%; box-sizing: border-box; padding: 0.6rem; border-radius: 8px; margin-bottom: 0.7rem; }
+.msg-aviso-mod { width: 100%; max-width: 720px; margin: 0.6rem auto 0; box-sizing: border-box; }
