@@ -21,6 +21,36 @@ export default async function ChurchPublicPage({ params }: { params: { slug: str
       </h1>
       <p>{[church.address, church.city, church.state].filter(Boolean).join(' — ')}</p>
       {church.description && <p>{church.description}</p>}
+      {church.slug === 'missao-mundial-de-integracao-crista' && (
+        <section className="card tema-ano">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/banner-tema-2027-expansao.jpg"
+            alt="2027 — Ano da Expansão — Missão Mundial de Integração Cristã"
+            style={{ width: '100%', height: 'auto', borderRadius: 12, display: 'block' }}
+          />
+          <h2>2027 — Ano da Expansão</h2>
+          <p>
+            <strong>
+              &ldquo;Alarga o espaço da tua tenda, e estendam-se as cortinas das tuas
+              habitações; não o impeças; alonga as tuas cordas, e firma bem as tuas
+              estacas.&rdquo;
+            </strong>{' '}
+            (Isaías 54:2)
+          </p>
+          <p>
+            <em>A tenda vai crescer: Deus está alargando o nosso espaço!</em> Em 2027
+            vamos <strong>alargar</strong> o espaço (visão e fé), <strong>estender</strong>{' '}
+            as cortinas (evangelismo e alcance), <strong>alongar</strong> as cordas
+            (Palavra e discipulado) e <strong>firmar</strong> as estacas (integrar e
+            firmar cada vida nova nesta casa).
+          </p>
+          <p className="muted">
+            &ldquo;Porque transbordarás para a direita e para a esquerda.&rdquo; (Isaías
+            54:3)
+          </p>
+        </section>
+      )}
       {tvChannel?.is_live && (
         <p>
           <Link className="btn" href={`/tv?igreja=${church.slug}`}>
