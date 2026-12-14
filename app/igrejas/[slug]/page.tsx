@@ -117,6 +117,92 @@ export default async function ChurchPublicPage({ params }: { params: { slug: str
             chegar, vai ser integrado, discipulado e firmado nesta casa. 2027, o ano em
             que a tenda cresceu!&rdquo;
           </p>
+          <h3>Plano de Expansão 2027 — Família e Negócios</h3>
+          <p>
+            A expansão que Deus faz na igreja, Ele faz também dentro de casa e no
+            trabalho de cada um. Este é o nosso plano para 2027:
+          </p>
+          <h3>Parte 1 — Expansão da Família</h3>
+          <div className="grid">
+            <div className="card">
+              <h3>1º trimestre — Alargar (visão dentro de casa)</h3>
+              <p>
+                Culto doméstico 1 vez por semana, nem que seja 15 minutos. Cada família
+                ora o ano todo por um familiar que quer ver na igreja. Uma refeição de
+                mesa em família por semana, sem celular.
+              </p>
+            </div>
+            <div className="card">
+              <h3>2º trimestre — Estender (a família alcança outras)</h3>
+              <p>
+                Convidar uma família vizinha ou parente para um culto ou um café em
+                casa. A família participa junta de uma ação da igreja. Meta: cada
+                família trazendo pelo menos uma pessoa nova.
+              </p>
+            </div>
+            <div className="card">
+              <h3>3º trimestre — Alongar (profundidade)</h3>
+              <p>
+                Pais e filhos nos discipulados e classes da igreja. Resolver pendências
+                antigas: perdão e reconciliação dentro de casa. Ensinar as crianças no
+                caminho (Provérbios 22:6).
+              </p>
+            </div>
+            <div className="card">
+              <h3>4º trimestre — Firmar (estrutura da casa)</h3>
+              <p>
+                Finanças da casa em ordem: sem dívidas novas e uma reserva começada.
+                Renovar os votos da família com Deus e testemunhar no culto de gratidão
+                o que Deus expandiu.
+              </p>
+            </div>
+          </div>
+          <p className="muted">
+            Versículos da família: Josué 24:15 · Salmos 127:1 · Provérbios 22:6.
+          </p>
+          <h3>Parte 2 — Expansão nos Negócios e no Trabalho</h3>
+          <div className="grid">
+            <div className="card">
+              <h3>1º trimestre — Alargar (visão e planejamento)</h3>
+              <p>
+                Escrever as metas do ano: quanto quer crescer, em quê, até quando.
+                Separar o dinheiro da casa do dinheiro do negócio. Apresentar o plano a
+                Deus antes de qualquer passo grande (Provérbios 16:3).
+              </p>
+            </div>
+            <div className="card">
+              <h3>2º trimestre — Estender (alcançar mais)</h3>
+              <p>
+                Divulgar o trabalho toda semana e buscar clientes novos. Fazer uma
+                capacitação ou curso na sua área. Crescer com honestidade, sem atalho e
+                sem enganar ninguém.
+              </p>
+            </div>
+            <div className="card">
+              <h3>3º trimestre — Alongar (qualidade)</h3>
+              <p>
+                Melhorar a qualidade do produto ou serviço: quem é fiel no pouco,
+                cresce. Atender tão bem que o cliente indique outros (Provérbios 22:1).
+                Rever preços e custos e cortar o que não dá retorno.
+              </p>
+            </div>
+            <div className="card">
+              <h3>4º trimestre — Firmar (consolidação)</h3>
+              <p>
+                Formar a reserva do negócio (alvo: 1 mês de custos, depois 3). Balanço
+                do ano: o que cresceu e o que muda em 2028. Gratidão e generosidade:
+                separar parte do crescimento para abençoar (Provérbios 3:9-10).
+              </p>
+            </div>
+          </div>
+          <p className="muted">
+            Versículos dos negócios: Provérbios 16:3 · Provérbios 3:9-10 · Colossenses
+            3:23 · Provérbios 10:4.
+          </p>
+          <p>
+            <strong>Os 4 princípios que valem para os dois:</strong> visão (alargar),
+            ação (estender), profundidade (alongar) e estrutura (firmar as estacas).
+          </p>
         </section>
       )}
       {tvChannel?.is_live && (
