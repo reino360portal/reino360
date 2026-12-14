@@ -12,6 +12,16 @@ export default async function ChurchPublicPage({ params }: { params: { slug: str
 
   return (
     <>
+      {church.slug === 'missao-mundial-de-integracao-crista' && (
+        <p style={{ textAlign: 'center' }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo-missao-mundial.jpg"
+            alt="Logo da Missão Mundial de Integração Cristã"
+            style={{ width: 240, maxWidth: '70%', height: 'auto' }}
+          />
+        </p>
+      )}
       <h1>
         {church.name}{' '}
         {(church.tipo ?? 'igreja') === 'associacao' && (
