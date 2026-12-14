@@ -39,15 +39,73 @@ export default async function ChurchPublicPage({ params }: { params: { slug: str
             (Isaías 54:2)
           </p>
           <p>
-            <em>A tenda vai crescer: Deus está alargando o nosso espaço!</em> Em 2027
-            vamos <strong>alargar</strong> o espaço (visão e fé), <strong>estender</strong>{' '}
-            as cortinas (evangelismo e alcance), <strong>alongar</strong> as cordas
-            (Palavra e discipulado) e <strong>firmar</strong> as estacas (integrar e
-            firmar cada vida nova nesta casa).
+            <em>A tenda vai crescer: Deus está alargando o nosso espaço!</em>
           </p>
           <p className="muted">
             &ldquo;Porque transbordarás para a direita e para a esquerda.&rdquo; (Isaías
             54:3)
+          </p>
+          <h3>Os 4 movimentos do ano</h3>
+          <div className="grid">
+            <div className="card">
+              <h3>1. ALARGAR o espaço</h3>
+              <p>Visão e fé: sonhar maior e preparar lugar para quem vai chegar.</p>
+            </div>
+            <div className="card">
+              <h3>2. ESTENDER as cortinas</h3>
+              <p>Alcance: evangelismo, convite e sair das quatro paredes.</p>
+            </div>
+            <div className="card">
+              <h3>3. ALONGAR as cordas</h3>
+              <p>Profundidade: ensino da Palavra, discipulado e vida de oração.</p>
+            </div>
+            <div className="card">
+              <h3>4. FIRMAR as estacas</h3>
+              <p>
+                Estrutura: integrar e firmar cada vida nova, com ministérios fortes.
+              </p>
+            </div>
+          </div>
+          <h3>Estratégia do ano — subtemas por trimestre</h3>
+          <div className="grid">
+            <div className="card">
+              <h3>1º trimestre — Alarga a Tenda (visão)</h3>
+              <p>
+                Série de mensagens em Isaías 54 e culto de lançamento do tema. Cada
+                família apresenta a Deus o nome de uma pessoa que quer ver nesta igreja.
+              </p>
+            </div>
+            <div className="card">
+              <h3>2º trimestre — Estende as Cortinas (alcance)</h3>
+              <p>
+                Campanhas evangelísticas, cultos de colheita e convites. Meta: cada
+                membro trazer pelo menos um visitante.
+              </p>
+            </div>
+            <div className="card">
+              <h3>3º trimestre — Alonga as Cordas (profundidade)</h3>
+              <p>
+                Discipulado dos novos convertidos, classes de integração e
+                fortalecimento das famílias.
+              </p>
+            </div>
+            <div className="card">
+              <h3>4º trimestre — Firma as Estacas (estrutura)</h3>
+              <p>
+                Levantamento de novos obreiros e ministérios, celebração da expansão e
+                culto de gratidão pelo ano.
+              </p>
+            </div>
+          </div>
+          <h3>Declaração do tema</h3>
+          <p>
+            &ldquo;Em 2027, nós declaramos: é o Ano da Expansão da Missão Mundial de
+            Integração Cristã! Como o Senhor ordenou pela boca do profeta Isaías, nós
+            vamos alargar o espaço da nossa tenda, estender as cortinas, alongar as
+            cordas e firmar bem as estacas — porque vamos transbordar para a direita e
+            para a esquerda. Nenhuma vida que Deus nos confiar vai se perder: quem
+            chegar, vai ser integrado, discipulado e firmado nesta casa. 2027, o ano em
+            que a tenda cresceu!&rdquo;
           </p>
         </section>
       )}
