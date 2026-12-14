@@ -131,24 +131,25 @@ export default function Home() {
         <span className="livro-banner-botao">COMPRE AQUI</span>
       </Link>
 
-      {/* Vídeo tutorial: os 6 clipes de 10 segundos montados em 1 minuto,
-          com os apresentadores falando. Arquivo local em public/. */}
-      <section className="tutorial-video" aria-label="Como usar o Reino360">
+      {/* Vídeo de apresentação do portal, com o próprio Waldir
+          (substituído a pedido dele em 2026-12-14; o tutorial antigo
+          com a apresentadora jovem foi removido). Arquivo local em public/. */}
+      <section className="tutorial-video" aria-label="Conheça o Reino360">
         <div className="tutorial-video-video">
           <div className="video-wrap-vertical">
             <video
-              src="/video-tutorial-como-usar-reino360.mp4"
+              src="/video-apresentacao-reino360.mp4"
               controls
               preload="metadata"
               playsInline
-              title="Como usar o Reino360 — vídeo tutorial de 1 minuto"
+              title="Conheça o Reino360 — vídeo de apresentação"
             />
           </div>
         </div>
         <div className="tutorial-video-texto">
-          <h2>▶ Como usar o Reino360</h2>
+          <h2>▶ Conheça o Reino360</h2>
           <p>
-            Aprenda a usar o portal em 1 minuto: TV, rádio, estudos,
+            Assista à apresentação do portal: TV, rádio, estudos,
             produtos, notícias e como a sua igreja cria a página dela.
           </p>
         </div>
