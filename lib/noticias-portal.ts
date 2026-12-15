@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'festival-louvai-taguaparque-15-mil-alimento',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Festival Louvai espera 15 mil pessoas no Taguaparque, com entrada por 1 kg de alimento',
+    summary:
+      'A segunda edição do Festival Louvai acontece de 17 a 19 de dezembro no Taguaparque, em Taguatinga (DF), sempre a partir das 19h. A expectativa é reunir cerca de 15 mil fiéis em três noites de oração e louvor, com Lagoinha Music, Disco Praise, Banda Renovo e Xote Santo, e entrada mediante a doação de 1 kg de alimento não perecível.',
+    content:
+      'Taguatinga, no Distrito Federal, se prepara para três noites de louvor ao ar livre. De quinta-feira (17) a sábado (19), o Taguaparque recebe a segunda edição do Festival Louvai, celebração gospel que promete reunir cerca de 15 mil fiéis do DF e de regiões vizinhas. Para entrar, basta entregar 1 kg de alimento não perecível na entrada — os alimentos arrecadados são uma forma de o festival também servir a quem mais precisa.\\n\\nA programação começa às 19h em todas as noites e mistura shows e mensagens. Na quinta, a abertura é com o pastor Daylisson Warley e o Coral Avivarei, seguida de Lagoinha Music e Disco Praise. Na sexta, sobem ao palco a Banda Renovo e o Xote Santo. No sábado, o encerramento fica com a Banda Family e os Jovens da Capital, sempre com momentos de oração fechando a noite.\\n\\nO festival é organizado pelo Instituto Cerrado Brasil, com apoio da Secretaria de Turismo do DF, que vê no encontro uma forma de fortalecer o turismo religioso na capital e movimentar o comércio, o transporte e a hotelaria de Taguatinga. A primeira edição, em agosto de 2025, levou ao mesmo parque nomes como Bruna Karla, Aline Barros e Eli Soares.',
+    source_url: null,
+    source_name: 'Acontece DF',
+    published_at: '2026-12-15T11:00:00.000Z',
+    created_at: '2026-12-15T11:00:00.000Z',
+  },
+  {
+    id: 'padre-fabio-de-melo-25-anos-sacerdocio-icara',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Padre Fábio de Melo celebra hoje 25 anos de sacerdócio com missa em Içara transmitida ao vivo',
+    summary:
+      'A missa em ação de graças pelos 25 anos de sacerdócio do padre Fábio de Melo acontece nesta terça-feira (15), ao meio-dia, na Basílica Santuário Sagrado Coração Misericordioso de Jesus, em Içara (SC). A celebração terá transmissão ao vivo pela TV Canção Nova e pela plataforma CN Plus.',
+    content:
+      'Esta terça-feira, dia 15 de dezembro, é dia de jubileu para o padre Fábio de Melo. Ao meio-dia, ele celebra a missa em ação de graças pelos seus 25 anos de sacerdócio na Basílica Santuário Sagrado Coração Misericordioso de Jesus, em Içara, Santa Catarina. Quem não puder estar presente poderá acompanhar ao vivo pela TV Canção Nova e pela plataforma de streaming CN Plus.\\n\\nAo longo desses 25 anos, guiado pelo lema “E a sorrir, pronunciaste meu nome”, o padre Fábio evangelizou também pela música e pela literatura, com álbuns conhecidos do público religioso e mais de 3,5 milhões de livros vendidos no Brasil. O mais recente, “No divã da oração: a dimensão terapêutica da espiritualidade”, terceiro dele pela editora Canção Nova, foi lançado neste fim de semana durante o Hosana Brasil 2026 e estará à venda na livraria da Basílica no dia da missa.\\n\\nToda quarta-feira, às 22h, o padre apresenta na TV Canção Nova o programa “Direção Espiritual”, em que reflete sobre situações do cotidiano à luz da fé. A missa de hoje coroa um fim de semana de celebrações da comunidade, que sediou de 10 a 13 de dezembro o acampamento Hosana Brasil.',
+    source_url: null,
+    source_name: 'Guaira News',
+    published_at: '2026-12-15T11:00:00.000Z',
+    created_at: '2026-12-15T11:00:00.000Z',
+  },
+  {
+    id: 'regis-danese-lanca-single-familia-com-esposa-e-filhos',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Régis Danese lança hoje a canção “Família”, cantada com a esposa e os filhos',
+    summary:
+      'Régis Danese apresentou nesta segunda-feira (15) o single “Família”, gravado ao lado da esposa, Kelly, e dos filhos Brenda e Bruno Danese, com clipe dirigido por Fábio Portrait. A faixa faz parte do novo projeto do cantor pela Universal Music Christian Group.',
+    content:
+      'A família Danese canta unida em um lançamento que chegou nesta segunda-feira, dia 15. Régis Danese apresentou o single “Família”, interpretado ao lado da esposa, Kelly, e dos filhos Brenda e Bruno Danese. A canção ganhou também um clipe, dirigido por Fábio Portrait, e já está nas plataformas pela Universal Music Christian Group, gravadora com a qual o cantor assinou contrato em outubro.\\n\\nPara Régis, cantar sobre a família é falar da própria verdade: segundo ele, a família é o maior patrimônio e o porto seguro, e interpretar a canção com os seus foi algo muito impactante. O desejo dele é que a música aproxime outras famílias, ensine o perdão e lembre que, sem Deus e sem a família, não somos nada.\\n\\nO single sucede o medley “O Escudo / Sou um Milagre”, lançado em novembro com o grupo Voz da Verdade, primeira faixa do projeto audiovisual “Casa de Milagres”, gravado na Igreja Videira, em Uberlândia (MG), diante de cerca de duas mil pessoas. Conhecido em todo o país por “Faz um Milagre em Mim”, Régis constrói o novo trabalho sobre três pilares que marcam sua caminhada: fé, família e igreja.',
+    source_url: null,
+    source_name: 'Gazeta da Notícia',
+    published_at: '2026-12-15T11:00:00.000Z',
+    created_at: '2026-12-15T11:00:00.000Z',
+  },
+  {
+    id: 'selo-argila-2-mil-anos-monte-templo-hanukkah',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Selo de argila de mais de 2 mil anos é encontrado em terra do Monte do Templo, em Jerusalém',
+    summary:
+      'Um pequeno selo de argila do período helenístico foi encontrado por um turista colombiano ao peneirar terra do Monte do Templo, em Jerusalém. A peça, usada para lacrar documentos em papiro e com a imagem de Tique, é a primeira do tipo registrada na cidade e é ligada pelos pesquisadores ao tempo de Antíoco IV, o rei da história do Hanukkah.',
+    content:
+      'Um achado pequeno no tamanho, mas grande na história: um selo de argila de mais de 2 mil anos foi encontrado por um turista colombiano enquanto peneirava terra retirada do Monte do Templo, em Jerusalém, dentro do projeto de peneiração que examina esse material há mais de duas décadas. A descoberta foi anunciada na semana passada, a poucos dias do Hanukkah, a Festa da Dedicação.\\n\\nA peça, chamada pelos arqueólogos de bulla, servia para lacrar documentos enrolados em papiro e evitar que fossem abertos sem autorização — ela ainda guarda marcas das fibras do papiro, que se desfez com o tempo. De um lado, traz o busto de Tique, a deusa grega da fortuna, com uma coroa em forma de muralha. Segundo os pesquisadores, é o primeiro selo desse tipo registrado em Jerusalém, e a datação provisória o coloca no período helenístico, entre cerca de 332 e 63 a.C.\\n\\nO que mais chama a atenção é a semelhança da peça com moedas e selos do reinado de Antíoco IV Epífanes, o rei cuja perseguição aos judeus, em 167 a.C., deu origem à revolta dos Macabeus e à rededicação do Templo — o episódio celebrado no Hanukkah, a mesma festa que, séculos depois, o Evangelho de João registra Jesus celebrando em Jerusalém (João 10.22-23). Os próximos passos são analisar os minerais da argila para descobrir se o documento foi selado em Jerusalém ou se chegou de outra cidade da região.',
+    source_url: null,
+    source_name: 'Conexão Fé News',
+    published_at: '2026-12-15T11:00:00.000Z',
+    created_at: '2026-12-15T11:00:00.000Z',
+  },
+  {
     id: 'expansao-festival-niteroi-noite-adoracao-decisoes',
     church_id: '',
     church_name: 'Reino360',
