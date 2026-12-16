@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'samuel-eleoterio-lanca-no-esconderijo-ultimo-single-2026',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Samuel Eleoterio lança “No Esconderijo”, seu último single de 2026, e prepara DVD para 2027',
+    summary:
+      'Samuel Eleoterio lançou nesta terça-feira (15) o single “No Esconderijo”, apresentado como seu último lançamento de 2026. Gravada ao vivo em Camaçari (BA), a canção fala de proteção e confiança em Deus e já prepara o caminho para o DVD que o cantor planeja para 2027.',
+    content:
+      'O cantor Samuel Eleoterio apresentou nesta terça-feira, dia 15 de dezembro, o single “No Esconderijo”, seu último lançamento musical de 2026. A faixa chegou às plataformas pela Universal Music Christian Group, em parceria com a Non Stop, e também ganhou videoclipe dirigido por Nicolas Miranda.\n\nComposta por Pablo Santana e produzida por UhGroove, a canção foi gravada ao vivo em Camaçari, na Bahia, e faz referência à história de Davi diante de Golias. A mensagem é de abrigo em Deus: Samuel diz querer que cada pessoa se sinta no esconderijo de Deus, protegida e com coragem para seguir, mesmo diante das dificuldades.\n\n“No Esconderijo” é o quarto single do cantor pela gravadora — antes vieram “Eu Vou Abrir o Mar”, “Mergulha” e “Vai na Marcha”. Samuel, de 27 anos, nasceu e cresceu em Queimados, na Baixada Fluminense, é membro da Assembleia de Deus Pentecostal e ficou conhecido pelo estilo que mistura corinhos pentecostais com pagodão baiano. Depois deste lançamento, ele prepara um DVD para 2027, com o primeiro single previsto para fevereiro.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-16T11:00:00.000Z',
+    created_at: '2026-12-16T11:00:00.000Z',
+  },
+  {
+    id: 'culto-guara-jovens-113-decisoes-cristo',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Culto ao ar livre no Guará reúne milhares de jovens e registra 113 decisões por Cristo',
+    summary:
+      'Um culto ao ar livre no Teatro de Arena do Guará, no Distrito Federal, reuniu milhares de jovens na sexta-feira (11). Segundo a organização, da missão Céu Na Terra Movement, 113 pessoas decidiram seguir a Cristo ao final da pregação.',
+    content:
+      'Milhares de jovens se reuniram na noite da última sexta-feira, dia 11, no Teatro de Arena do Guará, no Distrito Federal, para um culto ao ar livre promovido pela missão Céu Na Terra Movement. Em clima de quebrantamento, muitos ergueram as mãos, se emocionaram e participaram de momentos de oração pelos jovens presentes.\n\nA mensagem bíblica foi entregue pelo pastor Gilberto Araújo. Ao final, 113 pessoas decidiram entregar a vida a Cristo, segundo o evangelista João Paulo, líder do movimento, que celebrou nas redes sociais com a frase “Almas para Jesus!”. Participantes descreveram a noite como marcante e inesquecível.\n\nO encontro no Guará foi o último da missão em 2026. O Céu Na Terra Movement atua há cerca de dez anos em Brasília, levando o Evangelho a ruas e praças da capital, e centenas de pessoas já decidiram por Cristo nesses cultos. A noite também marcou a caminhada de João Paulo, que há dois anos precisou se afastar para tratar crises de ansiedade e síndrome do pânico e neste ano voltou aos eventos relatando melhora.',
+    source_url: null,
+    source_name: 'Rede Impacto Gospel',
+    published_at: '2026-12-16T11:00:00.000Z',
+    created_at: '2026-12-16T11:00:00.000Z',
+  },
+  {
+    id: 'missionarios-brasileiros-togo-batismos-mulheres-vodu',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Missionários brasileiros no Togo relatam batismos e duas mulheres que deixaram o vodu',
+    summary:
+      'Os missionários Iranaldo e Luciana, brasileiros que atuam no Togo, na África Ocidental, relataram batismos programados para dezembro nas aldeias de Amakopê e Todomê e a decisão de duas mulheres que abandonaram o vodu e queimaram seus ídolos.',
+    content:
+      'Boas notícias chegam do campo missionário no Togo, país da África Ocidental. Os missionários brasileiros Iranaldo e Luciana divulgaram em carta recente os avanços do trabalho de evangelização, entre eles a decisão de duas mulheres de abandonar as práticas do vodu, religião tradicional da região, e queimar os ídolos que guardavam em casa — um gesto que o casal considera um marco para a comunidade local.\n\nO casal também anunciou batismos programados para este mês de dezembro nas aldeias de Amakopê e Todomê. Iranaldo e Luciana fazem parte do Projeto Luz, iniciativa da Junta Administrativa de Missões da Convenção Batista Nacional (JAMI). Na formação de líderes, o Instituto Ethnos, em parceria com a JAMI, capacita obreiros nativos, com o segundo módulo previsto para fevereiro de 2027.\n\nEntre os desafios do projeto está a construção de uma casa pastoral em uma das aldeias: já foram arrecadados R$ 6.500, mas ainda faltam R$ 11.500 para concluir a obra, esperada para 2027. Pelo segundo ano seguido, crianças de uma igreja parceira no Brasil enviaram presentes de Natal às crianças da igreja togolesa — um laço de solidariedade entre as duas comunidades.',
+    source_url: null,
+    source_name: 'Rede Impacto Gospel',
+    published_at: '2026-12-16T11:00:00.000Z',
+    created_at: '2026-12-16T11:00:00.000Z',
+  },
+  {
+    id: 'josue-1-9-versiculo-do-ano-2026-brasil',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Josué 1:9 é o versículo do ano de 2026 no Brasil: “seja forte e corajoso”',
+    summary:
+      'Josué 1:9 foi o versículo com maior engajamento no App da Bíblia no Brasil em 2026, segundo a YouVersion. No ranking mundial, o primeiro lugar ficou com Romanos 12:2, e o termo mais buscado pelos brasileiros foi “Salmo 91”, seguido de “ansiedade”.',
+    content:
+      '“Seja forte e corajoso” foi a palavra que mais movimentou os leitores da Bíblia no celular no Brasil em 2026. A YouVersion, organização responsável pelo App da Bíblia, anunciou no dia 2 de dezembro que Josué 1:9 liderou o engajamento dos usuários brasileiros no ano. No ranking mundial, o primeiro lugar ficou com Romanos 12:2, sobre a renovação da mente, e Josué 1:9 veio logo atrás, liderando também na América Latina, na Europa, no Oriente Médio e no Norte da África.\n\nNo Brasil, completam os três primeiros lugares Romanos 12:2 e Filipenses 4:6, o versículo que troca a ansiedade por oração e gratidão. O tema aparece com força no levantamento: “ansiedade” foi o segundo termo mais buscado no aplicativo pelos brasileiros, atrás apenas de “Salmo 91”, e três dos dez versículos mais engajados falam diretamente do assunto. Para Nando Valente, que lidera a YouVersion no Brasil, o brasileiro reconhece o tamanho dos desafios, mas não desanima.\n\nSegundo a organização, mais de 1,1 milhão de brasileiros usam seus aplicativos todos os dias, e o Domingo de Páscoa de 2026 foi o dia de maior movimento da história do app no mundo, com 21,6 milhões de pessoas. Josué 1:9 nasceu em um momento de luto e mudança: Moisés havia morrido, e Deus repetiu três vezes a Josué a ordem de ser forte e corajoso, prometendo estar com ele por onde andasse — uma promessa que segue falando ao coração de quem fecha o ano enfrentando decisões difíceis.',
+    source_url: null,
+    source_name: 'Vox Gospel FM',
+    published_at: '2026-12-16T11:00:00.000Z',
+    created_at: '2026-12-16T11:00:00.000Z',
+  },
+  {
     id: 'festival-louvai-taguaparque-15-mil-alimento',
     church_id: '',
     church_name: 'Reino360',
