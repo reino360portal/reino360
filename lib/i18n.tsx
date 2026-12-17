@@ -953,6 +953,9 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       const saved = window.localStorage.getItem('reino360_lang');
       if (saved === 'en' || saved === 'pt') {
         setLangState(saved);
+      } else if ((window.location.hostname || '').toLowerCase().includes('kingdom360church')) {
+        // Porta americana: o domínio .com abre em inglês por padrão.
+        setLangState('en');
       } else if ((navigator.language || '').toLowerCase().startsWith('en')) {
         setLangState('en');
       }
