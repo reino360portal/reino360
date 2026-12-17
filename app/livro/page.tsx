@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { LIVRO, LIVRO_PIX, LIVRO_PEDIDO_EMAIL } from '../../lib/livro';
+import { useLang } from '../../lib/i18n';
 
 // Venda do livro do pastor Waldir Lenz no portal. Preço R$ 39,90,
 // definido por Waldir em 2026-12-05. O comprador preenche o endereço,
@@ -9,6 +10,7 @@ import { LIVRO, LIVRO_PIX, LIVRO_PEDIDO_EMAIL } from '../../lib/livro';
 // pedido com o comprovante por e-mail; o Waldir envia o livro ele mesmo
 // após a confirmação do pagamento.
 function PixLivro() {
+  const { t } = useLang();
   const [copiado, setCopiado] = useState(false);
   const [falhou, setFalhou] = useState(false);
 
@@ -44,15 +46,15 @@ function PixLivro() {
 
   return (
     <div className="pix-box">
-      <h3>Pagamento via Pix — {LIVRO.titulo} ({LIVRO_PIX.valor})</h3>
-      <p>Escaneie o QR Code com o aplicativo do seu banco ou copie o código abaixo:</p>
+      <h3>{t('pix.pagamento')} — {LIVRO.titulo} ({LIVRO_PIX.valor})</h3>
+      <p>{t('pix.escanear')}</p>
       <img src={LIVRO_PIX.qr} alt="QR Code Pix do livro" width={220} height={220} />
       <p>
         <button className="btn" type="button" onClick={copiar}>
-          {copiado ? 'Código copiado!' : 'Copiar código Pix'}
+          {copiado ? t('pix.copiado') : t('pix.copiar')}
         </button>
       </p>
-      {falhou && <p className="error">Não consegui copiar automaticamente. Aperte e segure o código abaixo, toque em &ldquo;Selecionar tudo&rdquo; e depois em &ldquo;Copiar&rdquo;.</p>}
+      {falhou && <p className="error">{t('pix.falhou')}</p>}
       <p className="pix-codigo" onClick={(e) => {
         const range = document.createRange();
         range.selectNodeContents(e.currentTarget);
@@ -89,6 +91,8 @@ const PEDIDO_VAZIO: Pedido = {
 };
 
 export default function LivroPage() {
+  const { lang, t } = useLang();
+  const en = lang === 'en';
   const [etapa, setEtapa] = useState<'info' | 'form' | 'pix'>('info');
   const [pedido, setPedido] = useState<Pedido>(PEDIDO_VAZIO);
   const [erro, setErro] = useState('');
@@ -106,7 +110,7 @@ export default function LivroPage() {
     setErro('');
     const obrigatorios: (keyof Pedido)[] = ['nome', 'contato', 'cep', 'rua', 'numero', 'bairro', 'cidade', 'uf'];
     if (obrigatorios.some((c) => !pedido[c].trim())) {
-      setErro('Preencha todos os campos obrigatórios do endereço.');
+      setErro(t('livro.erroObrigatorios'));
       return;
     }
     setEtapa('pix');
@@ -114,22 +118,22 @@ export default function LivroPage() {
   }
 
   function montarEmail() {
-    const assunto = 'Pedido do livro — A Guerra Que o Mundo Não Viu';
+    const assunto = t('livro.emailAssunto');
     const linhas = [
-      'Olá! Quero comprar o livro "A Guerra Que o Mundo Não Viu", de W. Lenz.',
+      t('livro.emailOla'),
       '',
-      `Nome: ${pedido.nome}`,
-      `WhatsApp ou e-mail: ${pedido.contato}`,
+      `${t('livro.nomeLabel')} ${pedido.nome}`,
+      `${t('livro.contato')}: ${pedido.contato}`,
       '',
-      'Endereço de entrega:',
-      `CEP: ${pedido.cep}`,
-      `Rua: ${pedido.rua}, nº ${pedido.numero}`,
-      `Complemento: ${pedido.complemento || '-'}`,
-      `Bairro: ${pedido.bairro}`,
-      `Cidade: ${pedido.cidade} - ${pedido.uf}`,
+      t('livro.emailEndereco'),
+      `${t('livro.cep')}: ${pedido.cep}`,
+      `${t('livro.emailRua')}: ${pedido.rua}, nº ${pedido.numero}`,
+      `${t('livro.complemento')}: ${pedido.complemento || '-'}`,
+      `${t('livro.bairro')}: ${pedido.bairro}`,
+      `${t('livro.cidade')}: ${pedido.cidade} - ${pedido.uf}`,
       '',
-      `Valor pago via Pix: ${LIVRO_PIX.valor}`,
-      'Comprovante do Pix: anexar',
+      `${t('livro.emailValor')} ${LIVRO_PIX.valor}`,
+      t('livro.emailComprovante'),
     ];
     return `mailto:${LIVRO_PEDIDO_EMAIL}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(linhas.join('\n'))}`;
   }
@@ -140,13 +144,13 @@ export default function LivroPage() {
         <img className="livro-capa" src={LIVRO.capa} alt={`Capa do livro ${LIVRO.titulo}`} width={320} height={479} />
         <div>
           <h1>{LIVRO.titulo}</h1>
-          <p className="lead">de {LIVRO.autor}</p>
-          <p><em>{LIVRO.slogan}</em></p>
-          <p>{LIVRO.sinopse}</p>
+          <p className="lead">{t('livro.autorPrefixo')} {LIVRO.autor}</p>
+          <p><em>{en ? LIVRO.slogan_en : LIVRO.slogan}</em></p>
+          <p>{en ? LIVRO.sinopse_en : LIVRO.sinopse}</p>
           <ul>
-            <li><strong>Editora:</strong> {LIVRO.editora}</li>
-            <li><strong>Páginas:</strong> {LIVRO.paginas}</li>
-            <li><strong>Edição:</strong> {LIVRO.edicao}</li>
+            <li><strong>{t('livro.editora')}</strong> {LIVRO.editora}</li>
+            <li><strong>{t('livro.paginas')}</strong> {LIVRO.paginas}</li>
+            <li><strong>{t('livro.edicao')}</strong> {en ? LIVRO.edicao_en : LIVRO.edicao}</li>
             <li><strong>ISBN-13:</strong> {LIVRO.isbn13}</li>
             <li><strong>ISBN-10:</strong> {LIVRO.isbn10}</li>
           </ul>
@@ -154,71 +158,66 @@ export default function LivroPage() {
         </div>
       </div>
 
-      <h2>Como comprar</h2>
+      <h2>{t('livro.comoComprar')}</h2>
       <ol>
-        <li>Preencha o formulário com o seu nome e o endereço de entrega.</li>
-        <li>Pague {LIVRO_PIX.valor} via Pix pelo QR Code ou pelo código copia e cola.</li>
-        <li>
-          Toque em &ldquo;Enviar pedido&rdquo; para abrir o e-mail com todos os
-          dados do pedido e anexe o comprovante do Pix. O livro é enviado
-          após a confirmação do pagamento.
-        </li>
+        <li>{t('livro.passo1')}</li>
+        <li>{t('livro.passo2').replace('{valor}', LIVRO_PIX.valor)}</li>
+        <li>{t('livro.passo3')}</li>
       </ol>
 
       {etapa === 'info' && (
         <p>
           <button className="btn" type="button" onClick={() => setEtapa('form')}>
-            Comprar o livro
+            {t('livro.comprarBotao')}
           </button>
         </p>
       )}
 
       {etapa === 'form' && (
         <form onSubmit={enviarFormulario}>
-          <h2>Seus dados e endereço de entrega</h2>
-          <label>Nome completo<input {...campo('nome')} required /></label>
-          <label>WhatsApp ou e-mail<input {...campo('contato')} required /></label>
-          <label>CEP<input {...campo('cep')} required /></label>
-          <label>Endereço / rua<input {...campo('rua')} required /></label>
-          <label>Número<input {...campo('numero')} required /></label>
-          <label>Complemento<input {...campo('complemento')} /></label>
-          <label>Bairro<input {...campo('bairro')} required /></label>
-          <label>Cidade<input {...campo('cidade')} required /></label>
-          <label>UF<input {...campo('uf')} maxLength={2} required /></label>
+          <h2>{t('livro.formTitulo')}</h2>
+          <label>{t('livro.nome')}<input {...campo('nome')} required /></label>
+          <label>{t('livro.contato')}<input {...campo('contato')} required /></label>
+          <label>{t('livro.cep')}<input {...campo('cep')} required /></label>
+          <label>{t('livro.rua')}<input {...campo('rua')} required /></label>
+          <label>{t('livro.numero')}<input {...campo('numero')} required /></label>
+          <label>{t('livro.complemento')}<input {...campo('complemento')} /></label>
+          <label>{t('livro.bairro')}<input {...campo('bairro')} required /></label>
+          <label>{t('livro.cidade')}<input {...campo('cidade')} required /></label>
+          <label>{t('livro.uf')}<input {...campo('uf')} maxLength={2} required /></label>
           {erro && <p className="error">{erro}</p>}
-          <button className="btn" type="submit">Continuar para o pagamento</button>{' '}
+          <button className="btn" type="submit">{t('livro.continuar')}</button>{' '}
           <button className="btn secondary" type="button" onClick={() => setEtapa('info')}>
-            Voltar
+            {t('livro.voltar')}
           </button>
         </form>
       )}
 
       {etapa === 'pix' && (
         <>
-          <h2>Seu pedido</h2>
+          <h2>{t('livro.pedidoTitulo')}</h2>
           <ul>
-            <li><strong>Livro:</strong> {LIVRO.titulo} — {LIVRO.autor}</li>
-            <li><strong>Nome:</strong> {pedido.nome}</li>
-            <li><strong>Contato:</strong> {pedido.contato}</li>
+            <li><strong>{t('livro.livroLabel')}</strong> {LIVRO.titulo} — {LIVRO.autor}</li>
+            <li><strong>{t('livro.nomeLabel')}</strong> {pedido.nome}</li>
+            <li><strong>{t('livro.contatoLabel')}</strong> {pedido.contato}</li>
             <li>
-              <strong>Entrega:</strong> {pedido.rua}, nº {pedido.numero}
-              {pedido.complemento ? `, ${pedido.complemento}` : ''} — {pedido.bairro}, {pedido.cidade} - {pedido.uf}, CEP {pedido.cep}
+              <strong>{t('livro.entregaLabel')}</strong> {pedido.rua}, nº {pedido.numero}
+              {pedido.complemento ? `, ${pedido.complemento}` : ''} — {pedido.bairro}, {pedido.cidade} - {pedido.uf}, {t('livro.cep')} {pedido.cep}
             </li>
-            <li><strong>Valor:</strong> {LIVRO_PIX.valor}</li>
+            <li><strong>{t('livro.valorLabel')}</strong> {LIVRO_PIX.valor}</li>
           </ul>
           <PixLivro />
           <p>
             <a className="btn" href={montarEmail()}>
-              Enviar pedido
+              {t('livro.enviarPedido')}
             </a>{' '}
             <button className="btn secondary" type="button" onClick={() => setEtapa('form')}>
-              Corrigir endereço
+              {t('livro.corrigir')}
             </button>
           </p>
           <p className="muted">
-            O botão acima abre o e-mail com o pedido já preenchido. Não se
-            esqueça de anexar o comprovante do Pix antes de enviar para{' '}
-            {LIVRO_PEDIDO_EMAIL}. O livro é enviado após a confirmação do pagamento.
+            {t('livro.notaEmailA')}{' '}
+            {LIVRO_PEDIDO_EMAIL}{t('livro.notaEmailB')}
           </p>
         </>
       )}

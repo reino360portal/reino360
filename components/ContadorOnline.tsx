@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../lib/supabase';
+import { useLang } from '../lib/i18n';
 
 // Contador de presença do portal (pedido do Waldir em 2026-12-06):
 // um selo fixo no canto inferior direito da tela, em TODAS as páginas
@@ -14,6 +15,7 @@ import { getSupabase, isSupabaseConfigured } from '../lib/supabase';
 //    navegador, para atualizar a página não inflar o número).
 // Se a migration 008 ainda não tiver rodado, mostra só o "online".
 export default function ContadorOnline() {
+  const { lang, t } = useLang();
   const [online, setOnline] = useState<number | null>(null);
   const [total, setTotal] = useState<number | null>(null);
   const [instalados, setInstalados] = useState<number | null>(null);
@@ -94,25 +96,26 @@ export default function ContadorOnline() {
   // O selo aparece SEMPRE (desde o primeiro instante), mesmo enquanto
   // os números ainda estão carregando — antes ele só surgia depois
   // que a presença conectava, e o Waldir não o encontrava na tela.
+  const locale = lang === 'en' ? 'en-US' : 'pt-BR';
   return (
-    <div className="contador-online" aria-label="Pessoas no portal">
+    <div className="contador-online" aria-label={t('contador.pessoasOnline')}>
       <span className="contador-linha">
         <span className="contador-ponto" aria-hidden="true" />
         {online !== null
-          ? `${online} ${online === 1 ? 'pessoa online' : 'pessoas online'} agora`
-          : 'pessoas online agora'}
+          ? `${online} ${online === 1 ? t('contador.pessoaOnline') : t('contador.pessoasOnline')} ${t('contador.agora')}`
+          : `${t('contador.pessoasOnline')} ${t('contador.agora')}`}
       </span>
       <span className="contador-linha contador-total">
         👥{' '}
         {total !== null
-          ? `${total.toLocaleString('pt-BR')} ${total === 1 ? 'acesso' : 'acessos'} ao portal`
-          : 'acessos ao portal'}
+          ? `${total.toLocaleString(locale)} ${total === 1 ? t('contador.acesso') : t('contador.acessos')} ${t('contador.aoPortal')}`
+          : `${t('contador.acessos')} ${t('contador.aoPortal')}`}
       </span>
       <span className="contador-linha contador-total">
         📲{' '}
         {instalados !== null
-          ? `${instalados.toLocaleString('pt-BR')} ${instalados === 1 ? 'app instalado' : 'apps instalados'}`
-          : 'apps instalados'}
+          ? `${instalados.toLocaleString(locale)} ${instalados === 1 ? t('contador.appInstalado') : t('contador.appsInstalados')}`
+          : t('contador.appsInstalados')}
       </span>
     </div>
   );

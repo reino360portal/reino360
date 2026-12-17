@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { getSupabase } from '../lib/supabase';
+import { useLang } from '../lib/i18n';
 import type { ChurchPlan } from '../lib/types';
 
 // Pagamento automático via Asaas: só aparece quando o servidor confirma
@@ -30,6 +31,7 @@ export default function PagamentoAutomaticoAsaas({
   const [pix, setPix] = useState<PixAsaas | null>(null);
   const [copiado, setCopiado] = useState(false);
   const [cpfCnpj, setCpfCnpj] = useState('');
+  const { t } = useLang();
 
   useEffect(() => {
     let ativo = true;
@@ -49,7 +51,7 @@ export default function PagamentoAutomaticoAsaas({
   async function gerar() {
     const doc = cpfCnpj.replace(/\D/g, '');
     if (doc.length !== 11 && doc.length !== 14) {
-      setErro('Preencha o CPF (11 números) ou o CNPJ (14 números) de quem vai pagar — o sistema de pagamentos exige esse dado para gerar o Pix.');
+      setErro(t('asaas.erroDoc'));
       return;
     }
     setGerando(true);
@@ -73,14 +75,14 @@ export default function PagamentoAutomaticoAsaas({
         pix?: PixAsaas | null;
       };
       if (!resp.ok || !data.pix) {
-        throw new Error(data.error || 'Não foi possível gerar o Pix.');
+        throw new Error(data.error || t('asaas.erroGerar'));
       }
       setPix(data.pix);
     } catch (err) {
       setErro(
         err instanceof Error
           ? err.message
-          : 'Não foi possível gerar o Pix automático.',
+          : t('asaas.erroGerar2'),
       );
     } finally {
       setGerando(false);
@@ -94,7 +96,7 @@ export default function PagamentoAutomaticoAsaas({
       setCopiado(true);
       setTimeout(() => setCopiado(false), 3000);
     } catch {
-      setErro('Não consegui copiar automaticamente. Aperte e segure o código abaixo para copiar.');
+      setErro(t('asaas.erroCopiar'));
     }
   }
 
@@ -102,26 +104,22 @@ export default function PagamentoAutomaticoAsaas({
 
   return (
     <div className="pix-box">
-      <h2>Pagamento automático (Pix) — ativação sem comprovante</h2>
-      <p>
-        Gere o Pix da assinatura pelo nosso sistema de pagamentos: assim que
-        o pagamento for confirmado, o painel da sua igreja é ativado
-        automaticamente, sem precisar enviar comprovante.
-      </p>
+      <h2>{t('asaas.titulo')}</h2>
+      <p>{t('asaas.texto')}</p>
       {!pix && (
         <>
           <label>
-            CPF ou CNPJ de quem vai pagar
+            {t('asaas.cpfLabel')}
             <input
               value={cpfCnpj}
               onChange={(e) => setCpfCnpj(e.target.value)}
-              placeholder="Somente números"
+              placeholder={t('asaas.placeholder')}
               inputMode="numeric"
             />
           </label>
           <p>
             <button className="btn" type="button" onClick={gerar} disabled={gerando}>
-              {gerando ? 'Gerando o Pix...' : 'Gerar Pix da assinatura'}
+              {gerando ? t('asaas.gerando') : t('asaas.gerar')}
             </button>
           </p>
         </>
@@ -131,20 +129,17 @@ export default function PagamentoAutomaticoAsaas({
         <>
           <img
             src={`data:image/png;base64,${pix.qrCodeImagem}`}
-            alt="QR Code Pix da assinatura gerado pelo Asaas"
+            alt="QR Code Pix"
             width={220}
             height={220}
           />
           <p>
             <button className="btn" type="button" onClick={copiar}>
-              {copiado ? 'Código copiado!' : 'Copiar código Pix'}
+              {copiado ? t('pix.copiado') : t('pix.copiar')}
             </button>
           </p>
           <p className="pix-codigo">{pix.copiaECola}</p>
-          <p className="muted">
-            Pague com o aplicativo do seu banco. A ativação acontece sozinha
-            alguns minutos depois da confirmação do pagamento.
-          </p>
+          <p className="muted">{t('asaas.nota')}</p>
         </>
       )}
     </div>

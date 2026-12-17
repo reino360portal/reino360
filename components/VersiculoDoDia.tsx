@@ -1,15 +1,17 @@
 'use client';
 
 import { getVersiculoDoDia } from '../lib/versiculo-do-dia';
+import { useLang } from '../lib/i18n';
 
 // Versículo do dia, calculado no navegador a partir da data do visitante:
 // todos veem o mesmo versículo no mesmo dia e ele muda automaticamente
 // a cada dia. É um componente de cliente para não ficar congelado na
 // data da geração estática da página.
 export default function VersiculoDoDia() {
+  const { lang, t } = useLang();
   const hoje = new Date();
   const versiculo = getVersiculoDoDia(hoje);
-  const dataFormatada = hoje.toLocaleDateString('pt-BR', {
+  const dataFormatada = hoje.toLocaleDateString(lang === 'en' ? 'en-US' : 'pt-BR', {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -17,7 +19,7 @@ export default function VersiculoDoDia() {
 
   return (
     <section className="verse-day" aria-label="Versículo do dia">
-      <h2>Versículo do Dia</h2>
+      <h2>{t('versiculo.titulo')}</h2>
       <p className="verse-date">{dataFormatada}</p>
       <span className="verse-word">{versiculo.palavra}</span>
       <blockquote>&ldquo;{versiculo.texto}&rdquo;</blockquote>

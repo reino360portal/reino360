@@ -1,4 +1,7 @@
+'use client';
+
 import Link from 'next/link';
+import { useLang } from '../lib/i18n';
 
 // Espaços de anúncios pagos na página inicial (preços definidos por Waldir
 // em 2026-12-05): 1 banner grande de destaque (R$ 299/mês) e 2 cartões
@@ -13,6 +16,7 @@ export interface AnuncioSlot {
 }
 
 function CartaoMenor({ anuncio }: { anuncio?: AnuncioSlot }) {
+  const { t } = useLang();
   if (anuncio) {
     return (
       <a className="anuncio-card anuncio-preenchido" href={anuncio.link}>
@@ -22,8 +26,8 @@ function CartaoMenor({ anuncio }: { anuncio?: AnuncioSlot }) {
   }
   return (
     <Link className="anuncio-card" href="/anuncios">
-      <span className="anuncio-titulo">Anuncie aqui</span>
-      <span className="anuncio-preco">R$ 199/mês</span>
+      <span className="anuncio-titulo">{t('destaque.anuncieAqui')}</span>
+      <span className="anuncio-preco">{t('destaque.precoMenor')}</span>
     </Link>
   );
 }
@@ -35,6 +39,7 @@ export default function AnunciosDestaque({
   destaque?: AnuncioSlot;
   menores?: AnuncioSlot[];
 }) {
+  const { t } = useLang();
   return (
     <section className="anuncios-destaque" aria-label="Anúncios em destaque">
       {destaque ? (
@@ -43,8 +48,8 @@ export default function AnunciosDestaque({
         </a>
       ) : (
         <Link className="anuncio-banner" href="/anuncios">
-          <span className="anuncio-titulo">Faça seu anúncio aqui</span>
-          <span className="anuncio-preco">Destaque — R$ 299/mês</span>
+          <span className="anuncio-titulo">{t('destaque.facaAnuncio')}</span>
+          <span className="anuncio-preco">{t('destaque.preco')}</span>
         </Link>
       )}
       <div className="anuncio-menores">

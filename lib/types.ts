@@ -163,12 +163,14 @@ export interface NewsItem {
 
 export const PLANS: Record<
   ChurchPlan,
-  { name: string; price: string; blurb: string; features: string[] }
+  { name: string; price: string; price_en: string; blurb: string; blurb_en: string; features: string[]; features_en: string[] }
 > = {
   pro: {
     name: 'Pro',
     price: 'R$ 29,99/mês',
+    price_en: 'R$ 29.99/month',
     blurb: 'Para a igreja criar sua página e usar o painel completo.',
+    blurb_en: 'For the church to create its page and use the full dashboard.',
     features: [
       'Página pública da igreja no portal',
       'Membros, visitantes e discipulado',
@@ -176,17 +178,33 @@ export const PLANS: Record<
       'Agenda e eventos',
       'Finanças de dízimos e ofertas',
     ],
+    features_en: [
+      'Public church page on the portal',
+      'Members, visitors and discipleship',
+      'Prayer requests and notice board',
+      'Schedule and events',
+      'Tithe and offering finances',
+    ],
   },
   master: {
     name: 'Master',
     price: 'R$ 59,99/mês',
+    price_en: 'R$ 59.99/month',
     blurb: 'Tudo do Pro, mais biblioteca de sermões e assistente pastoral com IA.',
+    blurb_en: 'Everything in Pro, plus the sermon library and the pastoral AI assistant.',
     features: [
       'Tudo do plano Pro',
       'Biblioteca de sermões',
       'Assistente pastoral com IA',
       'Chat interno da igreja',
       'Relatórios e gráficos mensais',
+    ],
+    features_en: [
+      'Everything in the Pro plan',
+      'Sermon library',
+      'Pastoral AI assistant',
+      'Internal church chat',
+      'Monthly reports and charts',
     ],
   },
 };

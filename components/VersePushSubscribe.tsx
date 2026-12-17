@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useLang } from '../lib/i18n';
 
 // Inscrição para receber o Versículo do Dia todo dia de manhã por
 // notificação do aplicativo (push). O visitante toca no botão, permite
@@ -26,6 +27,7 @@ function chaveParaUint8Array(chave: string): Uint8Array {
 }
 
 export default function VersePushSubscribe() {
+  const { t } = useLang();
   const [estado, setEstado] = useState<Estado>('carregando');
   const [mensagem, setMensagem] = useState('');
 
@@ -45,7 +47,7 @@ export default function VersePushSubscribe() {
         setEstado(inscricao ? 'inscrito' : 'nao-inscrito');
       } catch {
         setEstado('erro');
-        setMensagem('Não foi possível verificar a inscrição neste navegador.');
+        setMensagem(t('push.erroVerificar'));
       }
     })();
   }, []);
@@ -55,9 +57,7 @@ export default function VersePushSubscribe() {
     try {
       const permissao = await Notification.requestPermission();
       if (permissao !== 'granted') {
-        setMensagem(
-          'Para receber o versículo, permita as notificações do Reino360 nas configurações do navegador.',
-        );
+        setMensagem(t('push.erroPermissao'));
         return;
       }
       const registro = await navigator.serviceWorker.register('/sw.js');
@@ -76,9 +76,7 @@ export default function VersePushSubscribe() {
       setEstado('inscrito');
     } catch {
       setEstado('erro');
-      setMensagem(
-        'Não foi possível ativar as notificações. Tente de novo mais tarde.',
-      );
+      setMensagem(t('push.erroAtivar'));
     }
   }
 
@@ -97,7 +95,7 @@ export default function VersePushSubscribe() {
       }
       setEstado('nao-inscrito');
     } catch {
-      setMensagem('Não foi possível cancelar agora. Tente de novo mais tarde.');
+      setMensagem(t('push.erroCancelar'));
     }
   }
 
@@ -105,33 +103,26 @@ export default function VersePushSubscribe() {
   if (estado === 'sem-suporte') return null;
 
   return (
-    <section className="card" aria-label="Receber o versículo do dia">
-      <h3>Receba o versículo do dia no celular</h3>
-      <p>
-        Todo dia de manhã, às 07:00, chega uma notificação com o versículo do
-        dia e o link para abrir o portal. É grátis e você pode parar quando
-        quiser.
-      </p>
+    <section className="card" aria-label={t('push.titulo')}>
+      <h3>{t('push.titulo')}</h3>
+      <p>{t('push.texto')}</p>
       {estado === 'inscrito' && (
         <>
           <p>
-            <strong>Você já está inscrito.</strong> O versículo de amanhã de
-            manhã chega aqui no seu celular.
+            <strong>{t('push.inscrito')}</strong> {t('push.inscritoTexto')}
           </p>
           <button className="btn secondary" type="button" onClick={cancelar}>
-            Parar de receber
+            {t('push.parar')}
           </button>
         </>
       )}
       {estado === 'nao-inscrito' && (
         <button className="btn" type="button" onClick={inscrever}>
-          Quero receber o versículo do dia
+          {t('push.quero')}
         </button>
       )}
       {estado === 'sem-chave' && (
-        <p className="muted">
-          As notificações ainda estão sendo configuradas. Volte em breve.
-        </p>
+        <p className="muted">{t('push.configurando')}</p>
       )}
       {mensagem && <p className="muted">{mensagem}</p>}
     </section>

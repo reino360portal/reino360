@@ -10,6 +10,7 @@ export interface PixPlano {
   plano: ChurchPlan;
   nome: string;
   valor: string;
+  valor_en: string;
   qr: string;
   copiaECola: string;
 }
@@ -22,6 +23,7 @@ export const PIX_PLANOS: Record<ChurchPlan, PixPlano> = {
     plano: 'pro',
     nome: 'Pro',
     valor: 'R$ 29,99/mês',
+    valor_en: 'R$ 29.99/month',
     qr: '/pix-pro.png',
     copiaECola:
       '00020226470014br.gov.bcb.pix0125reino360oficial@gmail.com520400005303986540529.995802BR5908REINO3606010SANTA ROSA62150511REINO360PRO63044DD0',
@@ -30,6 +32,7 @@ export const PIX_PLANOS: Record<ChurchPlan, PixPlano> = {
     plano: 'master',
     nome: 'Master',
     valor: 'R$ 59,99/mês',
+    valor_en: 'R$ 59.99/month',
     qr: '/pix-master.png',
     copiaECola:
       '00020226470014br.gov.bcb.pix0125reino360oficial@gmail.com520400005303986540559.995802BR5908REINO3606010SANTA ROSA62180514REINO360MASTER63045402',

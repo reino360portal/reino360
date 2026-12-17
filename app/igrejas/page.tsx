@@ -1,8 +1,10 @@
-import Link from 'next/link';
 import { listChurches } from '../../lib/churches';
 import { loadLiveTvChannels } from '../../lib/media';
-import { PLANS } from '../../lib/types';
+import IgrejasLista from '../../components/IgrejasLista';
 
+// Diretório de igrejas e associações: a busca é no servidor; a moldura
+// (título, filtros, cartões) é do componente cliente IgrejasLista, que
+// segue o idioma escolhido no portal.
 export default async function IgrejasPage({
   searchParams,
 }: {
@@ -16,44 +18,18 @@ export default async function IgrejasPage({
     lives.filter((l) => l.channel.church_id).map((l) => [l.channel.church_id as string, l]),
   );
   return (
-    <>
-      <h1>Diretório de igrejas e associações</h1>
-      <p>Visite a página pública de cada igreja ou associação, veja cultos e eventos.</p>
-      <p className="filtro-chips">
-        <Link className={filtro === 'todas' ? 'chip ativo' : 'chip'} href="/igrejas">Todas</Link>{' '}
-        <Link className={filtro === 'igreja' ? 'chip ativo' : 'chip'} href="/igrejas?tipo=igreja">Igrejas</Link>{' '}
-        <Link className={filtro === 'associacao' ? 'chip ativo' : 'chip'} href="/igrejas?tipo=associacao">Associações</Link>
-      </p>
-      {churches.length === 0 ? (
-        <p className="notice">
-          Nenhuma {filtro === 'associacao' ? 'associação' : 'igreja'} cadastrada ainda. Seja a primeira:{' '}
-          <Link href="/cadastrar-igreja">criar a página da minha {filtro === 'associacao' ? 'associação' : 'igreja'}</Link>.
-        </p>
-      ) : (
-        <div className="grid">
-          {churches.map((c) => (
-            <div className="card" key={c.id}>
-              <h3>
-                {c.name}{' '}
-                {(c.tipo ?? 'igreja') === 'associacao' && (
-                  <span className="tipo-badge">ASSOCIAÇÃO</span>
-                )}{' '}
-                {liveByChurchId.has(c.id) && (
-                  <span className="live-badge">● AO VIVO</span>
-                )}
-              </h3>
-              <p>{[c.city, c.state].filter(Boolean).join(' — ')}</p>
-              <p className="muted">Plano {PLANS[c.plan].name}</p>
-              <Link className="btn" href={`/igrejas/${c.slug}`}>Ver página</Link>{' '}
-              {liveByChurchId.has(c.id) && (
-                <Link className="btn secondary" href={`/tv?igreja=${c.slug}`}>
-                  Assistir ao vivo
-                </Link>
-              )}
-            </div>
-          ))}
-        </div>
-      )}
-    </>
+    <IgrejasLista
+      filtro={filtro}
+      churches={churches.map((c) => ({
+        id: c.id,
+        name: c.name,
+        slug: c.slug,
+        city: c.city,
+        state: c.state,
+        plan: c.plan,
+        tipo: c.tipo,
+        aoVivo: liveByChurchId.has(c.id),
+      }))}
+    />
   );
 }
