@@ -19,7 +19,8 @@ import { useLang } from '../lib/i18n';
 // YouTube.
 export default function RadioCapa() {
   const mountRef = useRef<HTMLDivElement>(null);
-  const { t } = useLang();
+  const { lang, t } = useLang();
+  const en = lang === 'en';
   const mexeuNoSom = useRef(false);
   const ouvindoRef = useRef(false);
   const [ouvindo, setOuvindo] = useState(false);
@@ -79,7 +80,11 @@ export default function RadioCapa() {
         <div className="yt-mount-wrap">
           <div ref={mountRef} />
         </div>
-        <div className="radio-capa-fixa" aria-hidden="true" />
+        <div
+          className="radio-capa-fixa"
+          aria-hidden="true"
+          style={en ? { backgroundImage: "url('/capa-radio-en.jpg')" } : undefined}
+        />
         {versiculoAtivo && (
           <div
             className="versiculo-radio"

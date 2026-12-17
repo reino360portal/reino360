@@ -60,10 +60,10 @@ export default function HomePrincipal({
           da capa são clicáveis (links transparentes sobre a imagem). */}
       <div className="cover-wrap">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/capa-mobile.jpg" />
+          <source media="(max-width: 768px)" srcSet={en ? '/capa-mobile-en.jpg' : '/capa-mobile.jpg'} />
           <img
             className="hero-cover"
-            src="/capa.jpg"
+            src={en ? '/capa-en.jpg' : '/capa.jpg'}
             alt="Reino360 — Ecossistema Cristão: unindo igrejas e famílias através do amor de Cristo"
             width={1672}
             height={941}
