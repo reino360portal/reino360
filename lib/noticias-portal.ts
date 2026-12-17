@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'voz-meryl-streep-aslan-trailer-narnia-divide-cristaos',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Voz de Meryl Streep como Aslan no novo trailer de Nárnia divide cristãos e fãs de C.S. Lewis',
+    summary:
+      'O trailer de “Nárnia: O Sobrinho do Mago”, lançado na terça-feira (15), apresentou pela primeira vez a voz de Meryl Streep como Aslan. Como o leão é associado a Jesus Cristo na obra de C.S. Lewis, a escolha de uma voz feminina gerou críticas de pastores e comentaristas cristãos, mas também elogios de fãs.',
+    content:
+      'A Netflix divulgou na terça-feira, dia 15, o novo trailer de “Nárnia: O Sobrinho do Mago”, adaptação dirigida por Greta Gerwig do livro de C.S. Lewis. Na prévia, ao som de uma canção dos Rolling Stones, o leão Aslan, de juba colorida, cria Nárnia falando com a voz grave e rouca de Meryl Streep, de 77 anos. Nos três filmes anteriores da série, a voz de Aslan foi de Liam Neeson.\n\nA reação de parte do público cristão foi imediata. O pastor Denny Burk, professor do Seminário Teológico Batista do Sul, lembrou que Aslan é masculino na história original, assim como o Leão de Judá e o Salvador que ele simboliza, e avaliou que dar uma voz feminina ao personagem tem significado teológico. Outros críticos chamaram a escolha de grande erro e disseram que a voz soa fraca para o personagem. Houve também quem elogiasse: fãs destacaram a beleza das imagens e disseram que a voz de Streep dá a Aslan uma qualidade de outro mundo.\n\nGerwig explicou que procurava um ator com mais de 70 anos, com a sabedoria da experiência, para dar voz ao leão, e descreveu sua adaptação como uma “ópera rock”, já que, no livro, Nárnia ganha vida pelo canto de Aslan. Com orçamento estimado entre US$ 200 milhões e US$ 250 milhões, o filme estreia nos cinemas brasileiros em 11 de fevereiro de 2027 e chega ao streaming em 2 de abril.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-17T11:00:00.000Z',
+    created_at: '2026-12-17T11:00:00.000Z',
+  },
+  {
+    id: 'filme-biblico-zero-ad-topo-bilheteria-eua',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Filme bíblico “Zero A.D.”, sobre o nascimento de Jesus, estreia no topo da bilheteria nos EUA',
+    summary:
+      '“Zero A.D.: The Birth of Christ”, da Angel Studios, estreou em primeiro lugar na bilheteria dos Estados Unidos e do Canadá, com cerca de US$ 14 milhões no fim de semana de 11 a 13 de dezembro. É a primeira vez que um filme do estúdio lidera o ranking.',
+    content:
+      'A história do nascimento de Jesus chegou ao topo do cinema americano. O drama bíblico “Zero A.D.: The Birth of Christ”, da Angel Studios, estreou em primeiro lugar na bilheteria dos Estados Unidos e do Canadá no fim de semana de 11 a 13 de dezembro, com cerca de US$ 14 milhões arrecadados em 3.355 salas. O resultado superou, por pouco, o novo filme da franquia Jogos Vorazes, que ficou em segundo lugar, com US$ 13,2 milhões.\n\nDirigido por Alejandro Monteverde, o mesmo de “Som da Liberdade”, o filme se baseia no Evangelho de Mateus e acompanha Maria e José tentando proteger o menino Jesus de Herodes, o rei que ordenou a matança dos inocentes. O elenco traz nomes como Ben Mendelsohn, Deva Cassel, Sam Worthington e Jim Caviezel, conhecido por “A Paixão de Cristo”, no papel de Herodes.\n\nSegundo os dados de bilheteria, é a primeira vez que um lançamento da Angel Studios lidera o fim de semana nos Estados Unidos — um marco para o estúdio cristão de Utah, que cresceu com produções de fé financiadas com apoio do público. A liderança deve ser breve: nesta semana estreiam dois dos maiores lançamentos do ano, mas o feito, às vésperas do Natal, já entrou para a história do cinema cristão.',
+    source_url: null,
+    source_name: 'Tribuna Gospel',
+    published_at: '2026-12-17T11:00:00.000Z',
+    created_at: '2026-12-17T11:00:00.000Z',
+  },
+  {
+    id: 'anderson-freire-eli-soares-mesmo-sendo-deus-dueto',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Anderson Freire e Eli Soares lançam dueto ao vivo “Mesmo Sendo Deus”',
+    summary:
+      'Anderson Freire e Eli Soares lançaram na segunda-feira (15) o single e o clipe de “Mesmo Sendo Deus (Ao Vivo)”, pela MK Music. A canção, escrita por Anderson, fala da soberania de Deus e do amor que chama o ser humano de filho.',
+    content:
+      'Dois dos nomes mais queridos da música gospel brasileira cantam juntos pela primeira vez ao vivo. Anderson Freire e Eli Soares lançaram na segunda-feira, dia 15, o single e o clipe oficial de “Mesmo Sendo Deus (Ao Vivo)”, já disponíveis nas plataformas digitais pela gravadora MK Music. O vídeo tem pouco mais de cinco minutos.\n\nA gravação aconteceu no Estúdio 6 da Quanta, no Polo Cine Vídeo, na Barra da Tijuca, no Rio de Janeiro, dentro de um repertório de dez faixas ao vivo. A canção, composta por Anderson Freire, era inédita nas apresentações públicas dos dois e fala da grandeza de Deus em contraste com a pequenez humana: mesmo sendo Deus acima de tudo, Ele chama o fiel de filho e o ama conhecendo tudo dele. A produção musical e os arranjos são de Ed Oliver.\n\nAnderson Freire, capixaba, venceu o Grammy Latino de 2016 com o álbum “Deus Não Te Rejeita” e é autor de sucessos como “Raridade” e “Acalma o Meu Coração”. Eli Soares, mineiro de Belo Horizonte, também tem um Grammy Latino, pelo álbum “Laboratório do Groove”, e é conhecido por “Me Ajude a Melhorar”. O encontro dos dois era aguardado pelos fãs e marca o fim de ano da música cristã com um louvor de adoração.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-17T11:00:00.000Z',
+    created_at: '2026-12-17T11:00:00.000Z',
+  },
+  {
+    id: 'ceia-solidaria-230-pessoas-porto-alegre',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Ceia Solidária acolhe 230 pessoas em Porto Alegre com refeição, roupas e atendimento gratuito',
+    summary:
+      'A Ceia Solidária da Igreja Universal reuniu cerca de 230 pessoas em situação de vulnerabilidade na noite de terça-feira (15), em Porto Alegre (RS). Além da ceia de Natal, os participantes receberam roupas e kits de higiene e tiveram banho, corte de cabelo e atendimentos médico e jurídico.',
+    content:
+      'A noite de terça-feira, dia 15, foi de mesa posta e acolhimento em Porto Alegre. A Ceia Solidária, promovida pela Igreja Universal por meio do UniSocial RS, reuniu cerca de 230 pessoas em situação de vulnerabilidade social na sede estadual da igreja, na capital gaúcha. O cardápio teve frutas, doces, panetones, aves assadas e outros pratos típicos de Natal, servidos em mesas montadas para receber os convidados.\n\nAntes e depois da refeição, os participantes receberam roupas e kits de higiene e puderam tomar banho, cortar o cabelo e a barba, cuidar das unhas e passar por atendimento médico e consultas jurídicas. O pastor Regis Carloto, coordenador do UniSocial RS, contou que a equipe formou um corredor de boas-vindas na entrada, pensando em quem está há anos longe da família. O bispo Sérgio Corrêa, líder da igreja no estado, participou da noite.\n\nEm todo o Rio Grande do Sul, cerca de 6 mil pessoas foram atendidas pela ação. A Ceia Solidária de 2026 acontece em várias partes do Brasil e do mundo: a previsão da organização era alcançar cerca de 185 mil pessoas em mais de 40 países, com dezenas de milhares de voluntários — um retrato de como, no Natal, a fé se traduz em serviço concreto a quem mais precisa.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-17T11:00:00.000Z',
+    created_at: '2026-12-17T11:00:00.000Z',
+  },
+  {
     id: 'samuel-eleoterio-lanca-no-esconderijo-ultimo-single-2026',
     church_id: '',
     church_name: 'Reino360',
