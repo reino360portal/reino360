@@ -117,12 +117,15 @@ export default function HomePrincipal({
       </Link>
 
       {/* Vídeo de apresentação do portal, com o próprio Waldir
-          (substituído a pedido dele em 2026-12-14). Arquivo local em public/. */}
+          (substituído a pedido dele em 2026-12-14). Arquivo local em public/.
+          No modo EN entra o anúncio em inglês que ele gerou e mandou
+          colocar no site americano (2026-12-18): o vídeo em português
+          não roda no site americano. */}
       <section className="tutorial-video" aria-label={t('home.conheca')}>
         <div className="tutorial-video-video">
           <div className="video-wrap-vertical">
             <video
-              src="/video-apresentacao-reino360.mp4"
+              src={en ? '/anuncio-radio-en.mp4' : '/video-apresentacao-reino360.mp4'}
               controls
               preload="metadata"
               playsInline
