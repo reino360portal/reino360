@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { RefObject } from 'react';
 import {
   ANUNCIO_RADIO_URL,
+  ANUNCIO_RADIO_URL_EN,
   RADIO_MUSICAS,
   RADIO_MUSICAS_EN,
   VERSICULOS_RADIO_URLS,
@@ -29,10 +30,11 @@ import type { MusicaRadio } from './media';
 // e um vigia confere a posição do player a cada 15s como reforço.
 //
 // MODO EN (divisão por idioma, 2026-12-18): com a opção `en`, a fila
-// é RADIO_MUSICAS_EN (só louvores em inglês) e os intervalos NÃO
-// disparam — anúncio e versículos são vídeos em português, então no
-// site americano as músicas tocam em sequência contínua. No PT, a
-// escala acima segue exatamente como sempre foi.
+// é RADIO_MUSICAS_EN (só louvores em inglês) e o intervalo é SEMPRE
+// o anúncio em inglês do Kingdom 360 (ANUNCIO_RADIO_URL_EN, vídeo que
+// o Waldir gerou e mandou colocar no site americano) — os versículos
+// em português NÃO tocam no modo EN. No PT, a escala acima segue
+// exatamente como sempre foi.
 
 // Fila conforme o idioma ativo (divisão de 2026-12-18): EN usa só
 // louvores em inglês (RADIO_MUSICAS_EN); PT usa a fila de sempre.
@@ -78,10 +80,10 @@ export function useVersiculoRadio(options: {
   // Quando false, a fila não cria o player (ex.: /radio exibindo o
   // vídeo de louvor configurado por uma igreja). Padrão: true.
   filaAtiva?: boolean;
-  // Idioma ativo EN: fila de louvores em inglês e SEM intervalos —
-  // o anúncio e os versículos da rádio são vídeos em português do
-  // Waldir, então no site americano as músicas tocam em sequência
-  // contínua (decisão dele em 2026-12-18). Padrão: false (PT).
+  // Idioma ativo EN: fila de louvores em inglês e intervalo sempre
+  // com o anúncio em inglês do Kingdom 360 (os versículos em
+  // português não tocam no site americano — decisão dele em
+  // 2026-12-18). Padrão: false (PT).
   en?: boolean;
 }) {
   const { mountRef, somLigado, onSomDesligado } = options;
@@ -150,9 +152,17 @@ export function useVersiculoRadio(options: {
   // Intervalo na escala do Waldir: anúncio, versículo, versículo,
   // anúncio, versículo, versículo... (a cada 3 intervalos, o 1º é o
   // anúncio e os outros dois são versículos, rodando a lista).
+  // No modo EN, o intervalo é sempre o anúncio em inglês.
   const dispararIntervalo = useCallback(() => {
     musicasRef.current = 0;
     tocandoRef.current = 0;
+    if (enRef.current) {
+      intervaloRef.current += 1;
+      ativoRef.current = true;
+      setVersiculoUrl(ANUNCIO_RADIO_URL_EN);
+      setVersiculoAtivo(true);
+      return;
+    }
     const vezDoAnuncio = intervaloRef.current % 3 === 0;
     intervaloRef.current += 1;
     let url: string;
@@ -177,9 +187,12 @@ export function useVersiculoRadio(options: {
     if (ativoRef.current) return;
     limparTimer();
     musicasRef.current += 1;
-    // No modo EN não há intervalos (anúncio e versículos são vídeos
-    // em português): a fila segue direto para a próxima música.
-    if (!enRef.current && (musicasRef.current >= 2 || tocandoRef.current >= 900)) {
+    // Ritmo dos intervalos: no PT, a cada 2 louvores (ou 15 min);
+    // no EN, o anúncio em inglês entra a cada 4 louvores (ou 20
+    // min) — pedido do Waldir em 2026-12-18.
+    const limiteMusicas = enRef.current ? 4 : 2;
+    const limiteTempo = enRef.current ? 1200 : 900;
+    if (musicasRef.current >= limiteMusicas || tocandoRef.current >= limiteTempo) {
       dispararIntervalo();
     } else {
       carregar(proximaMusica());

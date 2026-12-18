@@ -183,6 +183,7 @@ export const VERSICULO_RADIO_POSTER = '/versiculo-radio-poster.jpg';
 // intervalos dos versículos, alternando com eles (um intervalo é
 // versículo, o seguinte é o anúncio, e assim por diante).
 export const ANUNCIO_RADIO_URL = '/anuncio-radio.mp4';
+export const ANUNCIO_RADIO_URL_EN = '/anuncio-radio-en.mp4';
 
 // ---------- Podcasts evangélicos recomendados (YouTube) ----------
 // Pedido do Waldir em 2026-12-13: a página de Podcast estava vazia;
