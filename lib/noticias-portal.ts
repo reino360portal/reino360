@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'governo-veta-pl-biblia-juristas-cristaos-alertaram',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Governo veta projeto que proibia alterações na Bíblia após alerta de juristas cristãos e teólogos',
+    summary:
+      'O vice-presidente Geraldo Alckmin, no exercício da Presidência, vetou integralmente o PL 4.606/2019, que proibia alterações nos textos da Bíblia. A decisão, publicada no Diário Oficial de quarta-feira (16), veio após entidades de juristas evangélicos e teólogos alertarem para o risco de o Estado interferir em questões de fé.',
+    content:
+      'O chamado PL da Bíblia não virou lei. O vice-presidente Geraldo Alckmin, no exercício da Presidência da República, vetou integralmente o Projeto de Lei 4.606/2019, que proibia alterações, adaptações e edições nos textos da Bíblia Sagrada. O veto foi publicado no Diário Oficial da União na quarta-feira, dia 16, com a justificativa de inconstitucionalidade e contrariedade ao interesse público.\n\nDe autoria do deputado Pastor Sargento Isidório (Avante-BA), o projeto havia sido aprovado pelo Senado em 2 de dezembro. Antes do veto, a Associação Nacional de Juristas Evangélicos (Anajure) e o Instituto Brasileiro de Direito e Religião (IBDR) recomendaram a rejeição integral, por entenderem que a proposta poderia comprometer a autonomia das igrejas e o trabalho de tradução das Escrituras. O teólogo Gutierres Fernandes Siqueira resumiu a posição: cabe à Igreja, e não ao Estado, preservar o texto bíblico.\n\nNa mensagem ao Congresso, o governo afirmou que vedar de forma ampla alterações nos textos enseja indevida interferência estatal em questões religiosas, em prejuízo da liberdade e da diversidade religiosa. O veto, registrado como VET 63/2026, ainda será apreciado em sessão conjunta: para derrubá-lo, serão necessários pelo menos 257 votos de deputados e 41 de senadores, e ainda não há data definida para a votação.',
+    source_url: null,
+    source_name: 'Guiame',
+    published_at: '2026-12-18T11:00:00.000Z',
+    created_at: '2026-12-18T11:00:00.000Z',
+  },
+  {
+    id: 'fernandinho-dia-da-biblia-praia-do-forte-mata-sao-joao',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Fernandinho canta hoje em Praia do Forte na primeira celebração do Dia da Bíblia de Mata de São João',
+    summary:
+      'Mata de São João (BA) celebra pela primeira vez o Dia da Bíblia nesta quinta-feira (18), a partir das 20h, com show do cantor Fernandinho no Centro de Treinamento de Praia do Forte. A noite promete reunir moradores, famílias e visitantes em louvor e adoração.',
+    content:
+      'Praia do Forte, em Mata de São João, no litoral baiano, vive uma noite especial nesta quinta-feira, dia 18. A partir das 20h, o Centro de Treinamento recebe a primeira celebração do Dia da Bíblia do município, com um grande show do cantor Fernandinho, um dos nomes mais conhecidos da música cristã no Brasil.\n\nA iniciativa é da Prefeitura, por meio da Secretaria Municipal de Cultura e Esportes. Para a secretária Manuela Rates, trazer o Dia da Bíblia para Praia do Forte, com um artista tão representativo, é uma forma de honrar a fé do povo e fortalecer os momentos de união e espiritualidade na cidade.\n\nNo repertório do cantor estão canções que marcaram gerações de igrejas, como “Uma Nova História”, “Pra Sempre”, “Yeshua”, “Galileu” e “Nada Além do Sangue”. Segundo a secretaria, esta primeira edição abre espaço para que a celebração passe a fazer parte do calendário oficial da cidade.',
+    source_url: null,
+    source_name: 'Prefeitura de Mata de São João',
+    published_at: '2026-12-18T11:00:00.000Z',
+    created_at: '2026-12-18T11:00:00.000Z',
+  },
+  {
+    id: 'jovens-cristaos-canticos-natal-seguidos-yangon-mianmar',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Jovens cristãos são seguidos ao sair para cantar cânticos de Natal em Yangon, em Mianmar',
+    summary:
+      'Um grupo de jovens cristãos que saiu para cantar cânticos de Natal em Yangon, maior cidade de Mianmar, foi seguido por um veículo sem identificação na noite de 14 de dezembro e precisou cancelar a atividade e se abrigar na casa de um amigo, segundo a organização CSW.',
+    content:
+      'A noite de cânticos de Natal terminou em fuga em Yangon, em Mianmar. Segundo a Christian Solidarity Worldwide (CSW), pouco depois das 20h30 de 14 de dezembro, jovens cristãos saíram de caminhonete, com violões, do bairro de Than Lan para cantar canções natalinas. No caminho, o motorista percebeu um veículo civil sem identificação seguindo o grupo de perto, acompanhando cada mudança de velocidade.\n\nReconhecendo o veículo como de equipes de recrutamento militar forçado, os jovens desistiram de cantar, fizeram desvios por várias ruas e telefonaram para um amigo cristão, que abriu o portão de casa para abrigá-los no distrito de Insein. Segundo um amigo do grupo, desde então eles têm medo de sair novamente para os cânticos.\n\nA CSW afirma que sequestros e detenções de jovens aumentaram em Yangon antes de uma nova convocação militar prevista para cerca de 20 de dezembro, e que igrejas e grupos de jovens em todo o país estão reduzindo encontros de Natal, cultos noturnos e cânticos públicos por medo. O presidente fundador da entidade, Mervyn Thomas, disse ser profundamente preocupante que jovens cristãos não possam nem se reunir para cantar no Natal, e pediu solidariedade internacional aos fiéis de Mianmar.',
+    source_url: null,
+    source_name: 'Christian Solidarity Worldwide',
+    published_at: '2026-12-18T11:00:00.000Z',
+    created_at: '2026-12-18T11:00:00.000Z',
+  },
+  {
+    id: 'corais-evangelicos-natal-conquista-de-luz-vitoria-da-conquista',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Corais evangélicos de quatro igrejas abrem o fim de semana do Natal Conquista de Luz nesta sexta',
+    summary:
+      'O Encontro de Corais Evangélicos abre nesta sexta-feira (18) a programação do Natal Conquista de Luz, em Vitória da Conquista (BA), na Praça Tancredo Neves. Grupos de quatro igrejas se apresentam a partir das 19h e encerram juntos, às 22h, cantando “Aleluia”, de Händel.',
+    content:
+      'Vitória da Conquista, na Bahia, recebe nesta sexta-feira, dia 18, uma noite de música e fé na Praça Tancredo Neves. O Encontro de Corais Evangélicos abre o fim de semana do Natal Conquista de Luz 2026, programação gratuita que segue até domingo (20) com corais, ternos de Reis e artistas da região.\n\nParticipam grupos de quatro igrejas: os corais Rede e Centenário, da Igreja Batista Memorial do Centenário; o Coral Oásis de Louvor, da Igreja Batista Boa Vista; o coral da Primeira Igreja Batista Bíblica; e o Coral Louvor em Canto, da Igreja Evangélica Adonai. A recepção dos coristas começa às 18h30, a abertura é às 19h, e as cantoras Samara Andrade e Débora Vasconcelos se alternam com os grupos, cada um apresentando cinco músicas.\n\nO ponto alto da noite está marcado para as 22h, quando todos os corais se reúnem para interpretar juntos o “Aleluia”, de Georg Friedrich Händel. No sábado e no domingo, a programação continua com os ternos de Reis e bandas locais — um Natal que, em Conquista, também se celebra com a voz das igrejas da cidade.',
+    source_url: null,
+    source_name: 'Recôncavo Bahia',
+    published_at: '2026-12-18T11:00:00.000Z',
+    created_at: '2026-12-18T11:00:00.000Z',
+  },
+  {
     id: 'voz-meryl-streep-aslan-trailer-narnia-divide-cristaos',
     church_id: '',
     church_name: 'Reino360',
