@@ -1,6 +1,6 @@
 'use client';
 
-import { getVersiculoDoDia } from '../lib/versiculo-do-dia';
+import { getVersiculoDoDia, getVersiculoDoDiaEn } from '../lib/versiculo-do-dia';
 import { useLang } from '../lib/i18n';
 
 // Versículo do dia, calculado no navegador a partir da data do visitante:
@@ -10,7 +10,9 @@ import { useLang } from '../lib/i18n';
 export default function VersiculoDoDia() {
   const { lang, t } = useLang();
   const hoje = new Date();
-  const versiculo = getVersiculoDoDia(hoje);
+  // Divisão por idioma (2026-12-18): no modo EN, o mesmo versículo do
+  // dia aparece em inglês; em PT, exatamente como sempre foi.
+  const versiculo = lang === 'en' ? getVersiculoDoDiaEn(hoje) : getVersiculoDoDia(hoje);
   const dataFormatada = hoje.toLocaleDateString(lang === 'en' ? 'en-US' : 'pt-BR', {
     day: 'numeric',
     month: 'long',

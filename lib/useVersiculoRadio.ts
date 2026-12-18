@@ -5,6 +5,7 @@ import type { RefObject } from 'react';
 import {
   ANUNCIO_RADIO_URL,
   RADIO_MUSICAS,
+  RADIO_MUSICAS_EN,
   VERSICULOS_RADIO_URLS,
 } from './media';
 import type { MusicaRadio } from './media';
@@ -26,9 +27,17 @@ import type { MusicaRadio } from './media';
 // Agora o player é criado e comandado pela API OFICIAL do YouTube
 // (YT.Player), que entrega o fim de cada música de forma confiável,
 // e um vigia confere a posição do player a cada 15s como reforço.
+//
+// MODO EN (divisão por idioma, 2026-12-18): com a opção `en`, a fila
+// é RADIO_MUSICAS_EN (só louvores em inglês) e os intervalos NÃO
+// disparam — anúncio e versículos são vídeos em português, então no
+// site americano as músicas tocam em sequência contínua. No PT, a
+// escala acima segue exatamente como sempre foi.
 
-function embaralharMusicas(): MusicaRadio[] {
-  const fila = [...RADIO_MUSICAS];
+// Fila conforme o idioma ativo (divisão de 2026-12-18): EN usa só
+// louvores em inglês (RADIO_MUSICAS_EN); PT usa a fila de sempre.
+function embaralharMusicas(en: boolean): MusicaRadio[] {
+  const fila = [...(en ? RADIO_MUSICAS_EN : RADIO_MUSICAS)];
   for (let i = fila.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [fila[i], fila[j]] = [fila[j], fila[i]];
@@ -69,9 +78,15 @@ export function useVersiculoRadio(options: {
   // Quando false, a fila não cria o player (ex.: /radio exibindo o
   // vídeo de louvor configurado por uma igreja). Padrão: true.
   filaAtiva?: boolean;
+  // Idioma ativo EN: fila de louvores em inglês e SEM intervalos —
+  // o anúncio e os versículos da rádio são vídeos em português do
+  // Waldir, então no site americano as músicas tocam em sequência
+  // contínua (decisão dele em 2026-12-18). Padrão: false (PT).
+  en?: boolean;
 }) {
   const { mountRef, somLigado, onSomDesligado } = options;
   const filaAtiva = options.filaAtiva !== false;
+  const en = options.en === true;
   const [versiculoAtivo, setVersiculoAtivo] = useState(false);
   const [versiculoUrl, setVersiculoUrl] = useState(VERSICULOS_RADIO_URLS[0]);
   const versiculoRef = useRef<HTMLVideoElement>(null);
@@ -90,6 +105,8 @@ export function useVersiculoRadio(options: {
   somLigadoRef.current = somLigado;
   const onSomDesligadoRef = useRef(onSomDesligado);
   onSomDesligadoRef.current = onSomDesligado;
+  const enRef = useRef(en);
+  enRef.current = en;
 
   const limparTimer = useCallback(() => {
     if (timerRef.current !== null) {
@@ -101,7 +118,7 @@ export function useVersiculoRadio(options: {
   const proximaMusica = useCallback((): MusicaRadio => {
     posRef.current += 1;
     if (posRef.current >= filaRef.current.length) {
-      filaRef.current = embaralharMusicas();
+      filaRef.current = embaralharMusicas(enRef.current);
       posRef.current = 0;
     }
     return filaRef.current[posRef.current];
@@ -160,7 +177,9 @@ export function useVersiculoRadio(options: {
     if (ativoRef.current) return;
     limparTimer();
     musicasRef.current += 1;
-    if (musicasRef.current >= 2 || tocandoRef.current >= 900) {
+    // No modo EN não há intervalos (anúncio e versículos são vídeos
+    // em português): a fila segue direto para a próxima música.
+    if (!enRef.current && (musicasRef.current >= 2 || tocandoRef.current >= 900)) {
       dispararIntervalo();
     } else {
       carregar(proximaMusica());
@@ -185,7 +204,7 @@ export function useVersiculoRadio(options: {
     const mount = mountRef.current;
     if (!mount) return;
     let cancelado = false;
-    filaRef.current = embaralharMusicas();
+    filaRef.current = embaralharMusicas(en);
     posRef.current = 0;
     musicasRef.current = 0;
     tocandoRef.current = 0;
@@ -229,7 +248,14 @@ export function useVersiculoRadio(options: {
       playerRef.current = null;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [filaAtiva]);
+  }, [filaAtiva, en]);
+
+  // Troca para EN no meio de um intervalo em português: encerra o
+  // intervalo na hora, para nenhum vídeo em português tocar no modo
+  // EN; a fila em inglês segue em sequência contínua.
+  useEffect(() => {
+    if (en && ativoRef.current) aoTerminarVersiculo();
+  }, [en, aoTerminarVersiculo]);
 
   // Vigia: a cada 15s confere a posição real do player — acumula o
   // tempo de louvor tocando e avança se a música já passou do fim,

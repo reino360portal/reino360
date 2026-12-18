@@ -195,6 +195,194 @@ export const VERSICULOS_DO_DIA: VersiculoDoDia[] = [
   },
 ];
 
+// ---------- Verse of the Day (English) ----------
+// Os MESMOS 31 versículos, na mesma ordem, em tradução fiel estilo
+// WEB/KJV, com a referência no formato em inglês. Divisão de conteúdo
+// por idioma (pedido do Waldir em 2026-12-18): no modo EN o site
+// americano (Kingdom 360) mostra o versículo em inglês; em PT, nada
+// muda. A lista PT acima continua sendo a fonte do push diário.
+export const VERSICULOS_DO_DIA_EN: VersiculoDoDia[] = [
+  {
+    palavra: 'Hope',
+    texto:
+      'For I know the thoughts that I think toward you, says the LORD, thoughts of peace, and not of evil, to give you hope and a future.',
+    referencia: 'Jeremiah 29:11',
+  },
+  {
+    palavra: 'Strength',
+    texto: 'I can do all things through Christ, who strengthens me.',
+    referencia: 'Philippians 4:13',
+  },
+  {
+    palavra: 'Provision',
+    texto: 'The LORD is my shepherd; I shall lack nothing.',
+    referencia: 'Psalm 23:1',
+  },
+  {
+    palavra: 'Courage',
+    texto:
+      "Don't be afraid, for I am with you. Don't be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    referencia: 'Isaiah 41:10',
+  },
+  {
+    palavra: 'Protection',
+    texto:
+      'He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of the LORD, "He is my refuge and my fortress; my God, in whom I trust."',
+    referencia: 'Psalm 91:1-2',
+  },
+  {
+    palavra: 'Purpose',
+    texto:
+      'We know that all things work together for good for those who love God, to those who are called according to his purpose.',
+    referencia: 'Romans 8:28',
+  },
+  {
+    palavra: 'Encouragement',
+    texto:
+      "Haven't I commanded you? Be strong and courageous. Don't be afraid. Don't be dismayed, for the LORD your God is with you wherever you go.",
+    referencia: 'Joshua 1:9',
+  },
+  {
+    palavra: 'Rest',
+    texto:
+      'Come to me, all you who labor and are heavily burdened, and I will give you rest.',
+    referencia: 'Matthew 11:28',
+  },
+  {
+    palavra: 'Fulfillment',
+    texto:
+      'Also delight yourself in the LORD, and he will give you the desires of your heart.',
+    referencia: 'Psalm 37:4',
+  },
+  {
+    palavra: 'Direction',
+    texto:
+      "Trust in the LORD with all your heart, and don't lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    referencia: 'Proverbs 3:5-6',
+  },
+  {
+    palavra: 'Renewal',
+    texto:
+      'But those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.',
+    referencia: 'Isaiah 40:31',
+  },
+  {
+    palavra: 'Supply',
+    texto:
+      'My God will supply every need of yours according to his riches in glory in Christ Jesus.',
+    referencia: 'Philippians 4:19',
+  },
+  {
+    palavra: 'Refuge',
+    texto: 'God is our refuge and strength, a very present help in trouble.',
+    referencia: 'Psalm 46:1',
+  },
+  {
+    palavra: 'Peace',
+    texto:
+      "Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don't let your heart be troubled, neither let it be fearful.",
+    referencia: 'John 14:27',
+  },
+  {
+    palavra: 'Answer',
+    texto:
+      "Call to me, and I will answer you, and will show you great and difficult things, which you don't know.",
+    referencia: 'Jeremiah 33:3',
+  },
+  {
+    palavra: 'Wisdom',
+    texto:
+      'But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him.',
+    referencia: 'James 1:5',
+  },
+  {
+    palavra: 'Light',
+    texto:
+      'The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?',
+    referencia: 'Psalm 27:1',
+  },
+  {
+    palavra: 'Healing',
+    texto:
+      'But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.',
+    referencia: 'Isaiah 53:5',
+  },
+  {
+    palavra: 'Joy',
+    texto:
+      'Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit.',
+    referencia: 'Romans 15:13',
+  },
+  {
+    palavra: 'Deliverance',
+    texto:
+      'The righteous cry, and the LORD hears, and delivers them out of all their troubles.',
+    referencia: 'Psalm 34:17',
+  },
+  {
+    palavra: 'Priority',
+    texto:
+      "But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.",
+    referencia: 'Matthew 6:33',
+  },
+  {
+    palavra: 'New life',
+    texto:
+      'Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.',
+    referencia: '2 Corinthians 5:17',
+  },
+  {
+    palavra: 'Guidance',
+    texto: 'Your word is a lamp to my feet, and a light for my path.',
+    referencia: 'Psalm 119:105',
+  },
+  {
+    palavra: 'Faithfulness',
+    texto: 'I will never leave you, nor forsake you.',
+    referencia: 'Hebrews 13:5',
+  },
+  {
+    palavra: 'Support',
+    texto:
+      'Cast your burden on the LORD, and he will sustain you. He will never allow the righteous to be moved.',
+    referencia: 'Psalm 55:22',
+  },
+  {
+    palavra: 'Abundance',
+    texto: 'I came that they may have life, and may have it abundantly.',
+    referencia: 'John 10:10',
+  },
+  {
+    palavra: 'Presence',
+    texto:
+      'When you pass through the waters, I will be with you; and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.',
+    referencia: 'Isaiah 43:2',
+  },
+  {
+    palavra: 'Comfort',
+    texto:
+      'For his anger is but for a moment. His favor is for a lifetime. Weeping may stay for the night, but joy comes in the morning.',
+    referencia: 'Psalm 30:5',
+  },
+  {
+    palavra: 'Victory',
+    texto:
+      "Be strong and courageous. Don't be afraid or scared of them; for the LORD your God himself is who goes with you. He will not fail you nor forsake you.",
+    referencia: 'Deuteronomy 31:6',
+  },
+  {
+    palavra: 'Guarding',
+    texto:
+      'The LORD will keep you from all evil. He will keep your soul. The LORD will keep your going out and your coming in, from this time forth, and forevermore.',
+    referencia: 'Psalm 121:7-8',
+  },
+  {
+    palavra: 'Care',
+    texto: 'Casting all your worries on him, because he cares for you.',
+    referencia: '1 Peter 5:7',
+  },
+];
+
 // Dia do ano (1 a 366) da data informada, no fuso horário do visitante.
 export function diaDoAno(data: Date): number {
   const inicio = new Date(data.getFullYear(), 0, 0);
@@ -207,4 +395,11 @@ export function diaDoAno(data: Date): number {
 export function getVersiculoDoDia(data: Date = new Date()): VersiculoDoDia {
   const indice = diaDoAno(data) % VERSICULOS_DO_DIA.length;
   return VERSICULOS_DO_DIA[indice];
+}
+
+// O versículo do dia em inglês: o MESMO versículo do dia (mesmo
+// índice), com texto e referência em inglês.
+export function getVersiculoDoDiaEn(data: Date = new Date()): VersiculoDoDia {
+  const indice = diaDoAno(data) % VERSICULOS_DO_DIA_EN.length;
+  return VERSICULOS_DO_DIA_EN[indice];
 }

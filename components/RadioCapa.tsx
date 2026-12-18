@@ -39,6 +39,8 @@ export default function RadioCapa() {
       ouvindoRef.current = false;
       setOuvindo(false);
     },
+    // Modo EN: fila em inglês e sem intervalos em português.
+    en,
   });
 
   function ligarSom() {

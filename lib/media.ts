@@ -322,6 +322,49 @@ export const RADIO_MUSICAS: MusicaRadio[] = [
   { id: '3tSz1I1XogE', titulo: 'Mi Universo', artista: 'Jesús Adrián Romero', duracao_seg: 254, bloco: 'espanhol' },
 ];
 
+// ---------- Fila de louvores em inglês (modo EN) ----------
+// Divisão de conteúdo por idioma (pedido do Waldir em 2026-12-18):
+// quando o idioma ativo é EN (site americano Kingdom 360), a rádio
+// toca ESTA fila, só de louvores em inglês, em sequência contínua —
+// SEM os intervalos em português (anúncio e versículos gravados por
+// ele), que ficam só no modo PT. As 12 primeiras reaproveitam músicas
+// já verificadas da fila PT (as versões em inglês da favorita dele e o
+// bloco internacional); as demais foram verificadas em 2026-12-18 via
+// yt-dlp: playable_in_embed=true, 180–600s, canais oficiais/grandes.
+// Lista de pesquisa em ~/workspace/radio-musicas/musicas-en.json.
+export const RADIO_MUSICAS_EN: MusicaRadio[] = [
+  { id: '5m76kPWAEkQ', titulo: 'When Jesus Sat at Our Table (instrumental)', artista: 'Budd Synth', duracao_seg: 218, bloco: 'favorita' },
+  { id: 'Oi_-N6DB5L8', titulo: 'When Jesus Sat at Our Table', artista: 'Michael Bennett & Family', duracao_seg: 353, bloco: 'favorita' },
+  { id: 'nQWFzMvCfLE', titulo: 'What a Beautiful Name', artista: 'Hillsong Worship', duracao_seg: 343, bloco: 'worship' },
+  { id: 'lKw6uqtGFfo', titulo: 'Who You Say I Am', artista: 'Hillsong Worship', duracao_seg: 335, bloco: 'worship' },
+  { id: 'dQl4izxPeNU', titulo: 'King of Kings', artista: 'Hillsong Worship', duracao_seg: 290, bloco: 'worship' },
+  { id: 'OP-00EwLdiU', titulo: 'Oceans (Where Feet May Fail)', artista: 'Hillsong UNITED', duracao_seg: 577, bloco: 'worship' },
+  { id: 'zmNc0L7Ac5c', titulo: 'Another in the Fire', artista: 'Hillsong UNITED', duracao_seg: 503, bloco: 'worship' },
+  { id: 'KwX1f2gYKZ4', titulo: 'Graves Into Gardens', artista: 'Elevation Worship', duracao_seg: 453, bloco: 'worship' },
+  { id: 'rYQ5yXCc_CA', titulo: 'O Come to the Altar', artista: 'Elevation Worship', duracao_seg: 354, bloco: 'worship' },
+  { id: 'mC-zw0zCCtg', titulo: 'Jireh', artista: 'Elevation Worship & Maverick City Music', duracao_seg: 599, bloco: 'worship' },
+  { id: '0TrVCZF-4pI', titulo: 'Man of Your Word', artista: 'Maverick City Music', duracao_seg: 546, bloco: 'worship' },
+  { id: 'XtwIT8JjddM', titulo: '10,000 Reasons (Bless the Lord)', artista: 'Matt Redman', duracao_seg: 261, bloco: 'worship' },
+  { id: 'KBD18rsVJHk', titulo: 'How Great Is Our God', artista: 'Chris Tomlin', duracao_seg: 305, bloco: 'worship' },
+  { id: 'Y-4NFvI5U9w', titulo: 'Amazing Grace (My Chains Are Gone)', artista: 'Chris Tomlin', duracao_seg: 269, bloco: 'worship' },
+  { id: 'CqybaIesbuA', titulo: 'Good Good Father', artista: 'Chris Tomlin', duracao_seg: 297, bloco: 'worship' },
+  { id: 'NJpt1hSYf2o', titulo: 'Our God', artista: 'Chris Tomlin', duracao_seg: 327, bloco: 'worship' },
+  { id: '9sE5kEnitqE', titulo: 'Goodness of God', artista: 'CeCe Winans', duracao_seg: 296, bloco: 'gospel' },
+  { id: 'fd24fpsF1Qw', titulo: 'Believe For It', artista: 'CeCe Winans', duracao_seg: 501, bloco: 'gospel' },
+  { id: 'Z0QG3rhbIO4', titulo: 'Alabaster Box', artista: 'CeCe Winans', duracao_seg: 333, bloco: 'gospel' },
+  { id: 'ZPHXL8Poku0', titulo: 'Never Lost', artista: 'CeCe Winans', duracao_seg: 251, bloco: 'gospel' },
+  { id: 'YUQQukbJr_s', titulo: 'Tomorrow', artista: 'The Winans', duracao_seg: 250, bloco: 'gospel' },
+  { id: 'nFQD11pp4Dw', titulo: 'Ain\'t No Need to Worry', artista: 'The Winans', duracao_seg: 345, bloco: 'gospel' },
+  { id: 'sIaT8Jl2zpI', titulo: 'You Say', artista: 'Lauren Daigle', duracao_seg: 271, bloco: 'worship' },
+  { id: '3rT8Re1EIQc', titulo: 'Who Am I', artista: 'Casting Crowns', duracao_seg: 334, bloco: 'worship' },
+  { id: 'SE_M9noEhNE', titulo: 'Waymaker', artista: 'Michael W. Smith', duracao_seg: 439, bloco: 'worship' },
+  { id: 'zbvvVwQcbus', titulo: 'Above All', artista: 'Michael W. Smith', duracao_seg: 277, bloco: 'worship' },
+  { id: 'u-1fwZtKJSM', titulo: 'Living Hope', artista: 'Phil Wickham', duracao_seg: 331, bloco: 'worship' },
+  { id: 'f8TkUMJtK5k', titulo: 'No Longer Slaves', artista: 'Bethel Music', duracao_seg: 369, bloco: 'worship' },
+  { id: 'QnC7z03QkEM', titulo: 'The Blessing', artista: 'Kari Jobe & Cody Carnes', duracao_seg: 465, bloco: 'worship' },
+  { id: 'N_lrrq_opng', titulo: 'I Can Only Imagine', artista: 'MercyMe', duracao_seg: 247, bloco: 'worship' },
+];
+
 
 // Opções de reprodução do embed do YouTube. Navegadores bloqueiam
 // autoplay COM som; autoplay mudo é permitido. O loop exige o parâmetro

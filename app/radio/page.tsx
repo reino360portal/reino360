@@ -26,7 +26,7 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
   const [audios, setAudios] = useState<MediaItem[]>([]);
   const [churchName, setChurchName] = useState('');
   const [comSom, setComSom] = useState(false);
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const comSomRef = useRef(false);
   const playerRef = useRef<HTMLIFrameElement>(null);
   const mountRef = useRef<HTMLDivElement>(null);
@@ -135,6 +135,8 @@ export default function RadioPage({ searchParams }: { searchParams?: { igreja?: 
     mountRef,
     somLigado: () => comSomRef.current,
     filaAtiva: isDefaultYoutube,
+    // Modo EN: fila em inglês e sem intervalos em português.
+    en: lang === 'en',
   });
   // Player principal da rádio (topo da página): quando NÃO há
   // transmissão ao vivo de uma igreja, a rádio do portal fica NO AR
