@@ -8,6 +8,7 @@ import {
   RADIO_MUSICAS,
   RADIO_MUSICAS_EN,
   VERSICULOS_RADIO_URLS,
+  VERSICULOS_RADIO_URLS_EN,
 } from './media';
 import type { MusicaRadio } from './media';
 
@@ -30,11 +31,11 @@ import type { MusicaRadio } from './media';
 // e um vigia confere a posição do player a cada 15s como reforço.
 //
 // MODO EN (divisão por idioma, 2026-12-18): com a opção `en`, a fila
-// é RADIO_MUSICAS_EN (só louvores em inglês) e o intervalo é SEMPRE
-// o anúncio em inglês do Kingdom 360 (ANUNCIO_RADIO_URL_EN, vídeo que
-// o Waldir gerou e mandou colocar no site americano) — os versículos
-// em português NÃO tocam no modo EN. No PT, a escala acima segue
-// exatamente como sempre foi.
+// é RADIO_MUSICAS_EN (só louvores em inglês) e os intervalos seguem
+// a mesma escala, mas com o anúncio em inglês do Kingdom 360
+// (ANUNCIO_RADIO_URL_EN) e os versículos em inglês
+// (VERSICULOS_RADIO_URLS_EN) — os vídeos em português NÃO tocam no
+// modo EN. No PT, a escala acima segue exatamente como sempre foi.
 
 // Fila conforme o idioma ativo (divisão de 2026-12-18): EN usa só
 // louvores em inglês (RADIO_MUSICAS_EN); PT usa a fila de sempre.
@@ -152,14 +153,26 @@ export function useVersiculoRadio(options: {
   // Intervalo na escala do Waldir: anúncio, versículo, versículo,
   // anúncio, versículo, versículo... (a cada 3 intervalos, o 1º é o
   // anúncio e os outros dois são versículos, rodando a lista).
-  // No modo EN, o intervalo é sempre o anúncio em inglês.
+  // O modo EN segue a mesma escala, com o anúncio e os versículos
+  // em inglês (VERSICULOS_RADIO_URLS_EN).
   const dispararIntervalo = useCallback(() => {
     musicasRef.current = 0;
     tocandoRef.current = 0;
     if (enRef.current) {
+      const vezDoAnuncioEn = intervaloRef.current % 3 === 0;
       intervaloRef.current += 1;
+      let urlEn: string;
+      if (vezDoAnuncioEn) {
+        urlEn = ANUNCIO_RADIO_URL_EN;
+      } else {
+        urlEn =
+          VERSICULOS_RADIO_URLS_EN[
+            versiculoIdxRef.current % VERSICULOS_RADIO_URLS_EN.length
+          ];
+        versiculoIdxRef.current += 1;
+      }
       ativoRef.current = true;
-      setVersiculoUrl(ANUNCIO_RADIO_URL_EN);
+      setVersiculoUrl(urlEn);
       setVersiculoAtivo(true);
       return;
     }
