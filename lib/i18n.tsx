@@ -549,7 +549,7 @@ const EN: Record<string, string> = {
   'radio.blocoSpotify': 'Worship on Spotify',
   'radio.indisponivel': 'Video unavailable right now.',
   'radio.tocandoAgora': 'Worship playing now',
-  'radio.pausaNota': '✨ Every two songs, the radio takes a short break with a message from Kingdom 360.',
+  'radio.pausaNota': '✨ Every four songs, the radio takes a short break with a message from Kingdom 360.',
   'radio.quandoIgreja': 'When a church is broadcasting live, its broadcast appears in this space.',
   'radio.titulo': 'Reino360 Radio',
   'radio.intro': 'Worship, devotionals and programs, live and recorded, right here on the portal.',
