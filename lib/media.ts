@@ -176,6 +176,7 @@ export const VERSICULOS_RADIO_URLS: string[] = [
   '/versiculos/versiculo-06.mp4',
   '/versiculos/versiculo-07.mp4',
   '/versiculos/versiculo-08.mp4',
+  '/versiculos/versiculo-09.mp4',
 ];
 // Versículos em inglês da rádio americana (o primeiro, Isaías 40:31,
 // foi gerado pelo Waldir e conferido palavra por palavra em
