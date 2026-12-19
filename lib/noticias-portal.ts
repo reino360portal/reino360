@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'eli-soares-meu-salvador-kesia-clipe-de-natal-com-filhos',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Eli Soares lança “Meu Salvador” com Késia e reúne os filhos em clipe de Natal',
+    summary:
+      'O cantor Eli Soares lançou nesta semana a canção “Meu Salvador”, em parceria com Késia, como presente de Natal aos fãs. O clipe tem um toque especial: os filhos do cantor participam da gravação, em um registro de família e adoração.',
+    content:
+      'O Natal ganhou trilha nova na voz de Eli Soares. O cantor lançou a canção “Meu Salvador”, em parceria com a cantora Késia, como um presente de fim de ano para o público que acompanha o seu ministério.\n\nO clipe chama atenção pelo clima familiar: os filhos de Eli Soares participam do vídeo, em cenas que misturam a celebração do nascimento de Jesus com a vida real de uma família cristã. A proposta é lembrar, de forma simples e afetuosa, o motivo da festa: o Salvador que nasceu.\n\nEli Soares é um dos nomes mais queridos da música gospel brasileira, conhecido por canções de adoração que fazem parte do repertório de igrejas em todo o país. O lançamento já está disponível nas plataformas digitais.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-19T11:00:00.000Z',
+    created_at: '2026-12-19T11:00:00.000Z',
+  },
+  {
+    id: 'paquistao-absolve-cristao-ishtiaq-saleem-falsa-blasfemia',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Paquistão absolve cristão após quatro anos preso por falsa acusação de blasfêmia',
+    summary:
+      'Um tribunal de Islamabad absolveu o cristão Ishtiaq Saleem, que passou quatro anos preso acusado de blasfêmia por uma publicação em rede social. A Justiça reconheceu que não havia provas contra ele.',
+    content:
+      'Depois de quatro anos atrás das grades, o cristão paquistanês Ishtiaq Saleem foi absolvido pela Justiça do seu país. Um tribunal de Islamabad decidiu, no dia 17, que não existiam provas que sustentassem a acusação de blasfêmia feita contra ele por causa de uma publicação em rede social.\n\nSaleem havia sido preso em meio a um dos temas mais sensíveis do Paquistão: as leis de blasfêmia, frequentemente usadas em disputas pessoais e que atingem de forma desproporcional as minorias religiosas, entre elas os cristãos, que são cerca de 1,3% da população do país.\n\nOrganizações de defesa da liberdade religiosa acompanham casos como o de Saleem há anos e pedem o fim do uso abusivo dessas leis. A absolvição foi recebida como vitória pela comunidade cristã local, que segue pedindo oração e proteção para os fiéis que vivem sob pressão no país.',
+    source_url: null,
+    source_name: 'Christian Post',
+    published_at: '2026-12-19T11:00:00.000Z',
+    created_at: '2026-12-19T11:00:00.000Z',
+  },
+  {
+    id: 'dante-gebel-30-anos-superclasico-de-la-juventud-velez',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Dante Gebel volta ao estádio Vélez para celebrar 30 anos do Superclásico de la Juventud',
+    summary:
+      'O evangelista argentino Dante Gebel anunciou o retorno ao estádio José Amalfitani, do Vélez Sarsfield, em Buenos Aires, para celebrar os 30 anos do Superclásico de la Juventud, evento que marcou gerações de jovens cristãos na América Latina.',
+    content:
+      'Um dos eventos evangelísticos mais lembrados da América Latina vai voltar ao seu palco histórico. O evangelista Dante Gebel anunciou uma edição especial do Superclásico de la Juventud no estádio José Amalfitani, do Vélez Sarsfield, em Buenos Aires, para celebrar os 30 anos do encontro.\n\nO Superclásico nasceu nos anos 1990 e ficou conhecido por lotar estádios com jovens de toda a Argentina e de países vizinhos, em noites de música, teatro e pregação que marcaram uma geração inteira de evangélicos latino-americanos.\n\nGebel, que hoje lidera a River Church na Califórnia, nos Estados Unidos, construiu sua trajetória a partir desses encontros de massa. A edição comemorativa promete reunir antigos participantes e uma nova geração para reviver a história do evento.',
+    source_url: null,
+    source_name: 'La Corriente',
+    published_at: '2026-12-19T11:00:00.000Z',
+    created_at: '2026-12-19T11:00:00.000Z',
+  },
+  {
+    id: 'celebra-niteroi-gospel-praia-de-icarai-rose-nascimento-morada-theo-rubia',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Celebra Niterói leva o gospel à Praia de Icaraí no dia 30 com Rose Nascimento, Morada e Theo Rubia',
+    summary:
+      'Niterói (RJ) fecha o ano com uma grande noite gospel: o Celebra Niterói acontece no dia 30 de dezembro, na Praia de Icaraí, com shows de Rose Nascimento, da banda Morada e de Theo Rubia, em evento gratuito promovido pela Prefeitura.',
+    content:
+      'A Praia de Icaraí, em Niterói, vai terminar o ano em adoração. No dia 30 de dezembro, o Celebra Niterói reúne três gerações da música gospel em um só palco: a veterana Rose Nascimento, a banda Morada e o cantor Theo Rubia, em evento gratuito promovido pela Prefeitura.\n\nRose Nascimento é uma das vozes mais tradicionais do gospel pentecostal brasileiro. A Morada, conhecida por canções como “És Tudo pra Mim”, arrasta multidões de jovens por onde passa, e Theo Rubia vem se firmando como um dos nomes em ascensão da nova geração.\n\nA proposta do evento é celebrar a virada do ano em família, com música e mensagem de fé em um dos cartões-postais da cidade. A organização recomenda chegar cedo para garantir um bom lugar na areia de Icaraí.',
+    source_url: null,
+    source_name: 'Prefeitura de Niterói',
+    published_at: '2026-12-19T11:00:00.000Z',
+    created_at: '2026-12-19T11:00:00.000Z',
+  },
+  {
     id: 'governo-veta-pl-biblia-juristas-cristaos-alertaram',
     church_id: '',
     church_name: 'Reino360',
