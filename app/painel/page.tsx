@@ -193,26 +193,58 @@ export default function PainelPage() {
     const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
     grad.addColorStop(0, '#0b2a6b'); grad.addColorStop(0.55, '#1450b4'); grad.addColorStop(1, '#3a7bd5');
     ctx.fillStyle = grad; ctx.fillRect(0, 0, 1080, 1080);
-    const cores = ['#ffc61a', '#ffffff', '#7ee0ff'];
-    for (let i = 0; i < 70; i++) {
-      ctx.fillStyle = cores[i % 3];
-      ctx.globalAlpha = 0.5 + ((i * 37) % 50) / 100;
-      ctx.beginPath();
-      ctx.arc((i * 173) % 1080, (i * 269) % 1080, 4 + (i % 4) * 3, 0, Math.PI * 2);
-      ctx.fill();
+    const cores = ['#ffc61a', '#ffffff', '#7ee0ff', '#ff6b9d', '#ffd166'];
+    for (let i = 0; i < 90; i++) {
+      ctx.fillStyle = cores[i % cores.length];
+      ctx.globalAlpha = 0.45 + ((i * 37) % 50) / 100;
+      const x = (i * 173) % 1080, y = (i * 269) % 1080;
+      if (i % 3 === 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(i); ctx.fillRect(-12, -4, 24, 8); ctx.restore(); }
+      else { ctx.beginPath(); ctx.arc(x, y, 4 + (i % 4) * 3, 0, Math.PI * 2); ctx.fill(); }
     }
     ctx.globalAlpha = 1;
+    // varal de bandeirinhas no topo
+    ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(30, 46);
+    ctx.quadraticCurveTo(540, 156, 1050, 46); ctx.stroke();
+    for (let i = 0; i < 9; i++) {
+      const t0 = (i + 0.5) / 9;
+      const x = (1 - t0) * (1 - t0) * 30 + 2 * (1 - t0) * t0 * 540 + t0 * t0 * 1050;
+      const y = (1 - t0) * (1 - t0) * 46 + 2 * (1 - t0) * t0 * 156 + t0 * t0 * 46;
+      ctx.fillStyle = cores[i % cores.length];
+      ctx.beginPath(); ctx.moveTo(x - 34, y); ctx.lineTo(x + 34, y); ctx.lineTo(x, y + 58); ctx.closePath(); ctx.fill();
+    }
+    // balões laterais
+    const balao = (x: number, y: number, cor: string) => {
+      ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(x, y + 78);
+      ctx.bezierCurveTo(x - 18, y + 130, x + 18, y + 180, x, y + 235); ctx.stroke();
+      ctx.fillStyle = cor;
+      ctx.beginPath(); ctx.ellipse(x, y, 56, 72, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(x - 10, y + 70); ctx.lineTo(x + 10, y + 70); ctx.lineTo(x, y + 88); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.45)';
+      ctx.beginPath(); ctx.ellipse(x - 20, y - 24, 14, 22, -0.5, 0, Math.PI * 2); ctx.fill();
+    };
+    balao(120, 330, '#ff6b9d'); balao(196, 430, '#ffc61a');
+    balao(960, 330, '#7ee0ff'); balao(884, 430, '#ff6b9d');
+    // brilhos de 4 pontas
+    const brilho = (x: number, y: number, r: number, cor: string) => {
+      ctx.fillStyle = cor;
+      ctx.beginPath();
+      ctx.moveTo(x, y - r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.quadraticCurveTo(x, y, x, y + r);
+      ctx.quadraticCurveTo(x, y, x - r, y); ctx.quadraticCurveTo(x, y, x, y - r); ctx.fill();
+    };
+    brilho(300, 255, 22, '#ffd166'); brilho(790, 235, 18, '#ffffff'); brilho(255, 650, 16, '#ffffff'); brilho(835, 665, 20, '#ffd166');
     ctx.strokeStyle = '#ffc61a'; ctx.lineWidth = 8;
     ctx.strokeRect(28, 28, 1024, 1024);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#ffc61a';
     ctx.font = 'bold 52px sans-serif';
-    ctx.fillText('FELIZ ANIVERSÁRIO', 540, 190);
+    ctx.fillText('FELIZ ANIVERSÁRIO', 540, 228);
     ctx.fillStyle = '#ffffff';
     const primeiroNome = m.name.split(' ')[0];
     const nomeCurto = m.name.split(' ').length > 1 ? `${primeiroNome} ${m.name.split(' ').slice(-1)[0]}` : primeiroNome;
     ctx.font = 'bold 96px sans-serif';
-    ctx.fillText(nomeCurto, 540, 470, 940);
+    ctx.fillText(nomeCurto, 540, 480, 940);
     if (m.birth_date) {
       const idade = new Date().getFullYear() - Number(m.birth_date.slice(0, 4));
       if (idade > 0 && idade < 120) {
@@ -221,21 +253,31 @@ export default function PainelPage() {
         ctx.font = 'bold 64px sans-serif';
         const w = ctx.measureText(txt).width + 70;
         ctx.beginPath();
-        ctx.roundRect(540 - w / 2, 540, w, 105, 18);
+        ctx.roundRect(540 - w / 2, 545, w, 105, 18);
         ctx.fill();
         ctx.fillStyle = '#0b2a6b';
-        ctx.fillText(txt, 540, 615);
+        ctx.fillText(txt, 540, 620);
       }
     }
     ctx.fillStyle = '#fdf6d8';
-    ctx.font = 'italic 40px sans-serif';
-    ctx.fillText('"O Senhor te abençoe e te guarde."', 540, 760, 940);
+    ctx.font = 'italic 42px sans-serif';
+    ctx.fillText('"O Senhor te abençoe e te guarde."', 540, 730, 940);
     ctx.fillStyle = '#dbe7ff';
     ctx.font = '30px sans-serif';
-    ctx.fillText('Números 6:24', 540, 815);
+    ctx.fillText('Números 6:24', 540, 778);
+    // bolo com velas
+    ctx.fillStyle = '#ff6b9d'; ctx.fillRect(430, 923, 220, 52);
+    ctx.fillStyle = '#ffffff'; ctx.fillRect(430, 923, 220, 12);
+    ctx.fillStyle = '#7ee0ff'; ctx.fillRect(462, 875, 156, 48);
+    ctx.fillStyle = '#ffffff'; ctx.fillRect(462, 875, 156, 10);
+    [-52, 0, 52].forEach((dx) => {
+      ctx.fillStyle = '#ffd166'; ctx.fillRect(540 + dx - 5, 837, 10, 38);
+      ctx.fillStyle = '#ff9f1a';
+      ctx.beginPath(); ctx.ellipse(540 + dx, 825, 8, 13, 0, 0, Math.PI * 2); ctx.fill();
+    });
     ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 34px sans-serif';
-    ctx.fillText(church.name, 540, 960, 940);
+    ctx.font = 'bold 30px sans-serif';
+    ctx.fillText(church.name, 540, 1022, 940);
     canvas.toBlob((blob) => {
       if (!blob) return;
       const url = URL.createObjectURL(blob);
