@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'fernandinho-show-gratuito-mandaguari-natal-amor-e-paz',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Fernandinho canta de graça hoje em Mandaguari, na penúltima noite do Natal de Amor e Paz',
+    summary:
+      'O cantor Fernandinho se apresenta às 21h deste domingo (20), na Praça Independência, em Mandaguari, no norte do Paraná. O show gospel é gratuito e ocupa a penúltima noite do Natal de Amor e Paz da cidade.',
+    content:
+      'Mandaguari, no norte do Paraná, recebe neste domingo, dia 20, uma noite de louvor ao ar livre. O cantor Fernandinho se apresenta às 21h na Praça Independência, com entrada gratuita, na penúltima noite do Natal de Amor e Paz, a festa natalina do município.\n\nA programação do Natal de Amor e Paz começou no dia 14 e passou por diferentes endereços da cidade: a Praça Tiradentes recebeu brinquedos e atividades infantis, e a cantata ocupou as janelas do Paço Municipal. Para os shows nacionais, o endereço indicado pela Prefeitura é a Praça Independência.\n\nA festa termina na segunda-feira, dia 21, no mesmo local, com a dupla sertaneja Bruno & Barretto, prevista para as 22h30, também com entrada aberta ao público. Para quem é da região, a dica é chegar cedo à praça para acompanhar o show de um dos nomes mais conhecidos da música gospel brasileira.',
+    source_url: null,
+    source_name: 'Live Hoje',
+    published_at: '2026-12-20T11:00:00.000Z',
+    created_at: '2026-12-20T11:00:00.000Z',
+  },
+  {
+    id: 'maranata-2-mil-jovens-carapina-evangelho-sem-fronteiras',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Mais de 2 mil jovens da Maranata se reúnem em Carapina na última convocação do ano',
+    summary:
+      'A última reunião do ano do Evangelho sem Fronteiras reuniu mais de 2 mil jovens da Grande Vitória no Anfiteatro de Carapina, em Serra (ES), na noite de 17 de dezembro, com testemunhos do trabalho de 2026 e a presença de pastores do Paquistão e da Tanzânia.',
+    content:
+      'Mais de dois mil jovens da Grande Vitória atenderam à convocação para a última reunião do ano do Evangelho sem Fronteiras, na noite de 17 de dezembro, no Anfiteatro de Carapina, em Serra, no Espírito Santo. O encontro reuniu a juventude da Igreja Cristã Maranata para encerrar o ano de trabalho evangelístico do grupo.\n\nDurante o culto, foram compartilhadas experiências vividas pelos jovens ao longo de 2026. O pastor Jerônimo Silva contou, entre outros testemunhos, o de uma mulher grávida que estava afastada de Deus, foi abordada pela ação social dos jovens em um sábado de manhã e, na mesma noite, voltou à igreja e se reconciliou com o Senhor, permanecendo nos cultos seguintes.\n\nTambém participaram pastores do exterior que visitam a igreja no Brasil pela Missão Internacional: Javed Maseh, do Paquistão, e Webster Amon Kapaliswa, da Tanzânia. O pastor paquistanês testemunhou que aprendeu a ler com a Bíblia após uma experiência com Deus, e o pastor tanzaniano encorajou os jovens a não pararem, lembrando a promessa de Joel 2.28-32 sobre o derramamento do Espírito.',
+    source_url: null,
+    source_name: 'Notícia ES',
+    published_at: '2026-12-20T11:00:00.000Z',
+    created_at: '2026-12-20T11:00:00.000Z',
+  },
+  {
+    id: 'rede-gospel-na-biblia-com-a-bispa-fe-estreia-natal',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Rede Gospel estreia no Natal especial infantil “Na Bíblia com a Bispa Fê”',
+    summary:
+      'A Rede Gospel estreia no dia 25 de dezembro, às 8h, o especial “Renascer Kids – Na Bíblia com a Bispa Fê”. Ao lado de Noah e Ben, a bispa leva as crianças a uma viagem pelo universo bíblico, começando pela história do nascimento de Jesus.',
+    content:
+      'O Natal da Rede Gospel terá um presente especial para as crianças. No dia 25 de dezembro, às 8h da manhã, a emissora estreia o especial “Renascer Kids – Na Bíblia com a Bispa Fê”, em que a bispa, ao lado de Noah e Ben, convida os pequenos a embarcar em uma viagem pelo universo bíblico. Na estreia, o programa apresenta a história do nascimento de Jesus, resgatando o verdadeiro significado do Natal.\n\nA inspiração do projeto é o ensinamento de Provérbios 22:6 — “Ensina a criança no caminho em que deve andar, e, ainda quando for velho, não se desviará dele”. Bispa Fê, diretora executiva da Rede Gospel e apresentadora do programa Bispa Fê em Família, preparou a programação infantil pensando no próximo ano, levando para as telas uma prática que já aplica em casa: ensinar a Palavra de Deus de maneira lúdica, acessível e na linguagem que as crianças entendem.\n\nBispa Fê é fundadora do projeto +QV (Mais que Vencedoras), que já impactou mais de 100 mil mulheres, e autora de livros como Mais que Vencedoras e O Poder do Tempo. A estreia no dia de Natal abre a temporada de conteúdo bíblico infantil da emissora para 2027.',
+    source_url: null,
+    source_name: 'iGospel',
+    published_at: '2026-12-20T11:00:00.000Z',
+    created_at: '2026-12-20T11:00:00.000Z',
+  },
+  {
+    id: 'missao-burkina-faso-jovens-aldeias-atacadas-aceitam-cristo',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Missão acolhe jovens de aldeias atacadas em Burkina Faso e relata que todas aceitaram a Cristo',
+    summary:
+      'Em meio a ataques de grupos extremistas em Burkina Faso, jovens que não poderão voltar para casa neste Natal encontraram abrigo no internato cristão Vila das Oportunidades, mantido pela Christian World Outreach. Segundo a missão, 100% das alunas aceitaram a Cristo e hoje evangelizam as colegas.',
+    content:
+      'A violência em Burkina Faso, na África Ocidental, tem impedido jovens cristãs de voltar para suas famílias neste Natal. Muitas vivem em regiões afetadas por conflitos armados, onde igrejas foram incendiadas e pastores e anciãos mortos, deixando famílias desabrigadas, segundo relatos da missão Christian World Outreach (CWO).\n\nEm meio aos ataques, elas encontraram abrigo na Vila das Oportunidades (Village of Opportunity), internato profissionalizante mantido pela CWO. Lá, as jovens recebem formação em áreas como costura, cosmetologia e culinária, além de apoio emocional diante dos traumas que viveram. Muitas vêm de famílias muçulmanas ou animistas e conheceram Jesus na escola: segundo o presidente da missão, Greg Yoder, a liderança local relata que 100% das jovens aceitaram a Cristo, e muitas hoje compartilham o Evangelho com as novas alunas que chegam.\n\nNeste fim de ano, a instituição se prepara para acolher as estudantes que precisarão passar o Natal no internato, longe de casa, o que aumenta os custos de alimentação e hospedagem. A missão pede orações para que a fé ajude as jovens a enfrentar as incertezas do futuro. Segundo dados da ONU citados na reportagem, cerca de 4,5 milhões de pessoas em Burkina Faso precisarão de assistência humanitária em 2026.',
+    source_url: null,
+    source_name: 'Guiame',
+    published_at: '2026-12-20T11:00:00.000Z',
+    created_at: '2026-12-20T11:00:00.000Z',
+  },
+  {
     id: 'eli-soares-meu-salvador-kesia-clipe-de-natal-com-filhos',
     church_id: '',
     church_name: 'Reino360',
