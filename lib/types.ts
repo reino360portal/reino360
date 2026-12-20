@@ -64,6 +64,18 @@ export interface CounselingRequest {
   created_at: string;
 }
 
+export interface Escala {
+  id: string;
+  church_id: string;
+  member_id: string | null;
+  member_name: string;
+  funcao: string;
+  data: string;
+  horario: string | null;
+  culto: string | null;
+  created_at: string;
+}
+
 export interface ChurchEvent {
   id: string;
   church_id: string;

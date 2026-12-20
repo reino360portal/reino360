@@ -4,11 +4,11 @@ import { useEffect, useMemo, useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
 import { getVersiculoDoDia } from '../../lib/versiculo-do-dia';
 import { linkWhatsApp, mensagemAviso, mensagemVersiculoDoDia, normalizarTelefoneWaMe } from '../../lib/enviar';
-import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type NewsItem, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent } from '../../lib/types';
+import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type NewsItem, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent, type Escala } from '../../lib/types';
 import PagamentoAutomaticoAsaas from '../../components/PagamentoAutomaticoAsaas';
 import { useLang } from '../../lib/i18n';
 
-type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'sermoes' | 'financas' | 'mural' | 'noticias' | 'enviar' | 'chat' | 'ia' | 'midia';
+type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'escala' | 'agenda' | 'sermoes' | 'financas' | 'mural' | 'noticias' | 'enviar' | 'chat' | 'ia' | 'midia';
 
 const TABS: { id: Tab; key: string }[] = [
   { id: 'resumo', key: 'painel.tab.resumo' },
@@ -17,6 +17,8 @@ const TABS: { id: Tab; key: string }[] = [
   { id: 'oracoes', key: 'painel.tab.oracoes' },
   { id: 'aconselhamento', key: 'painel.tab.aconselhamento' },
   { id: 'eventos', key: 'painel.tab.eventos' },
+  { id: 'escala', key: 'painel.tab.escala' },
+  { id: 'agenda', key: 'painel.tab.agenda' },
   { id: 'sermoes', key: 'painel.tab.sermoes' },
   { id: 'financas', key: 'painel.tab.financas' },
   { id: 'mural', key: 'painel.tab.mural' },
@@ -40,6 +42,14 @@ export default function PainelPage() {
   const [prayers, setPrayers] = useState<PrayerRequest[]>([]);
   const [counseling, setCounseling] = useState<CounselingRequest[]>([]);
   const [events, setEvents] = useState<ChurchEvent[]>([]);
+  const [escalas, setEscalas] = useState<Escala[]>([]);
+  const [escalaMemberId, setEscalaMemberId] = useState('');
+  const [escalaFuncao, setEscalaFuncao] = useState('');
+  const [escalaData, setEscalaData] = useState('');
+  const [escalaHora, setEscalaHora] = useState('');
+  const [escalaCulto, setEscalaCulto] = useState('');
+  const [agendaModo, setAgendaModo] = useState<'mes' | 'ano'>('mes');
+  const [agendaRef, setAgendaRef] = useState(() => new Date());
   const [sermons, setSermons] = useState<Sermon[]>([]);
   const [finance, setFinance] = useState<FinanceEntry[]>([]);
   const [announcements, setAnnouncements] = useState<{ id: string; title: string; content: string }[]>([]);
@@ -115,7 +125,7 @@ export default function PainelPage() {
 
   async function loadAll(id: string) {
     const sb = getSupabase();
-    const [m, v, p, co, e, s, f, a, nw, cm, ch, mi, pe] = await Promise.all([
+    const [m, v, p, co, e, s, f, a, nw, cm, ch, mi, pe, es] = await Promise.all([
       sb.from('members').select('*').eq('church_id', id).order('name'),
       sb.from('visitors').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('prayer_requests').select('*').eq('church_id', id).order('created_at', { ascending: false }),
@@ -129,7 +139,9 @@ export default function PainelPage() {
       sb.from('media_channels').select('*').eq('church_id', id),
       sb.from('media_items').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('podcast_episodes').select('*').eq('church_id', id).order('created_at', { ascending: false }),
+      sb.from('escalas').select('*').eq('church_id', id).order('data'),
     ]);
+    if (es.data) setEscalas(es.data as Escala[]);
     if (m.data) setMembers(m.data as Member[]);
     if (v.data) setVisitors(v.data as Visitor[]);
     if (p.data) setPrayers(p.data as PrayerRequest[]);
@@ -288,6 +300,25 @@ export default function PainelPage() {
       URL.revokeObjectURL(url);
     });
   };
+  const escalaLink = (e: Escala) => {
+    const membro = members.find((mm) => mm.id === e.member_id) || members.find((mm) => mm.name === e.member_name);
+    const digits = (membro?.phone || '').replace(/\D/g, '');
+    if (digits.length < 10 || !church) return null;
+    const primeiroNome = e.member_name.split(' ')[0];
+    const dataBR = `${e.data.slice(8, 10)}/${e.data.slice(5, 7)}/${e.data.slice(0, 4)}`;
+    const msg = `📋 Escala da ${church.name}: Olá, ${primeiroNome}! Você está escalado(a) para ${e.funcao} no dia ${dataBR}${e.horario ? ` às ${e.horario}` : ''}${e.culto ? ` — ${e.culto}` : ''}. Deus abençoe o seu serviço! 🙏`;
+    return `https://wa.me/55${digits}?text=${encodeURIComponent(msg)}`;
+  };
+  const agendaItens = useMemo(() => {
+    const itens: { quando: Date; titulo: string; detalhe: string }[] = [];
+    events.forEach((ev) => itens.push({ quando: new Date(ev.starts_at), titulo: ev.title, detalhe: '📅' }));
+    escalas.forEach((e) => {
+      const [ano, mes, dia] = e.data.split('-').map(Number);
+      itens.push({ quando: new Date(ano, (mes || 1) - 1, dia || 1), titulo: `${e.member_name} — ${e.funcao}`, detalhe: `📋${e.culto ? ` ${e.culto}` : ''}${e.horario ? ` · ${e.horario}` : ''}` });
+    });
+    return itens.sort((a, b) => a.quando.getTime() - b.quando.getTime());
+  }, [events, escalas]);
+
   const aniversariantesMes = useMemo(() => {
     const agora = new Date();
     const mes = agora.getMonth() + 1;
@@ -533,6 +564,69 @@ export default function PainelPage() {
             <button className="btn" type="submit">{t('painel.criarEvento')}</button>
           </form>
           {events.map((ev) => (<div className="card" key={ev.id}><h3>{ev.title}</h3><p>{new Date(ev.starts_at).toLocaleString(locale)}</p></div>))}
+        </>
+      )}
+
+      {tab === 'escala' && (
+        <>
+          <form onSubmit={(e) => { e.preventDefault(); const membro = members.find((mm) => mm.id === escalaMemberId); if (!membro) return; insert('escalas', { member_id: membro.id, member_name: membro.name, funcao: escalaFuncao.trim(), data: escalaData, horario: escalaHora || null, culto: escalaCulto.trim() || null }); setEscalaFuncao(''); setEscalaCulto(''); }}>
+            <label>{t('painel.membroLabel')}<select value={escalaMemberId} onChange={(e) => setEscalaMemberId(e.target.value)} required>
+              <option value="">—</option>
+              {members.map((mm) => (<option key={mm.id} value={mm.id}>{mm.name}</option>))}
+            </select></label>
+            <label>{t('painel.funcaoLabel')}<input value={escalaFuncao} onChange={(e) => setEscalaFuncao(e.target.value)} required list="funcoes-escala" placeholder="Louvor" />
+              <datalist id="funcoes-escala"><option value="Louvor" /><option value="Diaconia" /><option value="Recepção" /><option value="Pregação" /><option value="Intercessão" /><option value="Mídia / Som" /><option value="Escola Bíblica" /><option value="Limpeza" /></datalist></label>
+            <label>{t('painel.dataLabel')}<input type="date" value={escalaData} onChange={(e) => setEscalaData(e.target.value)} required /></label>
+            <label>{t('painel.horarioLabel')}<input type="time" value={escalaHora} onChange={(e) => setEscalaHora(e.target.value)} /></label>
+            <label>{t('painel.cultoLabel')}<input value={escalaCulto} onChange={(e) => setEscalaCulto(e.target.value)} placeholder="Culto de Domingo" /></label>
+            <button className="btn" type="submit">{t('painel.adicionarEscala')}</button>
+          </form>
+          {escalas.map((e) => { const link = escalaLink(e); return (
+            <div className="card" key={e.id}>
+              <h3>{e.data.slice(8, 10)}/{e.data.slice(5, 7)}/{e.data.slice(0, 4)}{e.horario ? ` · ${e.horario}` : ''}{e.culto ? ` — ${e.culto}` : ''}</h3>
+              <p>{e.member_name} — {e.funcao}</p>
+              <p>
+                {link && (<a href={link} target="_blank" rel="noreferrer">📲 {t('painel.avisarWhatsapp')}</a>)}
+                {' '}<a href="#" onClick={(ev) => { ev.preventDefault(); deleteMedia('escalas', e.id); }}>{t('painel.remover')}</a>
+              </p>
+            </div>
+          ); })}
+        </>
+      )}
+
+      {tab === 'agenda' && (
+        <>
+          <div>
+            <button className="btn" type="button" onClick={() => setAgendaModo('mes')}>{t('painel.mesBtn')}</button>{' '}
+            <button className="btn" type="button" onClick={() => setAgendaModo('ano')}>{t('painel.anoBtn')}</button>{' '}
+            <button className="btn" type="button" onClick={() => setAgendaRef(new Date(agendaRef.getFullYear() - (agendaModo === 'ano' ? 1 : 0), agendaRef.getMonth() - (agendaModo === 'mes' ? 1 : 0), 1))}>‹</button>{' '}
+            <strong>{agendaModo === 'mes' ? agendaRef.toLocaleDateString(locale, { month: 'long', year: 'numeric' }) : agendaRef.getFullYear()}</strong>{' '}
+            <button className="btn" type="button" onClick={() => setAgendaRef(new Date(agendaRef.getFullYear() + (agendaModo === 'ano' ? 1 : 0), agendaRef.getMonth() + (agendaModo === 'mes' ? 1 : 0), 1))}>›</button>
+          </div>
+          {agendaModo === 'mes' && (
+            <div className="card">
+              {agendaItens.filter((i) => i.quando.getFullYear() === agendaRef.getFullYear() && i.quando.getMonth() === agendaRef.getMonth()).length === 0 && (<p>{t('painel.semItens')}</p>)}
+              {agendaItens.filter((i) => i.quando.getFullYear() === agendaRef.getFullYear() && i.quando.getMonth() === agendaRef.getMonth()).map((i, idx) => (
+                <p key={idx}><strong>{String(i.quando.getDate()).padStart(2, '0')}</strong> — {i.titulo} <span className="muted">{i.detalhe}</span></p>
+              ))}
+            </div>
+          )}
+          {agendaModo === 'ano' && (
+            <>
+              {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((mes) => {
+                const doMes = agendaItens.filter((i) => i.quando.getFullYear() === agendaRef.getFullYear() && i.quando.getMonth() === mes);
+                return (
+                  <div className="card" key={mes}>
+                    <h3>{new Date(agendaRef.getFullYear(), mes, 1).toLocaleDateString(locale, { month: 'long' })}</h3>
+                    {doMes.length === 0 && (<p className="muted">{t('painel.semItens')}</p>)}
+                    {doMes.map((i, idx) => (
+                      <p key={idx}><strong>{String(i.quando.getDate()).padStart(2, '0')}</strong> — {i.titulo} <span className="muted">{i.detalhe}</span></p>
+                    ))}
+                  </div>
+                );
+              })}
+            </>
+          )}
         </>
       )}
 
