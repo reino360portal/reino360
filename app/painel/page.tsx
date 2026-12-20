@@ -184,6 +184,68 @@ export default function PainelPage() {
     const msg = `🎂 Feliz aniversário, ${primeiroNome}! A ${church.name} parabeniza você por mais um ano de vida. Que Deus abençoe grandemente o seu novo ano! 🙏`;
     return `https://wa.me/55${digits}?text=${encodeURIComponent(msg)}`;
   };
+  const gerarCartao = (m: Member) => {
+    if (!church) return;
+    const canvas = document.createElement('canvas');
+    canvas.width = 1080; canvas.height = 1080;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
+    grad.addColorStop(0, '#0b2a6b'); grad.addColorStop(0.55, '#1450b4'); grad.addColorStop(1, '#3a7bd5');
+    ctx.fillStyle = grad; ctx.fillRect(0, 0, 1080, 1080);
+    const cores = ['#ffc61a', '#ffffff', '#7ee0ff'];
+    for (let i = 0; i < 70; i++) {
+      ctx.fillStyle = cores[i % 3];
+      ctx.globalAlpha = 0.5 + ((i * 37) % 50) / 100;
+      ctx.beginPath();
+      ctx.arc((i * 173) % 1080, (i * 269) % 1080, 4 + (i % 4) * 3, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    ctx.strokeStyle = '#ffc61a'; ctx.lineWidth = 8;
+    ctx.strokeRect(28, 28, 1024, 1024);
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#ffc61a';
+    ctx.font = 'bold 52px sans-serif';
+    ctx.fillText('FELIZ ANIVERSÁRIO', 540, 190);
+    ctx.fillStyle = '#ffffff';
+    const primeiroNome = m.name.split(' ')[0];
+    const nomeCurto = m.name.split(' ').length > 1 ? `${primeiroNome} ${m.name.split(' ').slice(-1)[0]}` : primeiroNome;
+    ctx.font = 'bold 96px sans-serif';
+    ctx.fillText(nomeCurto, 540, 470, 940);
+    if (m.birth_date) {
+      const idade = new Date().getFullYear() - Number(m.birth_date.slice(0, 4));
+      if (idade > 0 && idade < 120) {
+        ctx.fillStyle = '#ffc61a';
+        const txt = `${idade} ANOS`;
+        ctx.font = 'bold 64px sans-serif';
+        const w = ctx.measureText(txt).width + 70;
+        ctx.beginPath();
+        ctx.roundRect(540 - w / 2, 540, w, 105, 18);
+        ctx.fill();
+        ctx.fillStyle = '#0b2a6b';
+        ctx.fillText(txt, 540, 615);
+      }
+    }
+    ctx.fillStyle = '#fdf6d8';
+    ctx.font = 'italic 40px sans-serif';
+    ctx.fillText('"O Senhor te abençoe e te guarde."', 540, 760, 940);
+    ctx.fillStyle = '#dbe7ff';
+    ctx.font = '30px sans-serif';
+    ctx.fillText('Números 6:24', 540, 815);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = 'bold 34px sans-serif';
+    ctx.fillText(church.name, 540, 960, 940);
+    canvas.toBlob((blob) => {
+      if (!blob) return;
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `cartao-aniversario-${primeiroNome.toLowerCase()}.png`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+  };
   const aniversariantesMes = useMemo(() => {
     const agora = new Date();
     const mes = agora.getMonth() + 1;
@@ -349,6 +411,7 @@ export default function PainelPage() {
               <strong>{String(dia).padStart(2, '0')}</strong> — {m.name}
               {hoje && <> 🎉 <strong>{t('painel.fazAnosHoje')}</strong></>}
               {link && <> — <a href={link} target="_blank" rel="noreferrer">🎂 {t('painel.parabensWhatsapp')}</a></>}
+              <> — <a href="#" onClick={(e) => { e.preventDefault(); gerarCartao(m); }}>🎴 {t('painel.cartaoAniversario')}</a></>
             </p>
           ); })}
         </div>
@@ -363,7 +426,7 @@ export default function PainelPage() {
             <button className="btn" type="submit">{t('painel.adicionarMembro')}</button>
           </form>
           <table><thead><tr><th>{t('painel.nome')}</th><th>{t('painel.email')}</th><th>{t('painel.telefoneCol')}</th><th>{t('painel.dataNascimento')}</th><th>{t('painel.ativo')}</th><th></th></tr></thead><tbody>
-            {members.map((m) => { const link = parabensLink(m); return (<tr key={m.id}><td>{m.name}</td><td>{m.email || '—'}</td><td>{m.phone || '—'}</td><td>{m.birth_date ? `${m.birth_date.slice(8, 10)}/${m.birth_date.slice(5, 7)}` : '—'}</td><td>{m.active ? t('painel.sim') : t('painel.nao')}</td><td>{link && (<a href={link} target="_blank" rel="noreferrer">🎂 {t('painel.parabensWhatsapp')}</a>)}</td></tr>); })}
+            {members.map((m) => { const link = parabensLink(m); return (<tr key={m.id}><td>{m.name}</td><td>{m.email || '—'}</td><td>{m.phone || '—'}</td><td>{m.birth_date ? `${m.birth_date.slice(8, 10)}/${m.birth_date.slice(5, 7)}` : '—'}</td><td>{m.active ? t('painel.sim') : t('painel.nao')}</td><td>{link && (<a href={link} target="_blank" rel="noreferrer">🎂 {t('painel.parabensWhatsapp')}</a>)} <a href="#" onClick={(e) => { e.preventDefault(); gerarCartao(m); }}>🎴 {t('painel.cartaoAniversario')}</a></td></tr>); })}
           </tbody></table>
         </>
       )}
