@@ -23,6 +23,7 @@ export interface Member {
   name: string;
   email: string | null;
   phone: string | null;
+  birth_date: string | null;
   role: string | null;
   active: boolean;
   created_at: string;

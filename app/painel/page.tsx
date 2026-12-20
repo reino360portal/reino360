@@ -52,6 +52,7 @@ export default function PainelPage() {
   // formulários simples
   const [memberName, setMemberName] = useState('');
   const [memberPhone, setMemberPhone] = useState('');
+  const [memberBirth, setMemberBirth] = useState('');
   const [copiado, setCopiado] = useState('');
   const [visitorName, setVisitorName] = useState('');
   const [prayerTitle, setPrayerTitle] = useState('');
@@ -175,6 +176,23 @@ export default function PainelPage() {
     if (churchId) loadAll(churchId);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [churchId]);
+
+  const parabensLink = (m: Member) => {
+    const digits = (m.phone || '').replace(/\D/g, '');
+    if (digits.length < 10 || !church) return null;
+    const primeiroNome = m.name.split(' ')[0];
+    const msg = `🎂 Feliz aniversário, ${primeiroNome}! A ${church.name} parabeniza você por mais um ano de vida. Que Deus abençoe grandemente o seu novo ano! 🙏`;
+    return `https://wa.me/55${digits}?text=${encodeURIComponent(msg)}`;
+  };
+  const aniversariantesMes = useMemo(() => {
+    const agora = new Date();
+    const mes = agora.getMonth() + 1;
+    const diaHoje = agora.getDate();
+    return members
+      .filter((m) => m.birth_date && Number(m.birth_date.slice(5, 7)) === mes)
+      .sort((a, b) => Number(a.birth_date!.slice(8, 10)) - Number(b.birth_date!.slice(8, 10)))
+      .map((m) => ({ m, dia: Number(m.birth_date!.slice(8, 10)), hoje: Number(m.birth_date!.slice(8, 10)) === diaHoje }));
+  }, [members]);
 
   const totals = useMemo(() => {
     const sum = (kind: string) => finance.filter((f) => f.kind === kind).reduce((a, f) => a + Number(f.amount), 0);
@@ -323,15 +341,29 @@ export default function PainelPage() {
         </div>
       )}
 
+      {tab === 'resumo' && church && aniversariantesMes.length > 0 && (
+        <div className="card">
+          <h3>🎂 {t('painel.aniversariantesMes')}</h3>
+          {aniversariantesMes.map(({ m, dia, hoje }) => { const link = parabensLink(m); return (
+            <p key={m.id}>
+              <strong>{String(dia).padStart(2, '0')}</strong> — {m.name}
+              {hoje && <> 🎉 <strong>{t('painel.fazAnosHoje')}</strong></>}
+              {link && <> — <a href={link} target="_blank" rel="noreferrer">🎂 {t('painel.parabensWhatsapp')}</a></>}
+            </p>
+          ); })}
+        </div>
+      )}
+
       {tab === 'membros' && (
         <>
-          <form onSubmit={(e) => { e.preventDefault(); insert('members', { name: memberName, phone: memberPhone.trim() || null }); setMemberName(''); setMemberPhone(''); }}>
+          <form onSubmit={(e) => { e.preventDefault(); insert('members', { name: memberName, phone: memberPhone.trim() || null, birth_date: memberBirth || null }); setMemberName(''); setMemberPhone(''); setMemberBirth(''); }}>
             <label>{t('painel.nomeMembro')}<input value={memberName} onChange={(e) => setMemberName(e.target.value)} required /></label>
             <label>{t('painel.telefone')}<input value={memberPhone} onChange={(e) => setMemberPhone(e.target.value)} placeholder={t('painel.telefonePh')} /></label>
+            <label>{t('painel.dataNascimento')}<input type="date" value={memberBirth} onChange={(e) => setMemberBirth(e.target.value)} /></label>
             <button className="btn" type="submit">{t('painel.adicionarMembro')}</button>
           </form>
-          <table><thead><tr><th>{t('painel.nome')}</th><th>{t('painel.email')}</th><th>{t('painel.telefoneCol')}</th><th>{t('painel.ativo')}</th></tr></thead><tbody>
-            {members.map((m) => (<tr key={m.id}><td>{m.name}</td><td>{m.email || '—'}</td><td>{m.phone || '—'}</td><td>{m.active ? t('painel.sim') : t('painel.nao')}</td></tr>))}
+          <table><thead><tr><th>{t('painel.nome')}</th><th>{t('painel.email')}</th><th>{t('painel.telefoneCol')}</th><th>{t('painel.dataNascimento')}</th><th>{t('painel.ativo')}</th><th></th></tr></thead><tbody>
+            {members.map((m) => { const link = parabensLink(m); return (<tr key={m.id}><td>{m.name}</td><td>{m.email || '—'}</td><td>{m.phone || '—'}</td><td>{m.birth_date ? `${m.birth_date.slice(8, 10)}/${m.birth_date.slice(5, 7)}` : '—'}</td><td>{m.active ? t('painel.sim') : t('painel.nao')}</td><td>{link && (<a href={link} target="_blank" rel="noreferrer">🎂 {t('painel.parabensWhatsapp')}</a>)}</td></tr>); })}
           </tbody></table>
         </>
       )}
