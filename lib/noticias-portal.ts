@@ -11,6 +11,65 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'cardeal-pizzaballa-missa-natal-gaza-sagrada-familia',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Cardeal Pizzaballa celebra a Missa de Natal em Gaza e crianças recebem Primeira Comunhão e Crisma',
+    summary:
+      'O patriarca latino de Jerusalém, cardeal Pierbattista Pizzaballa, celebrou neste domingo (20) a Missa de Natal na paróquia da Sagrada Família, em Gaza, encerrando uma visita pastoral de quatro dias. Na celebração, crianças da comunidade receberam a Primeira Comunhão e a Crisma.',
+    content:
+      'A pequena comunidade cristã de Gaza viveu um domingo de festa em meio à guerra. No dia 20 de dezembro, o cardeal Pierbattista Pizzaballa, patriarca latino de Jerusalém, celebrou a Missa de Natal na igreja da Sagrada Família e administrou a Primeira Comunhão e a Crisma a crianças da paróquia. A celebração encerrou a visita pastoral iniciada na quinta-feira, dia 17, mantendo o costume do patriarca de estar com os fiéis de Gaza nos dias que antecedem o Natal.\n\nDurante a visita, acompanhado da irmã Mary Joseph, superiora geral das Missionárias da Caridade, e de uma delegação de religiosas, Pizzaballa se encontrou com sacerdotes, famílias, idosos e comunidades cristãs locais. Ele esteve entre as famílias deslocadas no campo de Sind, onde as chuvas recentes alagaram barracas, visitou a igreja de São Porfírio e o hospital Al-Ahli Arab e, no sábado (19), conversou com jovens na Universidade Al-Azhar, onde ouviu de uma estudante que a esperança a ajudou a enfrentar as dificuldades.\n\nNa homilia, o cardeal retomou esse testemunho e apresentou Jesus Cristo como fundamento da esperança cristã, relacionando o relato de Lucas sobre o nascimento de Jesus — quando Maria e José não encontraram acolhida em Belém — ao sofrimento das famílias que hoje precisam de abrigo. Para as crianças que receberam os sacramentos e para suas famílias, a celebração foi sinal de que a vida de fé continua, mesmo cercada de incertezas.',
+    source_url: null,
+    source_name: 'Católico Explorador',
+    published_at: '2026-12-21T11:00:00.000Z',
+    created_at: '2026-12-21T11:00:00.000Z',
+  },
+  {
+    id: 'jardim-ceara-dia-do-evangelico-chagas-sobrinho-carvalho-junior',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Jardim, no Ceará, celebra o Dia do Evangélico com Chagas Sobrinho e pregação do pastor Carvalho Júnior',
+    summary:
+      'A cidade de Jardim (CE) realizou neste sábado (20), a partir das 19h, a programação oficial do Dia do Evangélico, na Quadra Poliesportiva Dé Couto. A ministração da Palavra foi do pastor Carvalho Júnior e o louvor, do cantor Chagas Sobrinho e banda, em encontro aberto ao público.',
+    content:
+      'O município de Jardim, no Ceará, celebrou neste sábado, dia 20, o Dia do Evangélico com uma noite de comunhão aberta ao público. A programação começou às 19h na Quadra Poliesportiva Dé Couto e reuniu fiéis, lideranças religiosas e famílias de diversas denominações cristãs da cidade e da região.\n\nA ministração da Palavra foi conduzida pelo pastor Carvalho Júnior, teólogo, escritor e conferencista conhecido nacionalmente por pregações voltadas ao ensino bíblico e ao fortalecimento da fé. No momento musical, quem cantou foi o potiguar Chagas Sobrinho, acompanhado de sua banda — um dos nomes tradicionais da música pentecostal e do louvor congregacional no Nordeste, autor de canções cantadas em igrejas de todo o Brasil.\n\nO evento foi realizado pela Prefeitura, por meio da Secretaria de Cultura, Turismo e Esporte, em parceria com o Conselho de Pastores de Jardim e a Associação Cristã Evangélica. O Dia do Evangélico faz parte do calendário oficial de eventos culturais e religiosos do município, como espaço de valorização da liberdade religiosa e do trabalho social que as igrejas desenvolvem na comunidade.',
+    source_url: null,
+    source_name: 'Prefeitura de Jardim',
+    published_at: '2026-12-21T11:00:00.000Z',
+    created_at: '2026-12-21T11:00:00.000Z',
+  },
+  {
+    id: 'milena-ate-o-fim-completa-ep-exaltado',
+    church_id: '',
+    church_name: 'Reino360',
+    title: 'Milena lança “Até o Fim” e completa o EP “Exaltado”',
+    summary:
+      'A cantora Milena lançou a canção “Até o Fim”, última faixa do EP “Exaltado”, que chegou completo às plataformas digitais no dia 11 de dezembro. A música, composta por Cassio Petronilo, fala de perseverança e de confiança na presença de Deus diante das dificuldades.',
+    content:
+      'O EP “Exaltado” está completo. A cantora Milena lançou “Até o Fim”, disponibilizada pela DMG como música de trabalho e última faixa do projeto, no dia 11 de dezembro, mesma data em que o EP inteiro chegou às plataformas digitais e o videoclipe oficial da canção foi apresentado. Para Milena, a chegada da última música não encerra um ciclo: marca o início de um novo tempo em seu ministério.\n\nCom cinco minutos e dezesseis segundos, “Até o Fim” trata da segurança encontrada em Cristo para seguir a caminhada cristã: Deus é apresentado como rocha inabalável, fortaleza e refúgio seguro. Em um dos trechos, a cantora declara: “Não vou desistir, eu seguirei, pois estás comigo pra sempre. Nunca me deixas só” — uma escolha de manter a fé e continuar louvando, independentemente das tribulações do caminho.\n\nO EP reúne cinco canções de adoração: “Deus Pode Fazer”, a faixa-título “Exaltado”, com participação de Isaias Saad, “Perto Estás”, cantada ao lado do esposo, o pastor e cantor Netto, “Não Mais Eu” e “Até o Fim”. Milena e Netto lideram desde 2022 o projeto Somos O Canto das Igrejas (OCDI), e 2026 foi também o ano do nascimento da primeira filha do casal, Bella, em 10 de agosto.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-21T11:00:00.000Z',
+    created_at: '2026-12-21T11:00:00.000Z',
+  },
+  {
+    id: 'leao-xiv-martirio-lunkenbein-simao-bororo-beatificacao',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Leão XIV reconhece o martírio de padre Lunkenbein e de Simão Bororo, mortos há 50 anos em Mato Grosso',
+    summary:
+      'O papa Leão XIV reconheceu na sexta-feira (19) o martírio do missionário salesiano alemão Rodolfo Lunkenbein e do leigo indígena brasileiro Simão Bororo, assassinados em 1976 na missão salesiana de Meruri (MT). O reconhecimento abre caminho para a beatificação dos dois, sem necessidade de milagre.',
+    content:
+      'Cinquenta anos depois, a Igreja reconheceu oficialmente o martírio de dois homens mortos por defender a fé e o povo Bororo. Na sexta-feira, dia 19, o papa Leão XIV autorizou o Dicastério para as Causas dos Santos a promulgar o decreto que reconhece o martírio do padre salesiano Rodolfo Lunkenbein e do leigo Simão Bororo, assassinados por ódio à fé em 15 de julho de 1976, na missão salesiana de Meruri, em Mato Grosso, em meio às tensões pela demarcação das terras indígenas.\n\nLunkenbein nasceu em 1939, em Döringstadt, na Alemanha, chegou ao Brasil em 1958 e dedicou a vida à missão junto ao povo Bororo, trabalhando na educação de crianças e jovens e chegando a conselheiro do Conselho Indigenista Missionário (Cimi). Simão Bororo, nascido em Meruri em 1937, era pedreiro e colaborador da missão, conhecido pela oração e pelo serviço ao próximo: durante o ataque à missão, tentou defender o padre Rodolfo, foi mortalmente ferido e, segundo os depoimentos da causa, perdoou os agressores antes de morrer.\n\nA causa de beatificação, promovida pela Congregação Salesiana, teve investigação diocesana na Diocese de Barra do Garças entre 2018 e 2020, parecer favorável dos consultores teólogos em novembro de 2025 e aprovação da sessão de cardeais e bispos em 1º de dezembro de 2026. Como se trata de mártires, não é necessário o reconhecimento de um milagre para a beatificação. A data e o local da celebração serão anunciados posteriormente.',
+    source_url: null,
+    source_name: 'ACI Digital',
+    published_at: '2026-12-21T11:00:00.000Z',
+    created_at: '2026-12-21T11:00:00.000Z',
+  },
+  {
     id: 'fernandinho-show-gratuito-mandaguari-natal-amor-e-paz',
     church_id: '',
     church_name: 'Reino360',
