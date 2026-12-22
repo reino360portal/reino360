@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'ibge-mais-de-um-quarto-evangelicos-ja-foram-catolicos',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Mais de um quarto dos evangélicos já foram católicos, aponta pesquisa do IBGE',
+    summary:
+      'Mais de 25% dos evangélicos brasileiros em idade reprodutiva eram católicos antes de mudar de religião, segundo a Pesquisa Nacional de Demografia e Saúde (PNDS), divulgada pelo IBGE na sexta-feira (18) com dados de 2023. Entre as mulheres evangélicas, o percentual de ex-católicas é de 27,6%.',
+    content:
+      'A trajetória religiosa dos brasileiros ganhou novos números. Segundo a Pesquisa Nacional de Demografia e Saúde (PNDS), divulgada pelo IBGE na sexta-feira, dia 18, mais de 25% dos evangélicos em idade reprodutiva eram católicos antes de mudar de religião. Entre as mulheres evangélicas de 15 a 49 anos, 27,6% tinham sido católicas; entre os homens de 15 a 59 anos, o percentual de ex-católicos era de 25,5%.\n\nO levantamento, divulgado pela primeira vez pelo IBGE, considera informações de 2023. Nele, os evangélicos representavam 33% das mulheres de 15 a 49 anos e 28% dos homens de 15 a 59 anos, atrás apenas dos católicos, com 44,5% e 47,4%, respectivamente. A gerente da pesquisa, Maria Lucia Vieira, observou que o catolicismo continua sendo a religião com maior número de adeptos no país, mas já representa menos da metade da população nas faixas etárias pesquisadas.\n\nA pesquisa também identificou outros movimentos: parte dos evangélicos não seguia nenhuma religião anteriormente — 9,6% das mulheres e 11,7% dos homens — e, entre as pessoas que se declararam sem religião, 31,4% das mulheres e 24,7% dos homens eram ex-evangélicos. O IBGE investigou as categorias católica, evangélica, umbanda ou candomblé, espírita kardecista e outras, sem detalhar as diferentes denominações evangélicas.',
+    source_url: null,
+    source_name: 'Exibir Gospel',
+    published_at: '2026-12-22T11:00:00.000Z',
+    created_at: '2026-12-22T11:00:00.000Z',
+  },
+  {
+    id: 'rio-palco-gospel-reveillon-maria-marcal-samuel-eleoterio-claudio-duarte',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Rio terá palco gospel no Réveillon com Maria Marçal, Samuel Eleotério e mensagem do pastor Cláudio Duarte',
+    summary:
+      'Maria Marçal, Samuel Eleotério, Alex Lúcio e o grupo Marcados Pagode Gospel estão confirmados no Palco Leme, na divisa entre Copacabana e o Leme, para o Réveillon do Rio. As apresentações gratuitas acontecem na noite de 31 de dezembro, com mensagem do pastor Cláudio Duarte.',
+    content:
+      'Pelo terceiro ano consecutivo, a música gospel fará parte da programação oficial da virada de ano no Rio de Janeiro. A Prefeitura confirmou Maria Marçal, Samuel Eleotério, Alex Lúcio e o grupo Marcados Pagode Gospel no Palco Leme, na altura da Avenida Princesa Isabel, na divisa entre Copacabana e o Leme. As apresentações serão gratuitas, na noite de 31 de dezembro, e a expectativa é reunir mais de 100 mil pessoas no local.\n\nNos intervalos, toca o DJ Marcelo Araújo, e o pastor Cláudio Duarte levará uma mensagem ao público. Juntos, os artistas anunciados somam mais de 10 milhões de seguidores no Instagram e ultrapassam 5 milhões de ouvintes mensais no Spotify. A programação reúne estilos diferentes da música gospel e busca receber famílias, jovens e pessoas de diversas denominações cristãs; os horários individuais das apresentações ainda serão divulgados.\n\nO prefeito Eduardo Cavaliere apresentou os detalhes da festa no dia 7 de dezembro e explicou que o palco gospel foi criado para ampliar as opções de moradores e turistas na celebração. No total, a Riotur prevê mais de 70 atrações em 13 palcos pela cidade, com estimativa de cerca de 5 milhões de pessoas nas celebrações e aproximadamente 2,5 milhões só em Copacabana.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-22T11:00:00.000Z',
+    created_at: '2026-12-22T11:00:00.000Z',
+  },
+  {
+    id: 'assembleia-deus-bh-42-cantata-de-natal-maravilhas-do-seu-amor',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Assembleia de Deus de Belo Horizonte apresenta a 42ª Cantata de Natal nos dias 25 e 26',
+    summary:
+      'O Aleluias Coral e a Orquestra Vida apresentam a Cantata de Natal “Maravilhas do Seu Amor” nos dias 25 e 26 de dezembro, às 19h, no Templo Central da Assembleia de Deus – Ministério Belo Horizonte. A tradição das cantatas da igreja começou em 1985.',
+    content:
+      'Uma tradição que atravessa gerações chega à 42ª edição em Belo Horizonte. Nos dias 25 e 26 de dezembro, às 19h, o Aleluias Coral e a Orquestra Vida apresentam, no Templo Central da Assembleia de Deus – Ministério Belo Horizonte (ADBH), a Cantata de Natal “Maravilhas do Seu Amor”, sob a regência do maestro evangelista Antônio Vicente Soares. O templo fica na Rua São Paulo, 1341, no bairro Lourdes.\n\nUnindo música sacra, interpretação teatral e coreografias, a apresentação reúne coralistas, músicos e atores em uma produção dedicada a celebrar o nascimento de Jesus Cristo e a proclamar o amor de Deus. Mais do que um espetáculo musical, a cantata propõe ao público uma experiência de adoração e reflexão sobre o verdadeiro significado do Natal, com destaque para a esperança, a graça e a redenção anunciadas pelo Evangelho.\n\nA história das cantatas natalinas da ADBH começou em 1985, com “Glória seja a Ti cantada”, e desde então as apresentações de 25 de dezembro, com reapresentação no dia 26, entraram para a memória afetiva de inúmeras famílias. O Aleluias Coral tem origens em 1932 e se aproxima dos 94 anos de história, enquanto a Orquestra Vida, fundada em 1992, acompanha o coral nas programações da igreja. A edição deste ano ganha significado especial às vésperas do centenário da ADBH, que será celebrado em 2027.',
+    source_url: null,
+    source_name: 'Assembleia de Deus BH',
+    published_at: '2026-12-22T11:00:00.000Z',
+    created_at: '2026-12-22T11:00:00.000Z',
+  },
+  {
+    id: 'peticao-1-milhao-assinaturas-onu-perseguicao-cristaos-africa',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Petição com mais de 1 milhão de assinaturas é entregue à ONU pelo fim da perseguição a cristãos na África',
+    summary:
+      'Uma petição com 1,04 milhão de assinaturas foi entregue às Nações Unidas, em Nova York, pedindo o fim da perseguição religiosa contra cristãos na África Subsaariana. O documento é resultado da campanha “Arise África”, da Portas Abertas, iniciada em 2023.',
+    content:
+      'Líderes cristãos levaram à ONU um apelo assinado por mais de 1 milhão de pessoas. A petição pelo fim da perseguição religiosa contra cristãos na África Subsaariana foi entregue pessoalmente, em Nova York, pelos líderes da Portas Abertas dos Estados Unidos e do Reino Unido e da Aliança Evangélica Mundial. O documento é resultado da campanha “Arise África”, que desde 2023 reuniu 1,04 milhão de assinaturas.\n\nO texto apela aos líderes mundiais para que intensifiquem a proteção às comunidades cristãs vulneráveis, levem os responsáveis pelos ataques à Justiça e ajudem os sobreviventes a reconstruírem suas vidas. Segundo Ryan Brown, presidente da Portas Abertas nos EUA, a campanha surgiu após pastores africanos pedirem ajuda à organização porque se sentiam sozinhos em meio à onda de perseguição. Na reunião, três cristãos africanos relataram suas experiências, entre eles o reverendo James Akinyele, da Nigéria, que sobreviveu a vários ataques a igrejas e pediu que a Igreja no mundo continue falando e orando pela África.\n\nA África Subsaariana concentra hoje 14 países da Lista Mundial da Perseguição 2026 da Portas Abertas, e Sudão, Nigéria e Mali atingiram a pontuação máxima possível em violência. Entre outubro de 2024 e setembro de 2025, 4.849 cristãos foram mortos por causa da fé no mundo — cerca de 4.500 deles, 93%, na África Subsaariana, sendo 3.490 somente na Nigéria, o país mais letal para cristãos.',
+    source_url: null,
+    source_name: 'Guiame',
+    published_at: '2026-12-22T11:00:00.000Z',
+    created_at: '2026-12-22T11:00:00.000Z',
+  },
+  {
     id: 'cardeal-pizzaballa-missa-natal-gaza-sagrada-familia',
     church_id: '',
     church_name: 'Reino360',
