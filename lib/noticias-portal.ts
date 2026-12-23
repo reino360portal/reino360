@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'gabriel-medina-tetracampeonato-mundial-glorifica-deus',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Gabriel Medina conquista o tetracampeonato mundial de surfe e glorifica a Deus: “Ele é fiel”',
+    summary:
+      'Gabriel Medina venceu a etapa de Pipeline, no Havaí, no sábado (19), e garantiu seu quarto título mundial de surfe, após as conquistas de 2014, 2018 e 2021. Aos 32 anos, o brasileiro celebrou dando toda a honra a Deus e lembrando que manteve a fé em um ano de altos e baixos.',
+    content:
+      'O Brasil tem um tetracampeão mundial de surfe. No sábado, dia 19, Gabriel Medina venceu o australiano Ethan Ewing por 12,50 a 10,27 nas quartas de final da etapa de Pipeline, no Havaí, somou os pontos que precisava e assegurou a liderança do ranking da World Surf League (WSL). Aos 32 anos, ele chegou ao quarto título mundial — depois de 2014, 2018 e 2021 — e se tornou o segundo maior campeão da história do circuito masculino.\n\nA primeira reação do campeão foi de gratidão a Deus. “Toda honra e toda a glória sejam dadas a ti, Senhor. Sem mais”, escreveu Medina no Instagram. Ao ge, ele afirmou: “Deus é fiel! Foi um ano em que aprendi muito. O trabalho foi feito e Deus me abençoou no final. O Brasil merece”. O surfista contou que passou por altos e baixos na temporada, mas manteve a fé e acreditou até o fim.\n\nMedina também deu um significado especial à conquista ao lembrar das Olimpíadas de Paris, em 2024, quando as condições do mar o impediram de disputar o ouro. “O mesmo mar que um dia me tirou uma oportunidade, ontem me deu um título mundial. Acreditar, ter fé e nunca desistir. No fim, os planos de Deus sempre prevalecem”, escreveu. A família celebrou junto: o padrasto e treinador Charles Saldanha, o Charlão, agradeceu publicamente a Deus pela temporada, e a irmã, Sophia, declarou que toda honra e glória serão sempre do Senhor Jesus.',
+    source_url: null,
+    source_name: 'Guiame',
+    published_at: '2026-12-23T11:00:00.000Z',
+    created_at: '2026-12-23T11:00:00.000Z',
+  },
+  {
+    id: 'ataques-cristaos-plateau-nigeria-igrejas-temem-natal',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Após ataques que mataram cerca de cem cristãos em Plateau, igrejas da Nigéria temem violência no Natal',
+    summary:
+      'Entre 2 e 5 de dezembro, homens armados atacaram cerca de uma dezena de vilarejos de maioria cristã no estado de Plateau, na Nigéria, deixando entre 98 e 134 mortos, conforme a fonte — o governo não divulgou número oficial. Com sete suspeitos presos, entidades cristãs pedem proteção reforçada às igrejas neste Natal.',
+    content:
+      'O Natal chega com medo para os cristãos do centro da Nigéria. Entre os dias 2 e 5 de dezembro, homens armados atacaram cerca de uma dezena de comunidades de maioria cristã do povo Berom, na área de Barkin Ladi, no estado de Plateau. Quase três semanas depois, com os mortos enterrados em valas coletivas e milhares de pessoas em acampamentos de deslocados, igrejas nigerianas e organizações cristãs de outros países temem que a violência se repita nas festas.\n\nNão há um número oficial de vítimas, e as contagens variam: a associação de jovens Berom fala em 98 sepultados e 11 desaparecidos; um relatório conjunto de uma comissão ligada à Igreja Católica, da agência nacional de emergências e da Cruz Vermelha Nigeriana aponta 134 mortos, 155 feridos e mais de 1.950 deslocados. Mais de mil casas, igrejas e celeiros foram queimados, e entre os mortos está o pastor Stephen Nuhu, da Igreja de Cristo nas Nações (COCIN). Líderes locais atribuem os ataques a milicianos fulani, enquanto representantes dessa comunidade negam responsabilidade coletiva.\n\nO presidente Bola Tinubu ordenou investigação, reforço de segurança, ajuda emergencial e reconstrução das casas, e a polícia e o serviço de inteligência prenderam sete suspeitos em Plateau e no vizinho estado de Bauchi. Nesta segunda-feira (22), a organização International Christian Concern pediu ao governo que reforce a segurança em igrejas, vilarejos cristãos e acampamentos antes do Natal. “A hora de evitar um massacre de Natal é antes do Natal”, afirmou o presidente da entidade, Shawn Wright. O Departamento de Estado dos Estados Unidos também condenou os ataques e cobrou proteção às comunidades.',
+    source_url: null,
+    source_name: 'XYZ Notícias',
+    published_at: '2026-12-23T11:00:00.000Z',
+    created_at: '2026-12-23T11:00:00.000Z',
+  },
+  {
+    id: 'filme-noe-kevin-sorbo-the-flood-estreia-fevereiro-2027',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Filme sobre Noé com Kevin Sorbo, “The Flood”, tem estreia marcada nos cinemas para fevereiro de 2027',
+    summary:
+      '“The Flood: End of Mankind”, novo filme sobre Noé e o dilúvio estrelado por Kevin Sorbo, chega aos cinemas dos Estados Unidos em 26 de fevereiro de 2027. Dirigido por Timothy A. Chey, o longa retrata os três últimos dias antes das águas e quer apresentar a arca como figura da salvação. Para o Brasil, ainda não há data confirmada.',
+    content:
+      'A história de Noé vai voltar ao cinema com a proposta de ser fiel ao relato de Gênesis. “The Flood: End of Mankind” (“O Dilúvio: O Fim da Humanidade”, em tradução livre) tem estreia programada para 26 de fevereiro de 2027 nos Estados Unidos, com Kevin Sorbo — conhecido do público cristão por “Deus Não Está Morto” — no papel de Noé. Com 94 minutos, o filme se concentra nos três dias que antecederam o dilúvio, enquanto Noé termina a arca, reúne a família e adverte a população sobre o juízo anunciado por Deus.\n\nO projeto foi escrito e dirigido por Timothy A. Chey, que dedicou mais de uma década ao roteiro e consultou pastores e teólogos durante o desenvolvimento. Segundo o diretor, a motivação foi fazer um filme bíblico que honrasse a Deus em primeiro lugar: “A arca representava a salvação para o mundo, assim como Cristo é a salvação hoje”, afirmou. O roteiro se apoia também em Mateus 24, onde Jesus compara os dias que antecedem a sua vinda aos dias de Noé, e o encerramento destaca o texto de João 3:16. No elenco estão ainda Sam Sorbo, esposa do protagonista, no papel de Miriam, Danny Fehsenfeld, Aaron Groben e Amanda Schoonover.\n\nA estreia americana, inicialmente prevista para outubro de 2026, foi transferida pelas distribuidoras Iconic e Riverrain para o fim de fevereiro de 2027, com previsão de cerca de 1.500 salas e exibições antecipadas para pastores e líderes. A produção aposta que o longa sirva também como ferramenta de evangelização nas salas de cinema. Para o Brasil e outros países da América Latina, ainda não há confirmação oficial de data ou de exibição.',
+    source_url: null,
+    source_name: 'NT Gospel',
+    published_at: '2026-12-23T11:00:00.000Z',
+    created_at: '2026-12-23T11:00:00.000Z',
+  },
+  {
+    id: 'marco-telles-encontros-ao-vivo-recife-sermao-musical',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Marco Telles lança “Encontros (Ao Vivo em Recife)”, sermão musical com Paloma Possi e Coletivo Candiero',
+    summary:
+      'Marco Telles lançou em 10 de dezembro o álbum “Encontros (Ao Vivo em Recife)”, com 11 faixas inéditas, participação de Paloma Possi e do Coletivo Candiero e distribuição da Onimusic. Concebido como um sermão musical, o trabalho nasce de seis encontros narrados nos Evangelhos e mistura forró, MPB e black gospel.',
+    content:
+      'Depois de dois anos percorrendo o Brasil com a turnê “O Grande Banquete”, Marco Telles abriu um novo capítulo: o álbum “Encontros (Ao Vivo em Recife)”, lançado em 10 de dezembro, com participação de Paloma Possi e do Coletivo Candiero e distribuição da Onimusic. São 11 faixas inéditas, concebidas como um sermão musical construído a partir de seis encontros narrados nos Evangelhos.\n\nAs composições são de Marco Telles e Filipe da Guia, que também divide a produção musical com Pedro Dyllan. Antes do álbum completo, os singles “Filho do José” e “Coração Quebrado” já haviam apresentado o clima do projeto. No dia do lançamento, o sermão musical foi exibido integralmente no YouTube, seguido da chegada do álbum às plataformas de streaming.\n\nMusicalmente, “Encontros” mistura forró, MPB e black gospel em diálogo com o worship contemporâneo, dentro da linguagem que o Coletivo Candiero chama de Marat Sá, e a identidade visual, de Paulo Gabriel Leme, valoriza o trabalho artesanal. O repertório foi apresentado de surpresa aos fãs após o encerramento da turnê anterior, em São Paulo, em um evento que reuniu 2.500 pessoas — o maior público da história do projeto. Um álbum para ouvir com calma, de coração aberto, neste fim de ano.',
+    source_url: null,
+    source_name: 'WG Shows',
+    published_at: '2026-12-23T11:00:00.000Z',
+    created_at: '2026-12-23T11:00:00.000Z',
+  },
+  {
     id: 'ibge-mais-de-um-quarto-evangelicos-ja-foram-catolicos',
     church_id: '',
     church_name: 'Reino360',
