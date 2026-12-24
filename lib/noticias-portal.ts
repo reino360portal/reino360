@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'igreja-da-graca-especial-natal-jesus-nossa-cancao-hoje-22h',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Igreja da Graça exibe hoje, às 22h, o Especial de Natal “Jesus, nossa canção”, gravado em São Paulo',
+    summary:
+      'A Igreja Internacional da Graça de Deus exibe nesta véspera de Natal (24), às 22h, o Especial de Natal 2026 “Jesus, nossa canção”. Gravado no dia 15 de dezembro na sede estadual em São Paulo, o musical reúne diferentes gerações para percorrer, à luz dos Salmos, a trajetória de Jesus, do nascimento à promessa da volta.',
+    content:
+      'Diferentes gerações, uma só razão: Cristo. É com essa proposta que a Igreja Internacional da Graça de Deus (IIGD) apresenta nesta quinta-feira, dia 24, às 22h, o Especial de Natal 2026, com o tema “Jesus, nossa canção”. Gravado em 15 de dezembro na sede estadual da igreja em São Paulo, o espetáculo celebra, à luz dos Salmos bíblicos, a trajetória do Salvador, desde o nascimento até a promessa do seu retorno, e será exibido nas multiplataformas da Igreja da Graça.\n\nA produção mobilizou 842 pessoas. A responsável pelo espetáculo, Sara Martinez, conta que o roteiro nasceu ao encontrar em casa um livro que relacionava Salmos e Provérbios a passagens do Antigo e do Novo Testamento. No palco, as crianças do ministério Crianças que Vencem, de 4 a 10 anos, interpretam “O presente eterno”, de Crys Pereira, ligada ao Salmo 72; o cantor Fernandes Lima, da Graça Music, os pastores Henrique e Douglas e outros 20 homens do ministério Homens que Vencem cantam “Santidade ao Senhor”, em sintonia com o Salmo 24; e o coro da IIGD de Sorocaba apresenta “Ao Cordeiro”, com referências aos Salmos 22, 34 e 69. A Orquestra da Graça volta ao especial com “Diante da Tua glória”, e o coro da terceira idade canta ao lado do Ministério de Libras.\n\nEntre as apresentações, o pastor Jayme de Amorim Campos, líder estadual da IIGD em São Paulo, prega sobre o poder do Nome de Jesus, a santificação e a adoração, e anuncia, a partir do Salmo 57, o tema da igreja para 2027: o Ano da Preparação — “Prepare o seu coração para as grandes coisas que o Senhor fará neste próximo ano”. O especial pode ser acompanhado pela IIGD, Canal UM, Nossa Rádio, RIT e RIT Notícias, pelas redes sociais do pastor Jayme e pelos aplicativos GraçaPlay, Nossa Rádio, RIT Play e Soul TV.',
+    source_url: null,
+    source_name: 'Ongrace',
+    published_at: '2026-12-24T11:00:00.000Z',
+    created_at: '2026-12-24T11:00:00.000Z',
+  },
+  {
+    id: 'igrejas-paraguai-argentina-enchentes-41-mil-familias-natal',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Igrejas do Paraguai e da Argentina se mobilizam pelas famílias atingidas pelas enchentes neste Natal',
+    summary:
+      'As principais entidades evangélicas do Paraguai e da Argentina convocaram as igrejas a orar, doar e servir às famílias atingidas pelas enchentes dos rios Paraguai e Paraná. No Paraguai, já são 26 mortos e 41.919 famílias afetadas; em Formosa, na Argentina, mais de 2.000 famílias foram evacuadas em Clorinda.',
+    content:
+      'O Natal chega debaixo de água para milhares de famílias paraguaias e argentinas, e as igrejas evangélicas dos dois países entraram em mobilização. As principais entidades evangélicas convocaram as congregações a orar e a ajudar as vítimas das enchentes, segundo informou o Evangélico Digital nesta terça-feira (23). No Paraguai, a associação de igrejas ASIEP e a associação de pastores APEP pediram às suas igrejas que orem, doem e sirvam; na Argentina, a aliança ACIERA acionou o seu Fundo de Emergência Social.\n\nO Paraguai vive uma das piores emergências de chuvas de sua história recente. Segundo os números divulgados, o presidente Pedro Alliana elevou para 26 o total de mortos, e as famílias afetadas já somam 41.919, sendo 12.771 só em Assunção. Na terça-feira, o rio Paraguai chegou a 8,68 metros na capital, a apenas 33 centímetros do recorde de 1983, com previsão de continuar subindo em pleno Natal. Do outro lado da fronteira, a cheia dos rios Paraná e Paraguai obrigou a evacuar mais de 2.000 famílias em Clorinda, na província de Formosa, além de 2.253 pessoas evacuadas no Chaco e 642 afetados em Itatí, em Corrientes.\n\n“O Paraguai, enfim, precisa de nós: orando, dando e servindo; ajudando, abraçando e semeando esperança”, conclui o comunicado conjunto da ASIEP e da APEP. Para os cristãos brasileiros, fica o convite à intercessão: orar pelas famílias que perderam casas e entes queridos e pelas igrejas que, neste Natal, transformam o templo em ponto de abrigo, doação e consolo.',
+    source_url: null,
+    source_name: 'Evangélico Digital',
+    published_at: '2026-12-24T11:00:00.000Z',
+    created_at: '2026-12-24T11:00:00.000Z',
+  },
+  {
+    id: 'caixa-presentes-natal-semeou-fe-sobrevivente-genocidio-ruanda',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Uma caixa de presentes de Natal semeou a fé em menino que sobreviveu ao genocídio de Ruanda',
+    summary:
+      'Alex Nsengimana tinha 6 anos quando viu a avó e o tio serem assassinados no genocídio de 1994, em Ruanda, e achou que sua fé também tinha morrido. Um ano depois, no orfanato, ele recebeu uma caixa de presentes da Operação Criança de Natal — e ali, conta, uma semente do Evangelho foi semeada em sua vida.',
+    content:
+      'Uma simples caixa de sapatos pode carregar o Evangelho para muito longe. Alex Nsengimana tinha apenas 6 anos quando presenciou os assassinatos da avó e do tio durante o genocídio de 1994, em Ruanda, e pensou que a sua fé em Deus também havia morrido. Um ano depois, vivendo em um orfanato com cerca de 250 crianças, ele recebeu uma caixa com presentes de Natal da Operação Criança de Natal, iniciativa da organização evangélica Samaritan’s Purse, conforme relatou o Diario Cristiano.\n\nDentro da caixa havia material escolar, pentes, bolas e roupas — e o objeto favorito de Alex foi um pente, que ele guardou por três anos. Mas o presente maior veio em seguida: o diretor do orfanato aproveitou a entrega para falar de Jesus Cristo às crianças. “Uma semente do Evangelho foi semeada na minha vida”, recorda Alex, ao contar como aquele gesto simples reabriu espaço para a fé em meio à dor.\n\nAdotado por uma família de Minnesota, nos Estados Unidos, Alex hoje é porta-voz da Samaritan’s Purse e voltou a Ruanda para distribuir caixas no mesmo orfanato onde recebeu a sua. Em 2013, ele visitou na prisão o homem condenado pela morte do tio e lhe ofereceu perdão. Neste Natal, a campanha pretende distribuir 12,8 milhões de caixas em todo o mundo, incluindo, pela primeira vez, a Venezuela — cada uma delas, uma oportunidade de uma criança ouvir falar de Jesus.',
+    source_url: null,
+    source_name: 'Diario Cristiano',
+    published_at: '2026-12-24T11:00:00.000Z',
+    created_at: '2026-12-24T11:00:00.000Z',
+  },
+  {
+    id: 'preto-no-branco-sessao-de-natal-seja-bem-vindo',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Preto no Branco celebra o Natal com o álbum “Sessão de Natal” e a inédita “Seja Bem-vindo”',
+    summary:
+      'O grupo Preto no Branco lançou em 18 de dezembro o projeto “Sessão de Natal”, com cinco faixas em clima intimista nas plataformas digitais e no YouTube. A novidade é a canção inédita “Seja Bem-vindo”, ao lado de clássicos da adoração como “Bondade de Deus” e “Ninguém Explica Deus”.',
+    content:
+      'O Natal ganhou uma trilha nova na voz do Preto no Branco. No dia 18 de dezembro, o grupo lançou nas plataformas digitais e no YouTube o projeto especial “Preto no Branco – Sessão de Natal”, com cinco faixas de celebração, adoração e gratidão em atmosfera intimista, pensado para acompanhar as famílias na véspera e no dia 25.\n\nA novidade do repertório é “Seja Bem-vindo”, canção inédita assinada por Luã Freitas, Silas Simões e Murilo Schiappadini. Ao redor dela, o grupo revisita músicas marcantes da adoração cristã: o medley “Tributo a Iehovah / Eu Te Agradeço”, com composições de Adhemar de Campos e Weslei Santos; “Bondade de Deus”, em versão em português de Rafael Ortega e Ana Luiza Tristão; “Ninguém Explica Deus”, de Clovis Pinho; e “Gratidão”, de Brandon Lake, Dante Bowe e Benjamin Hastings.\n\nNa mensagem de lançamento, o grupo desejou que o projeto chegue a cada pessoa como um convite à adoração e à gratidão, celebrando Jesus como o maior presente do Natal. É uma boa companhia para a ceia em família: canções conhecidas das igrejas, em arranjos acolhedores, para lembrar que a festa tem um nome — e ele é Jesus.',
+    source_url: null,
+    source_name: 'WG Shows',
+    published_at: '2026-12-24T11:00:00.000Z',
+    created_at: '2026-12-24T11:00:00.000Z',
+  },
+  {
     id: 'gabriel-medina-tetracampeonato-mundial-glorifica-deus',
     church_id: '',
     church_name: 'Reino360',
