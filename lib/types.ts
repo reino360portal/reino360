@@ -76,6 +76,17 @@ export interface Escala {
   created_at: string;
 }
 
+// Amigos da Igreja: contatos em evangelização, lista separada do rol de membros.
+export interface ChurchFriend {
+  id: string;
+  church_id: string;
+  name: string;
+  phone: string | null;
+  invited_by: string | null;
+  notes: string | null;
+  created_at: string;
+}
+
 export interface ChurchEvent {
   id: string;
   church_id: string;

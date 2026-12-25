@@ -4,16 +4,17 @@ import { useEffect, useMemo, useState } from 'react';
 import { getSupabase, isSupabaseConfigured } from '../../lib/supabase';
 import { getVersiculoDoDia } from '../../lib/versiculo-do-dia';
 import { linkWhatsApp, mensagemAviso, mensagemVersiculoDoDia, normalizarTelefoneWaMe } from '../../lib/enviar';
-import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type NewsItem, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent, type Escala } from '../../lib/types';
+import { formatBRL, PLANS, type Church, type CounselingRequest, type FinanceEntry, type MediaChannel, type MediaItem, type Member, type NewsItem, type PodcastEpisode, type PrayerRequest, type Sermon, type Visitor, type ChurchEvent, type Escala, type ChurchFriend } from '../../lib/types';
 import PagamentoAutomaticoAsaas from '../../components/PagamentoAutomaticoAsaas';
 import { useLang } from '../../lib/i18n';
 
-type Tab = 'resumo' | 'membros' | 'visitantes' | 'oracoes' | 'aconselhamento' | 'eventos' | 'escala' | 'agenda' | 'sermoes' | 'financas' | 'mural' | 'noticias' | 'enviar' | 'chat' | 'ia' | 'midia';
+type Tab = 'resumo' | 'membros' | 'visitantes' | 'amigos' | 'oracoes' | 'aconselhamento' | 'eventos' | 'escala' | 'agenda' | 'sermoes' | 'financas' | 'mural' | 'noticias' | 'enviar' | 'chat' | 'ia' | 'midia';
 
 const TABS: { id: Tab; key: string }[] = [
   { id: 'resumo', key: 'painel.tab.resumo' },
   { id: 'membros', key: 'painel.tab.membros' },
   { id: 'visitantes', key: 'painel.tab.visitantes' },
+  { id: 'amigos', key: 'painel.tab.amigos' },
   { id: 'oracoes', key: 'painel.tab.oracoes' },
   { id: 'aconselhamento', key: 'painel.tab.aconselhamento' },
   { id: 'eventos', key: 'painel.tab.eventos' },
@@ -39,6 +40,7 @@ export default function PainelPage() {
   const [notice, setNotice] = useState('');
   const [members, setMembers] = useState<Member[]>([]);
   const [visitors, setVisitors] = useState<Visitor[]>([]);
+  const [friends, setFriends] = useState<ChurchFriend[]>([]);
   const [prayers, setPrayers] = useState<PrayerRequest[]>([]);
   const [counseling, setCounseling] = useState<CounselingRequest[]>([]);
   const [events, setEvents] = useState<ChurchEvent[]>([]);
@@ -65,6 +67,10 @@ export default function PainelPage() {
   const [memberBirth, setMemberBirth] = useState('');
   const [copiado, setCopiado] = useState('');
   const [visitorName, setVisitorName] = useState('');
+  const [friendName, setFriendName] = useState('');
+  const [friendPhone, setFriendPhone] = useState('');
+  const [friendInvitedBy, setFriendInvitedBy] = useState('');
+  const [friendNotes, setFriendNotes] = useState('');
   const [prayerTitle, setPrayerTitle] = useState('');
   const [prayerContent, setPrayerContent] = useState('');
   const [eventTitle, setEventTitle] = useState('');
@@ -125,7 +131,7 @@ export default function PainelPage() {
 
   async function loadAll(id: string) {
     const sb = getSupabase();
-    const [m, v, p, co, e, s, f, a, nw, cm, ch, mi, pe, es] = await Promise.all([
+    const [m, v, p, co, e, s, f, a, nw, cm, ch, mi, pe, es, fr] = await Promise.all([
       sb.from('members').select('*').eq('church_id', id).order('name'),
       sb.from('visitors').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('prayer_requests').select('*').eq('church_id', id).order('created_at', { ascending: false }),
@@ -140,8 +146,10 @@ export default function PainelPage() {
       sb.from('media_items').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('podcast_episodes').select('*').eq('church_id', id).order('created_at', { ascending: false }),
       sb.from('escalas').select('*').eq('church_id', id).order('data'),
+      sb.from('church_friends').select('*').eq('church_id', id).order('name'),
     ]);
     if (es.data) setEscalas(es.data as Escala[]);
+    if (fr.data) setFriends(fr.data as ChurchFriend[]);
     if (m.data) setMembers(m.data as Member[]);
     if (v.data) setVisitors(v.data as Visitor[]);
     if (p.data) setPrayers(p.data as PrayerRequest[]);
@@ -307,6 +315,13 @@ export default function PainelPage() {
     const primeiroNome = e.member_name.split(' ')[0];
     const dataBR = `${e.data.slice(8, 10)}/${e.data.slice(5, 7)}/${e.data.slice(0, 4)}`;
     const msg = `📋 Escala da ${church.name}: Olá, ${primeiroNome}! Você está escalado(a) para ${e.funcao} no dia ${dataBR}${e.horario ? ` às ${e.horario}` : ''}${e.culto ? ` — ${e.culto}` : ''}. Deus abençoe o seu serviço! 🙏`;
+    return `https://wa.me/55${digits}?text=${encodeURIComponent(msg)}`;
+  };
+  const amigoLink = (f: ChurchFriend) => {
+    const digits = (f.phone || '').replace(/\D/g, '');
+    if (digits.length < 10 || !church) return null;
+    const primeiroNome = f.name.split(' ')[0];
+    const msg = `Olá, ${primeiroNome}! 🙏 Aqui é da ${church.name}. Queremos te deixar um convite especial para estar conosco em um dos nossos cultos. Será uma alegria te receber! Deus te abençoe!`;
     return `https://wa.me/55${digits}?text=${encodeURIComponent(msg)}`;
   };
   const agendaItens = useMemo(() => {
@@ -513,6 +528,26 @@ export default function PainelPage() {
           <table><thead><tr><th>{t('painel.nome')}</th><th>{t('painel.etapa')}</th></tr></thead><tbody>
             {visitors.map((v) => (<tr key={v.id}><td>{v.name}</td><td>{v.stage}</td></tr>))}
           </tbody></table>
+        </>
+      )}
+
+      {tab === 'amigos' && (
+        <>
+          <p className="muted">{t('painel.amigosIntro')}</p>
+          <form onSubmit={(e) => { e.preventDefault(); insert('church_friends', { name: friendName, phone: friendPhone.trim() || null, invited_by: friendInvitedBy.trim() || null, notes: friendNotes.trim() || null }); setFriendName(''); setFriendPhone(''); setFriendInvitedBy(''); setFriendNotes(''); }}>
+            <label>{t('painel.amigoNome')}<input value={friendName} onChange={(e) => setFriendName(e.target.value)} required /></label>
+            <label>{t('painel.telefone')}<input value={friendPhone} onChange={(e) => setFriendPhone(e.target.value)} placeholder={t('painel.telefonePh')} /></label>
+            <label>{t('painel.amigoConvidou')}<input value={friendInvitedBy} onChange={(e) => setFriendInvitedBy(e.target.value)} /></label>
+            <label>{t('painel.amigoObs')}<input value={friendNotes} onChange={(e) => setFriendNotes(e.target.value)} /></label>
+            <button className="btn" type="submit">{t('painel.adicionarAmigo')}</button>
+          </form>
+          {friends.length === 0 ? (
+            <p className="muted">{t('painel.amigosNenhum')}</p>
+          ) : (
+            <table><thead><tr><th>{t('painel.nome')}</th><th>{t('painel.telefoneCol')}</th><th>{t('painel.convidadoPor')}</th><th>{t('painel.amigoObs')}</th><th></th></tr></thead><tbody>
+              {friends.map((f) => { const link = amigoLink(f); return (<tr key={f.id}><td>{f.name}</td><td>{f.phone || '—'}</td><td>{f.invited_by || '—'}</td><td>{f.notes || '—'}</td><td>{link && (<a href={link} target="_blank" rel="noreferrer">📲 {t('painel.conversarWhatsapp')}</a>)} <a href="#" onClick={(e) => { e.preventDefault(); deleteMedia('church_friends', f.id); }}>{t('painel.remover')}</a></td></tr>); })}
+            </tbody></table>
+          )}
         </>
       )}
 
