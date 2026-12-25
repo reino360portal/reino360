@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'assembleia-deus-belem-musical-aniversario-de-jesus-hoje',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Assembleia de Deus de Belém encerra hoje o musical de Natal “O Aniversário de Jesus”, com coral e orquestra ao vivo',
+    summary:
+      'O Templo Central da Assembleia de Deus em Belém recebe hoje, dia de Natal, as últimas apresentações do musical “O Aniversário de Jesus”, às 17h30 e às 19h, com entrada gratuita. O espetáculo reúne o Coral do Templo Central e uma orquestra ao vivo, no bairro Nazaré.',
+    content:
+      'Belém celebra o Natal com música no Templo Central da Assembleia de Deus. A campanha de Natal 2026 da igreja, com o tema “O Aniversário de Jesus”, tem como ponto alto o tradicional Musical de Natal, apresentado nos dias 24 e 25 de dezembro, em dois horários, às 17h30 e às 19h, na Avenida Governador José Malcher, 1571, no bairro Nazaré.\n\nNo palco, o Coral do Templo Central se apresenta acompanhado por uma orquestra ao vivo. A proposta da campanha é devolver a Jesus o protagonismo do próprio nascimento, a partir da pergunta “o que daremos de presente a Jesus?” — e a resposta que o musical aponta é a devoção, o amor e a adoração. Coralistas e músicos relatam gratidão e expectativa após semanas de ensaios intensos para conduzir o louvor em uma das datas mais significativas do calendário cristão.\n\nA entrada é gratuita, e neste ano o convite é exclusivamente digital: a identidade visual da campanha simula um presente enviado pelo correio, com caixa, laço dourado e a estrela de Belém. Quem quiser receber o convite personalizado e encaminhá-lo a amigos e familiares pelo WhatsApp pode acessar o site oficial da campanha, natal.adbelem.org.br, ou usar o QR Code do evento.',
+    source_url: null,
+    source_name: 'Irituia Web Rádio',
+    published_at: '2026-12-25T11:00:00.000Z',
+    created_at: '2026-12-25T11:00:00.000Z',
+  },
+  {
+    id: 'thalles-roberto-mangaratiba-louvor-beira-mar-amanha-26',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Thalles Roberto canta de graça amanhã (26), às 18h, no Louvor à Beira-Mar de Mangaratiba',
+    summary:
+      'O cantor Thalles Roberto se apresenta neste sábado (26), às 18h, na orla da Praia do Saco, em Mangaratiba (RJ), dentro do projeto Louvor à Beira-Mar, da programação de fim de ano da Prefeitura. O show é gratuito e deve reunir famílias e fiéis de toda a Costa Verde.',
+    content:
+      'A Costa Verde fluminense vai terminar a semana de Natal em louvor ao ar livre. Neste sábado, dia 26, às 18h, Thalles Roberto canta na orla da Praia do Saco, no Centro de Mangaratiba, no projeto Louvor à Beira-Mar, que integra a programação de fim de ano da Prefeitura. A entrada é gratuita.\n\nVencedor de um Grammy Latino e um dos nomes mais conhecidos da música gospel brasileira, Thalles deve apresentar canções que marcaram sua carreira, com louvores e mensagens de fé. A expectativa da Prefeitura é receber famílias e fiéis de várias cidades da região, em uma época em que Mangaratiba recebe muitos visitantes e chega a dobrar de população.\n\nQuem for ao show deve se preparar para o calor: a previsão para o sábado na cidade é de máxima de 38 °C, com temperatura ainda perto de 31 °C no horário da apresentação, por isso vale levar água, protetor solar e roupas leves. No domingo (27), a mesma praia recebe os Paralamas do Sucesso, às 16h, também de graça, no projeto Fim de Tarde Mangaratiba.',
+    source_url: null,
+    source_name: 'ABIH-RJ',
+    published_at: '2026-12-25T11:00:00.000Z',
+    created_at: '2026-12-25T11:00:00.000Z',
+  },
+  {
+    id: 'igreja-da-graca-musicais-cantatas-aracaju-boa-vista-natal',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Musicais e cantatas da Igreja da Graça anunciam o nascimento de Jesus de Aracaju a Boa Vista',
+    summary:
+      'Congregações da Igreja Internacional da Graça de Deus em todo o Brasil celebram o Natal com musicais, cantatas e teatro. Em Aracaju, cerca de 80 voluntários apresentaram “Ele veio, Ele voltará”; em Boa Vista, a cantata “Jesus, a nossa canção” acontece hoje, às 19h, com mais de 70 voluntários e expectativa de até 1.200 pessoas.',
+    content:
+      'De Sergipe a Roraima, as igrejas da Graça transformaram o Natal em palco para o Evangelho. Em diferentes regiões do Brasil, membros da Igreja Internacional da Graça de Deus (IIGD) se mobilizaram com musicais, cantatas e apresentações teatrais que envolvem crianças, adolescentes, jovens e adultos, após meses de ensaios, dedicação e oração.\n\nEm Aracaju (SE), cerca de 80 voluntários apresentaram no dia 23 o musical “Ele veio, Ele voltará”, realizado desde 2024 e que a cada edição relaciona uma história bíblica ao nascimento do Salvador — depois de Jó e da rainha Ester, a escolhida deste ano foi a parábola das dez virgens. Teatro, louvor, coreografia e os corais infantil e adulto ensaiaram juntos desde outubro, sob a coordenação de Ana Paula dos Santos Alves, que destacou a cena em que Maria dança e canta sobre a missão que Deus lhe confiou: “É emocionante”, contou.\n\nEm Boa Vista (RR), a cantata “Jesus, a nossa canção” acontece hoje, às 19h, reunindo pela primeira vez representantes das congregações de todo o estado, com mais de 70 voluntários entre coral, dança e teatro. A organizadora e narradora Denize Carvalho Brasil estima um público entre 800 e 1.200 pessoas — a rua será fechada para comportar a plateia — e resume o propósito da noite: orar e apresentar Jesus para impactar vidas e ganhá-las para o Reino.',
+    source_url: null,
+    source_name: 'Ongrace',
+    published_at: '2026-12-25T11:00:00.000Z',
+    created_at: '2026-12-25T11:00:00.000Z',
+  },
+  {
+    id: 'licinio-lopes-primeiro-album-gospel-cabo-verde-praia',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Em Cabo Verde, pastor Licínio Lopes lança o primeiro álbum gospel, cantado em crioulo e nos ritmos da terra',
+    summary:
+      'O pastor e músico Licínio Lopes, da Igreja do Nazareno em Cabo Verde, apresenta no domingo (27), às 19h30, na Assembleia Nacional, na cidade da Praia, o álbum “Nu N’Gaba Nhos Des”, o seu primeiro trabalho gospel. São nove faixas em crioulo de Santiago, que misturam louvor com funaná, batuco, tabanca, zouk e coladeira.',
+    content:
+      'Um sonho antigo de um pastor cabo-verdiano virou disco. Licínio Lopes, líder da Igreja do Nazareno, Distrito Sul, apresenta ao público no domingo, dia 27, às 19h30, na Assembleia Nacional, na cidade da Praia, o álbum “Nu N’Gaba Nhos Des”, o primeiro trabalho gospel de sua carreira, com nove faixas interpretadas em crioulo de Santiago.\n\nMuitas das canções já eram cantadas em sua congregação, e o incentivo de pessoas próximas levou o pastor a gravá-las para preservar e partilhar o repertório. O álbum valoriza a identidade cultural de Cabo Verde ao combinar a música religiosa com ritmos da terra, como o funaná rápido e lento, o batuco, a tabanca, o zouk e a coladeira. Uma das faixas ganhou duas versões, uma cantada pelo filho do pastor e outra pelo músico Kim Alves, que também produziu a faixa e cedeu o estúdio para as gravações.\n\nO título da obra, explica Licínio, nasce da convicção de que Deus merece ter o nome exaltado pelo que faz pelas pessoas. O álbum será vendido em formato USB, com capa e um historial das músicas, e os bilhetes para a apresentação já estão à venda. A esperança do pastor é simples: que as canções transmitam fé e conforto e aproximem as pessoas de Deus — “se está triste, para ficar contente”, afirmou.',
+    source_url: null,
+    source_name: 'Voz do Archipelago',
+    published_at: '2026-12-25T11:00:00.000Z',
+    created_at: '2026-12-25T11:00:00.000Z',
+  },
+  {
     id: 'igreja-da-graca-especial-natal-jesus-nossa-cancao-hoje-22h',
     church_id: '',
     church_name: 'Reino360',
