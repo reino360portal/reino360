@@ -11,6 +11,66 @@ const PUBLICADA = '2026-12-07T12:00:00.000Z';
 
 export const NOTICIAS_PORTAL: NoticiaPortal[] = [
   {
+    id: 'adbh-42-cantata-natal-maravilhas-do-seu-amor-hoje',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Assembleia de Deus de BH reapresenta hoje a 42ª Cantata de Natal “Maravilhas do Seu Amor”',
+    summary:
+      'O Aleluias Coral e a Orquestra Vida voltam hoje (26), às 19h, ao Templo Central da Assembleia de Deus – Ministério Belo Horizonte para a reapresentação da Cantata de Natal “Maravilhas do Seu Amor”, sob a regência do maestro Ev. Antônio Vicente Soares. A tradição das cantatas da igreja começou em 1985.',
+    content:
+      'Belo Horizonte tem encontro marcado com a música sacra neste sábado. Às 19h, o Templo Central da Assembleia de Deus – Ministério Belo Horizonte (ADBH), na Rua São Paulo, 1341, no Lourdes, recebe a reapresentação da 42ª Cantata de Natal, “Maravilhas do Seu Amor”, com o Aleluias Coral e a Orquestra Vida, sob a regência do maestro e evangelista Antônio Vicente Soares.\\n\\nA produção mistura música sacra, teatro e coreografia, com coralistas, músicos, atores e uma grande equipe de apoio. A proposta vai além do espetáculo: é conduzir o público a uma experiência de adoração e reflexão sobre o nascimento de Jesus, destacando a esperança, a graça e a redenção anunciadas pelo Evangelho.\\n\\nA tradição é antiga: a primeira cantata da ADBH foi em 1985, e desde então as apresentações de 25 de dezembro, com reapresentação no dia 26, viraram parte da memória de gerações de famílias mineiras. O Aleluias Coral tem raízes em 1932 e caminha para o centenário, assim como a própria ADBH, que celebra 100 anos em 2027. A entrada é aberta a toda a comunidade.',
+    source_url: null,
+    source_name: 'ADBH',
+    published_at: '2026-12-26T11:00:00.000Z',
+    created_at: '2026-12-26T11:00:00.000Z',
+  },
+  {
+    id: 'arroio-do-sal-natal-que-nos-une-marcha-para-jesus-hoje',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Arroio do Sal realiza hoje a 1ª Marcha para Jesus no “Natal Que Nos Une”, com show de Josué de Los Santos',
+    summary:
+      'O litoral gaúcho celebra o Natal em unidade neste sábado (26): a partir das 17h, Arroio do Sal faz a 1ª Marcha para Jesus até a Praça do Mar, seguida de apresentações das igrejas da cidade e do show gospel de Josué de Los Santos, às 21h30, no evento “Natal Que Nos Une”.',
+    content:
+      'O sábado depois do Natal vai ser de fé nas ruas de Arroio do Sal, no litoral norte do Rio Grande do Sul. O evento “Natal Que Nos Une”, organizado pela Secretaria de Turismo, Esportes, Juventude e Cultura do município, começa às 17h com a 1ª Marcha para Jesus, que segue até a Praça do Mar (Jovino Alves Pereira).\\n\\nNa praça, a noite continua com as igrejas da cidade: recepção das congregações, momento pastoral da Igreja Luterana, teatro e apresentação infantil da Igreja Videira, dança ministerial da Igreja Quadrangular, a Orquestra UMADAS, da Assembleia de Deus, e bandas das igrejas Lagoinha e Videira. O encerramento, às 21h30, é com o show do cantor gospel Josué de Los Santos.\\n\\nPara o secretário de Turismo, Jefferson Kremer, a ideia é dividir com a comunidade o verdadeiro sentido do Natal — união, fé e celebração pelo nascimento de Jesus Cristo. A Marcha para Jesus local conta com recursos de emenda parlamentar do vereador Jhonatan Batista, e a orientação da organização é que as famílias levem suas cadeiras para acompanhar as apresentações.',
+    source_url: null,
+    source_name: 'Prefeitura de Arroio do Sal',
+    published_at: '2026-12-26T11:00:00.000Z',
+    created_at: '2026-12-26T11:00:00.000Z',
+  },
+  {
+    id: 'renascer-culto-da-virada-31-dezembro-palavra-profetica-2027',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'Renascer em Cristo faz Culto da Virada no dia 31, às 22h, com palavra profética para 2027 e Santa Ceia',
+    summary:
+      'As igrejas Renascer em Cristo de todo o país recebem 2027 em oração: o Culto da Virada acontece na quinta-feira, 31 de dezembro, a partir das 22h. Na Renascer Arena, em São Paulo, a ministração é do Apóstolo Estevam Hernandes, com louvor do Renascer Praise e da cantora Soraya Moraes.',
+    content:
+      'A virada do ano, para a Igreja Renascer em Cristo, se faz de joelhos. No dia 31 de dezembro, a partir das 22h, todas as igrejas da denominação realizam o Culto da Virada, em que os fiéis recebem a palavra profética que vai conduzir o ano de 2027. Na sede, a Renascer Arena (Marginal Tietê, 3712, São Paulo), a ministração é do Apóstolo Estevam Hernandes, com o louvor do Renascer Praise e da cantora Soraya Moraes.\\n\\n“Em todas as igrejas, vamos entrar em 2027 de joelhos para permanecermos de pé o ano todo”, afirmou o apóstolo. “Também consagraremos as primeiras horas do ano ao Senhor, pois as primícias pertencem a Ele, e receberemos a palavra profética que nos conduzirá durante os 365 dias.” O momento será selado com a celebração da Santa Ceia do Senhor.\\n\\nA tradição das palavras proféticas anuais da Renascer vem de longe: 2026 foi o “Ano Apostólico de Eliseu”, e a lista histórica, que começa em 1997 com o “Ano Apostólico das Portas Abertas”, ganha um novo capítulo nesta virada. Quem quiser participar pode procurar o endereço da igreja Renascer mais próxima de casa.',
+    source_url: null,
+    source_name: 'Renascer em Cristo',
+    published_at: '2026-12-26T11:00:00.000Z',
+    created_at: '2026-12-26T11:00:00.000Z',
+  },
+  {
+    id: 'estevao-primeiro-martir-dia-seguinte-ao-natal',
+    church_id: '',
+    church_name: 'Reino360',
+    title:
+      'No dia seguinte ao Natal, a fé lembra Estêvão, o primeiro mártir: “quem perseverar até o fim será salvo”',
+    summary:
+      'Mal termina a festa do nascimento de Jesus, o calendário cristão recorda, em 26 de dezembro, o testemunho de Estêvão, diácono cheio do Espírito Santo e primeiro mártir da Igreja, narrado nos capítulos 6 e 7 de Atos. A leitura do dia é Mateus 10,17-22, com a promessa de Jesus a quem perseverar.',
+    content:
+      'O Natal não termina na manjedoura: um dia depois de celebrar o nascimento de Jesus, os cristãos lembram o primeiro a dar a vida por Ele. Estêvão, um dos sete diáconos escolhidos pelos apóstolos, é descrito por Lucas como um homem “cheio de graça e poder”, que fazia prodígios e sinais entre o povo (Atos 6,8). Levado diante do Sinédrio, ele fez a defesa mais longa de Atos — um resumo de toda a história da salvação — e, ao declarar que via o Filho do Homem em pé à direita de Deus, foi apedrejado.\\n\\nAs últimas palavras de Estêvão ecoam as do próprio Jesus na cruz: “Senhor Jesus, acolhe o meu espírito” e “Senhor, não lhes imputes este pecado” (Atos 7,59-60). Ele morreu perdoando os perseguidores — entre os quais estava, guardando as capas das testemunhas, um jovem chamado Saulo, o futuro apóstolo Paulo.\\n\\nA leitura associada ao dia é Mateus 10,17-22, em que Jesus prepara os discípulos para as perseguições e promete que o Espírito do Pai falaria por meio deles, encerrando com a promessa que sustenta a fé dos mártires até hoje: “quem perseverar até o fim, esse será salvo”. Para quem viveu a alegria do Natal, Estêvão recorda que o menino da manjedoura é também o Senhor pelo qual vale a pena permanecer firme.',
+    source_url: null,
+    source_name: 'Editora Caminho Católico',
+    published_at: '2026-12-26T11:00:00.000Z',
+    created_at: '2026-12-26T11:00:00.000Z',
+  },
+  {
     id: 'assembleia-deus-belem-musical-aniversario-de-jesus-hoje',
     church_id: '',
     church_name: 'Reino360',
